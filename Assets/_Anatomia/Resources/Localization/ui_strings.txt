@@ -1,0 +1,333 @@
+# Anatomia AR — UI strings.  key | français | english
+# "\n" = line break. {0},{1}… = runtime values. Organ / quiz texts live in the ScriptableObjects (Data/).
+
+splash.tagline | Ton corps, une grande aventure ! | Your body, a big adventure!
+splash.credit | Modèles 3D : Z-Anatomy & BodyParts3D (CC BY-SA) | 3D models: Z-Anatomy & BodyParts3D (CC BY-SA)
+
+home.greeting | Salut, petit explorateur ! | Hello, little explorer!
+home.subtitle | Prêt à découvrir les secrets de ton corps ? | Ready to discover the secrets of your body?
+home.featured | MISSION : RESPIRER | MISSION: BREATHE
+home.featured_desc | Comment l’air entre dans tes poumons ? Fais bouger le modèle pour le découvrir ! | How does air get into your lungs? Play the animation to find out!
+home.start_ar | Explorer dans ma pièce | Explore in my room
+home.start_3d | Découvrir la respiration | Discover breathing
+home.systems | Mes découvertes | My discoveries
+home.progress | Mes progrès | My progress
+home.progress_value | Ta découverte avance : {0} % | Your discovery so far: {0}%
+home.ar_available | Tu peux aussi explorer le corps dans ta pièce ! | You can explore the body in your room too!
+home.ar_unavailable | Tout est prêt pour explorer en 3D ! | Everything is ready to explore in 3D!
+
+systems.title | À toi de découvrir ! | Time to discover!
+systems.intro | Les os, les muscles, le cœur… Choisis ce qui t’intrigue ! | Bones, muscles, the heart… Pick what makes you curious!
+systems.ar | Placer en réalité augmentée | Place in augmented reality
+systems.3d | Explorer en 3D | Explore in 3D
+systems.quiz | Jouer au quiz | Play the quiz
+systems.ar_note | La réalité augmentée nécessite un appareil compatible ARCore ou ARKit. | Augmented reality requires an ARCore or ARKit compatible device.
+systems.status_progress | {0} structures · {1} % | {0} structures · {1}%
+systems.coming_soon | Bientôt disponible | Coming soon
+systems.locked_toast | {0} : bientôt disponible ! | {0}: coming soon!
+systems.sheet_stats | Structures explorées : {0}/{1} · Meilleur score : {2} | Structures explored: {0}/{1} · Best score: {2}
+
+ar.title | Placement | Placement
+ar.use3d | Mode 3D | 3D mode
+ar.place | Placer ici | Place here
+ar.hint_scan | Déplace lentement ton appareil pour trouver une table ou le sol. | Slowly move your device to find a table or the floor.
+ar.hint_place | Surface trouvée ! Touche l'écran ou « Placer ici ». | Surface found! Tap the screen or "Place here".
+ar.status_ready | Surface prête | Surface ready
+ar.status_planes | {0} surface(s) détectée(s) | {0} surface(s) detected
+ar.status_searching | Recherche d'une surface… | Looking for a surface…
+ar.tracking_lost | Suivi perdu | Tracking lost
+ar.tracking_limited | Suivi limité | Limited tracking
+ar.reason.light | Il fait trop sombre : allume la lumière. | It is too dark: turn on a light.
+ar.reason.motion | Bouge ton appareil plus lentement. | Move your device more slowly.
+ar.reason.features | Vise une surface avec des motifs (évite les surfaces unies). | Aim at a textured surface (avoid plain surfaces).
+ar.reason.relocalizing | Reviens vers l'endroit où était le modèle. | Go back towards where the model was.
+ar.reason.camera | La caméra n'est pas disponible. | The camera is not available.
+ar.reason.generic | Bouge doucement ton appareil autour de la surface. | Gently move your device around the surface.
+ar.status.initializing | Initialisation de la réalité augmentée… | Starting augmented reality…
+ar.status.unsupported | Réalité augmentée non prise en charge. | Augmented reality not supported.
+
+explore.mode_ar | RA | AR
+explore.mode_3d | 3D | 3D
+explore.hint_ar | Touche un organe · 1 doigt : déplacer · 2 doigts : tourner / zoomer | Tap an organ · 1 finger: move · 2 fingers: rotate / zoom
+explore.hint_3d | Touche un organe · glisse pour tourner · pince pour zoomer | Tap an organ · drag to rotate · pinch to zoom
+explore.discovered | Nouvelle découverte : {0} ({1}/{2}) | New discovery: {0} ({1}/{2})
+
+tool.layers | Couches | Layers
+tool.labels | Noms | Labels
+tool.tour | Visite | Tour
+tool.breathing | Respirer | Breathe
+tool.quiz | Quiz | Quiz
+tool.reset | Réinitialiser | Reset
+tool.reposition | Déplacer | Move
+
+organ.function | À QUOI ÇA SERT ? | WHAT IS IT FOR?
+organ.isolate | Isoler | Isolate
+organ.show_all | Tout voir | Show all
+organ.ghost | Transparent | See-through
+organ.hide | Masquer | Hide
+organ.focus | Centrer | Focus
+
+layers.title | Couches anatomiques | Anatomical layers
+layers.help | Masque une couche ou rends-la transparente pour voir en dessous. | Hide a layer or make it see-through to look underneath.
+layers.show_all | Tout afficher | Show everything
+layer.skeleton | Squelette | Skeleton
+layer.muscles | Muscles | Muscles
+layer.airways | Voies respiratoires | Airways
+layer.lungs | Poumons | Lungs
+
+tour.step | ÉTAPE {0}/{1} | STEP {0}/{1}
+tour.prev | Retour | Back
+tour.next | Suivant | Next
+tour.finish | Terminer | Finish
+tour.completed | Visite guidée terminée, bravo ! | Guided tour completed, well done!
+
+breathing.title | Respiration | Breathing
+breathing.play | Lecture | Play
+breathing.pause | Pause | Pause
+breathing.reset | Recommencer | Restart
+breathing.speed | Vitesse : × {0} | Speed: × {0}
+breathing.bpm | {0} respirations par minute | {0} breaths per minute
+breathing.quiet | Respiration calme | Quiet breathing
+breathing.deep | Respiration profonde | Deep breathing
+breathing.phase.inspiration | Inspiration | Breathing in
+breathing.phase.expiration | Expiration | Breathing out
+breathing.phase.rest | Au repos | At rest
+breathing.text.inspiration | Le diaphragme se contracte et descend, les côtes se soulèvent : la cage thoracique s'agrandit, l'air entre par la trachée et les bronches et les poumons se gonflent. | The diaphragm contracts and moves down, the ribs lift: the chest gets bigger, air flows in through the trachea and bronchi and the lungs inflate.
+breathing.text.expiration | Le diaphragme se relâche et remonte, les côtes redescendent : la cage thoracique se resserre et l'air chargé de dioxyde de carbone ressort. | The diaphragm relaxes and moves back up, the ribs go down: the chest gets smaller and air full of carbon dioxide flows out.
+breathing.text.rest | Appuie sur Lecture pour lancer la respiration. Choisis « Respiration profonde » pour voir de plus grands mouvements. | Press Play to start breathing. Choose "Deep breathing" to see bigger movements.
+breathing.label.diaphragm.in | se contracte et descend | contracts and moves down
+breathing.label.diaphragm.out | se relâche et remonte | relaxes and moves up
+breathing.label.lungs.in | se remplissent d'air | fill with air
+breathing.label.lungs.out | se vident | empty out
+breathing.label.ribs.in | se soulèvent | lift up
+breathing.label.ribs.out | redescendent | go down
+breathing.label.trachea.in | l'air entre | air flows in
+breathing.label.trachea.out | l'air sort | air flows out
+
+quiz.title | À toi de jouer ! | Let’s play!
+quiz.progress | Question {0}/{1} | Question {0}/{1}
+quiz.score | Score : {0} | Score: {0}
+quiz.type_identify | DÉFI : TROUVE-LE ! | CHALLENGE: FIND IT!
+quiz.type_choice | À TOI DE TROUVER | CAN YOU FIND IT?
+quiz.identify_hint | Touche la partie du corps demandée. Prends ton temps ! | Tap the body part in the question. Take your time!
+quiz.correct | Bien joué ! | Great job!
+quiz.wrong | On apprend ensemble ! | Let’s learn together!
+quiz.was | Tu as touché : {0}. La bonne réponse clignote sur le modèle. | You tapped: {0}. The right answer is blinking on the model.
+quiz.next | Question suivante | Next question
+quiz.see_results | Voir mes découvertes | See my discoveries
+
+results.title_great | Bravo ! | Well done!
+results.title_ok | Quiz terminé | Quiz complete
+results.title_progress | Mes progrès | My progress
+results.message_0 | Ce n'est qu'un début ! Explore le modèle et réessaie. | It's just a start! Explore the model and try again.
+results.message_1 | Bon début ! Fais la visite guidée pour progresser. | Good start! Take the guided tour to improve.
+results.message_2 | Très bien ! Tu connais bien le système respiratoire. | Very good! You know the respiratory system well.
+results.message_3 | Excellent ! Tu es un expert de la respiration ! | Excellent! You are a breathing expert!
+results.complete | Parcours terminé : système respiratoire maîtrisé ! | Path complete: respiratory system mastered!
+results.stat_organs | Structures explorées | Structures explored
+results.stat_best | Meilleur score | Best score
+results.stat_attempts | Quiz réalisés | Quizzes taken
+results.stat_tour | Visite guidée | Guided tour
+results.yes | Faite | Done
+results.no | À faire | To do
+results.completion | Progression du parcours : {0} % | Path progress: {0}%
+results.retry | Rejouer au quiz | Play again
+results.explore | Explorer le modèle | Explore the model
+
+credits.title | Crédits et licences | Credits & licenses
+credits.body | Anatomia AR — application éducative originale.\n\nMODÈLES 3D\n• « Z-Anatomy – The libre 3D atlas of anatomy », CC BY-SA 4.0 — Gauthier Kervyn, Marcin Zielinski, Lluis Vinent. github.com/Z-Anatomy/Models-of-human-anatomy\n• Dérivés de « BodyParts3D », © The Database Center for Life Science (DBCLS), CC BY-SA 2.1 Japon — Kousaku Okubo. dbarchive.biosciencedbc.jp/en/bodyparts3d\n• Modifications : extraction et regroupement des structures (thorax et corps entier), simplification du maillage, repositionnement des pivots. Les modèles modifiés sont distribués sous licence CC BY-SA 4.0.\n\nSUIVI DES MAINS\n• Modèles « BlazeHand » (détection de paume et points de la main), Apache-2.0, publiés par Unity Technologies (huggingface.co/unity/inference-engine-blaze-hand), dérivés de Google MediaPipe Hand Landmarker.\n\nSUIVI DU CORPS\n• Modèles « BlazePose » (détection de personne et points du corps), Apache-2.0, publiés par Unity Technologies (huggingface.co/unity/inference-engine-blaze-pose), dérivés de Google MediaPipe Pose Landmarker.\n\nTEXTES ET ANIMATIONS\nRédigés pour Anatomia pour un public de 10 à 15 ans. Les animations sont des visualisations éducatives simplifiées, non validées médicalement.\n\nAucune donnée personnelle n'est collectée : ta progression reste sur ton appareil, et les images de la webcam ne sont ni enregistrées ni envoyées. | Anatomia AR — original educational application.\n\n3D MODELS\n• "Z-Anatomy – The libre 3D atlas of anatomy", CC BY-SA 4.0 — Gauthier Kervyn, Marcin Zielinski, Lluis Vinent. github.com/Z-Anatomy/Models-of-human-anatomy\n• Derived from "BodyParts3D", © The Database Center for Life Science (DBCLS), CC BY-SA 2.1 Japan — Kousaku Okubo. dbarchive.biosciencedbc.jp/en/bodyparts3d\n• Changes: extraction and grouping of structures (thorax and whole body), mesh simplification, pivot relocation. Modified models are distributed under CC BY-SA 4.0.\n\nHAND TRACKING\n• "BlazeHand" models (palm detection and hand landmarks), Apache-2.0, published by Unity Technologies (huggingface.co/unity/inference-engine-blaze-hand), derived from Google MediaPipe Hand Landmarker.\n\nBODY TRACKING\n• "BlazePose" models (person detection and body landmarks), Apache-2.0, published by Unity Technologies (huggingface.co/unity/inference-engine-blaze-pose), derived from Google MediaPipe Pose Landmarker.\n\nTEXTS AND ANIMATIONS\nWritten for Anatomia for 10–15 year olds. Animations are simplified educational visualisations, not medically validated.\n\nNo personal data is collected: your progress stays on your device, and webcam images are neither recorded nor sent anywhere.
+
+
+# ---------- full-body atlas & experience modes ----------
+home.atlas_overline | LA GRANDE AVENTURE DU CORPS | THE GREAT BODY ADVENTURE
+home.atlas_title | Ton corps a des super-pouvoirs ! | Your body has superpowers!
+home.atlas_desc | Un cœur qui bat, des muscles qui bougent… Explore ton corps et découvre comment tout fonctionne. | A beating heart, moving muscles… Explore your body and find out how it all works.
+home.atlas_start | C’est parti ! | Let’s explore!
+
+modes.title | Comment veux-tu explorer ? | How will you explore?
+modes.intro | Choisis une carte pour commencer ton aventure. | Choose a card to start your adventure.
+modes.note | Avec la webcam, le corps apparaît sur ton image. Tu le déplaces toi-même. La réalité augmentée demande un casque compatible. | With the webcam, the body appears over your picture. You move it yourself. Augmented reality needs a compatible headset.
+mode.ar.name | Dans ma pièce | In my room
+mode.ar.desc | Pose le corps humain sur ta table avec la caméra de ton téléphone ou de ta tablette. | Place the human body on your table with your phone or tablet camera.
+mode.desktop.name | Explorer en 3D | Explore in 3D
+mode.desktop.desc | Fais tourner le corps et touche un organe pour le découvrir. Pas besoin de caméra ! | Turn the body and tap an organ to discover it. No camera needed!
+mode.webcam.name | Avec ma webcam | With my webcam
+mode.webcam.desc | Le modèle 3D s'affiche par-dessus l'image de ta webcam. Contrôle-le à la souris ou avec tes mains. | The 3D model is shown over your webcam image. Control it with the mouse or your hands.
+mode.vr.name | En réalité augmentée | In augmented reality
+mode.vr.desc | Explore le corps en réalité augmentée avec un casque compatible et ses manettes. | Explore the body in augmented reality with a compatible headset and controllers.
+mode.reason.mobile_only | Disponible sur téléphone ou tablette compatible ARCore / ARKit | Available on ARCore / ARKit phones and tablets
+mode.reason.ar_unsupported | Cet appareil ne prend pas en charge la réalité augmentée | This device does not support augmented reality
+mode.reason.desktop_only | Disponible sur ordinateur (Windows ou macOS) | Available on computers (Windows or macOS)
+mode.reason.no_webcam | Aucune webcam détectée | No webcam detected
+mode.ar.ok | Prêt | Ready
+mode.desktop.ok | C’est prêt, à toi de jouer ! | Ready to explore!
+mode.desktop.on_mobile | Prêt · tactile | Ready · touch
+mode.webcam.ok | Webcam détectée | Webcam detected
+mode.vr.ok | Nécessite un casque OpenXR connecté (sinon : simulation bureau) | Needs a connected OpenXR headset (otherwise: desktop simulation)
+mode.vr.simulation | Pas de runtime OpenXR sur cet ordinateur : simulation bureau uniquement | No OpenXR runtime on this computer: desktop simulation only
+
+atlas.title | Corps humain | Human body
+atlas.search | Rechercher un organe… | Search an organ…
+atlas.explorer | Explorateur | Explorer
+atlas.body | Corps humain | Human body
+atlas.search_results | Résultats de la recherche | Search results
+atlas.no_results | Aucun organe trouvé. | No organ found.
+atlas.organ_count | {0} structures | {0} structures
+atlas.opacity | Opacité | Opacity
+atlas.only | Seul | Only
+atlas.whole | Ensemble | Whole
+atlas.views | VUES ANATOMIQUES | ANATOMICAL VIEWS
+atlas.explode | VUE ÉCLATÉE | EXPLODED VIEW
+atlas.layers | COUCHES | LAYERS
+atlas.labels_tip | Affiche 1 ou 2 systèmes pour voir toutes les étiquettes. | Show 1 or 2 systems to see every label.
+atlas.hint_3d | Clique un organe · glisser : tourner · molette : zoom · 1-6 : vues · X : éclaté | Click an organ · drag: rotate · wheel: zoom · 1-6: views · X: explode
+atlas.hint_webcam | Glisser : tourner · clic droit : tourner · molette : taille · flèches : déplacer | Drag: rotate · right-drag: turn · wheel: size · arrows: move
+view.front | Face | Front
+view.back | Dos | Back
+view.left | Gauche | Left
+view.right | Droite | Right
+view.top | Dessus | Top
+view.bottom | Dessous | Bottom
+
+tool.explorer | Explorer | Explorer
+tool.views | Vues | Views
+tool.explode | Éclater | Explode
+tool.animations | Animer | Animate
+tool.webcam | Webcam | Webcam
+tool.fullscreen | Plein écran | Full screen
+
+layer.skin | Peau | Skin
+layer.vessels | Vaisseaux | Vessels
+layer.nerves | Nerfs et sens | Nerves & senses
+layer.viscera | Organes | Organs
+
+anim.title | ANIMATIONS ÉDUCATIVES | EDUCATIONAL ANIMATIONS
+anim.disclaimer | Visualisations simplifiées pour apprendre, non validées médicalement. | Simplified visualisations for learning, not medically validated.
+anim.simplified | Animation simplifiée · non validée médicalement | Simplified animation · not medically validated
+
+webcam.title | WEBCAM | WEBCAM
+webcam.start | Démarrer | Start
+webcam.stop | Arrêter | Stop
+webcam.switch | Changer | Switch
+webcam.mirror | Miroir | Mirror
+webcam.reset_place | Recentrer | Recenter
+webcam.device | Caméra : {0} ({1}/{2}) | Camera: {0} ({1}/{2})
+webcam.help | Souris : glisser = tourner, molette = taille, clic milieu = déplacer. Clavier : flèches = déplacer, Q/E = tourner, +/- = taille, Pg↑/Pg↓ = profondeur, R = recentrer. | Mouse: drag = rotate, wheel = size, middle-click = move. Keyboard: arrows = move, Q/E = turn, +/- = size, PgUp/PgDn = depth, R = recenter.
+webcam.state.stopped | Webcam arrêtée | Webcam stopped
+webcam.state.requestingpermission | Autorisation de la caméra demandée… | Asking for camera permission…
+webcam.state.starting | Démarrage de la webcam… | Starting webcam…
+webcam.state.running | Webcam active | Webcam running
+webcam.state.permissiondenied | Accès à la caméra refusé : autorise-le dans les réglages du système. | Camera access denied: allow it in the system settings.
+webcam.state.nodevice | Aucune webcam détectée. | No webcam detected.
+webcam.state.disconnected | Webcam déconnectée. Rebranche-la puis touche « Démarrer ». | Webcam disconnected. Plug it back in, then press "Start".
+webcam.state.error | La webcam ne répond pas (utilisée par une autre application ?). | The webcam is not responding (used by another app?).
+
+body.title | CORPS RÉEL (EXPÉRIMENTAL) | REAL BODY (EXPERIMENTAL)
+body.enable | Poser l'anatomie sur moi | Put the anatomy on me
+body.disable | Arrêter le suivi du corps | Stop body tracking
+body.found | Corps détecté : l'anatomie te suit | Body found: the anatomy follows you
+body.searching | Recherche d'une personne… Place-toi face à la caméra, épaules visibles. | Looking for a person… Face the camera with your shoulders visible.
+body.no_skeleton | Le suivi du corps a besoin de l'atlas complet (squelette). | Body tracking needs the full-body atlas (skeleton).
+body.calibrate_hint | Face à la caméra, épaules et hanches visibles. Ensuite : molette = taille, clic milieu = ajuster, R = remettre à zéro. | Face the camera, shoulders and hips in view. Then: wheel = size, middle-click = nudge, R = reset.
+body.play_hint | Tourne-toi : l'anatomie tourne avec toi · pincer = choisir un organe · poing = décaler · deux poings = zoomer | Turn around: the anatomy turns with you · pinch = pick an organ · fist = shift · two fists = zoom
+body.status.unavailable | Modèles de suivi du corps absents. | Body tracking models missing.
+body.status.idle | Prêt | Ready
+body.status.loading | Chargement du modèle… | Loading model…
+body.status.running | Suivi du corps actif | Body tracking on
+body.status.nocamera | Démarre la webcam d'abord. | Start the webcam first.
+body.status.error | Erreur du suivi du corps. | Body tracking error.
+hands.title | SUIVI DES MAINS (EXPÉRIMENTAL) | HAND TRACKING (EXPERIMENTAL)
+hands.enable | Activer les mains | Enable hands
+hands.disable | Désactiver les mains | Disable hands
+hands.count | {0} main(s) | {0} hand(s)
+hands.status.unavailable | Modèles de suivi des mains absents. | Hand tracking models missing.
+hands.status.idle | Main ouverte = curseur · pincer = choisir · poing = attraper · deux poings = taille et rotation | Open hand = cursor · pinch = select · fist = grab · two fists = size and rotation
+hands.status.loading | Chargement du modèle… | Loading model…
+hands.status.running | Suivi actif | Tracking
+hands.status.nocamera | Démarre la webcam d'abord. | Start the webcam first.
+hands.status.error | Erreur du suivi des mains. | Hand tracking error.
+hands.gesture.none | aucun geste | no gesture
+hands.gesture.open | main ouverte | open hand
+hands.gesture.pinch | pincement | pinch
+hands.gesture.fist | poing | fist
+
+dash.title | Mon carnet d’explorateur | My explorer journal
+dash.overall | Chaque découverte compte ! | Every discovery counts!
+dash.organs | Structures découvertes | Structures discovered
+dash.quizzes | Quiz réalisés | Quizzes taken
+dash.tours | Visites terminées | Tours completed
+dash.animations | Animations vues | Animations watched
+dash.systems | PAR SYSTÈME | BY SYSTEM
+dash.history | MES DERNIÈRES AVENTURES | MY LATEST ADVENTURES
+dash.history_empty | Ton carnet t’attend ! Explore une partie du corps pour commencer. | Your journal is waiting! Explore a body part to get started.
+dash.system_meta | {0}/{1} structures · meilleur quiz {2} | {0}/{1} structures · best quiz {2}
+dash.h.organ | Découvert : {0} | Discovered: {0}
+dash.h.quiz | Quiz {0} : {1}/{2} | {0} quiz: {1}/{2}
+dash.h.tour | Visite terminée : {0} | Tour completed: {0}
+dash.h.animation | Animation : {0} | Animation: {0}
+dash.h.mode | Mode : {0} | Mode: {0}
+
+# ---------- headset VR ----------
+vr.simulation | SIMULATION BUREAU — aucun casque OpenXR détecté. Souris = manette (clic gauche : choisir, clic droit : attraper), ZQSD/WASD : se déplacer, flèches : regarder, Échap : quitter. | DESKTOP SIMULATION — no OpenXR headset detected. Mouse = controller (left click: select, right click: grab), WASD: move, arrows: look, Esc: exit.
+vr.menu_title | Anatomia VR | Anatomia VR
+vr.heartbeat | Cœur | Heart
+vr.breathing | Respirer | Breathe
+vr.stop_anim | Stop | Stop
+vr.exit | Quitter | Exit
+vr.help | Bienvenue dans ton labo !\n\nÀ gauche, choisis une famille puis un organe. Il apparaît seul pour bien le voir.\n\nVise avec le rayon, puis appuie sur la gâchette pour choisir.\n\nVise le corps et serre la poignée pour le déplacer. Avec deux poignées, change sa taille.\n\nLe bouton A ou X replace les menus devant toi. | Welcome to your lab!\n\nOn the left, choose a system and then an organ. It appears on its own so you can see it clearly.\n\nPoint the ray and press the trigger to choose.\n\nPoint at the body and hold grip to move it. Hold both grips to resize it.\n\nThe A or X button brings the menus back in front of you.
+vr.menu | Menu | Menu
+vr.real_world | Monde réel | Real world
+vr.animate | Animer | Animate
+vr.real_world_sim | Monde réel : image de la webcam de l'ordinateur en arrière-plan. | Real world: the computer's webcam image in the background.
+vr.real_world_headset | Monde réel demandé au casque (fonctionne seulement si le casque gère la transparence vidéo). | Real world requested from the headset (works only if the headset supports video passthrough).
+
+# ---------- little explorers interface ----------
+kids.brand | Le club des petits curieux | The curious explorers club
+kids.observe | Observe | Look
+kids.animate | Anime | Animate
+kids.play | Joue | Play
+kids.buddy | On explore ensemble ? | Let’s explore together!
+kids.next | Encore plus à explorer | More to explore
+kids.worlds_desc | Les secrets du corps, un à un. | The body’s secrets, one by one.
+kids.progress_desc | Regarde tout ce que tu as appris ! | Look at everything you’ve learned!
+kids.discover | Je découvre → | Discover →
+kids.see_progress | Mon carnet → | My journal →
+
+# ---------- accessible atlas and world-space VR explorer ----------
+vr.body | Corps réel | Real body
+vr.tour_heading | Visite guidée | Guided tour
+vr.tour_to_quiz | Passer au quiz | Go to the quiz
+vr.lesson_stop | Arrêter et explorer | Stop and explore
+vr.lesson_done | Bravo ! | Well done!
+vr.lesson_bravo | Mission accomplie | Mission complete
+vr.lesson_home_hint | Retourne à l'accueil pour choisir une autre aventure, ou continue à explorer. | Go back home to pick another adventure, or keep exploring.
+vr.lesson_unavailable | Pas de visite ni de quiz pour ce système : choisis-en un autre dans Explorer. | No tour or quiz for this system: pick another one in Explorer.
+vr.quiz_result | Tu as trouvé {0} bonne(s) réponse(s) sur {1}. | You got {0} out of {1} right.
+vr.home | Retour à l'accueil | Back to home
+vr.keep_exploring | Continuer à explorer | Keep exploring
+vr.body_help | Tourne ton corps : l'anatomie tourne avec toi · pincer = cliquer · poing = décaler · deux poings = zoomer | Turn your body: the anatomy turns with you · pinch = click · fist = shift · two fists = zoom
+vr.body_on | Corps réel : place-toi face à la webcam, l'anatomie se pose sur ton corps. | Real body: face the webcam and the anatomy is laid on your body.
+vr.body_found | Corps détecté : l'anatomie te suit. | Body found: the anatomy follows you.
+vr.body_searching | Recherche d'une personne face à la webcam… | Looking for a person facing the webcam…
+vr.body_headset | Corps réel : disponible en simulation bureau (webcam face à toi), pas dans le casque. | Real body: available in the desktop simulation (webcam facing you), not in the headset.
+vr.body_failed | Corps réel indisponible : webcam ou modèle de suivi absent. | Real body unavailable: webcam or tracking model missing.
+vr.hands | Mains | Hands
+vr.hands_status | Mains : {0} · {1} | Hands: {0} · {1}
+vr.hands_help | Tes mains apparaissent devant toi : vise avec le bout des doigts et pince pour cliquer · poing = déplacer · deux poings = tourner et zoomer | Your hands appear in front of you: aim with your fingertips and pinch to click · fist = move · two fists = turn and zoom
+vr.hands_headset | Mains webcam : disponibles en simulation bureau, pas dans le casque (utilise les manettes). | Webcam hands: available in the desktop simulation, not in the headset (use the controllers).
+vr.hands_failed | Mains indisponibles : webcam ou modèle de suivi des mains absent. | Hands unavailable: webcam or hand-tracking model missing.
+vr.explorer | Mon labo du corps | My body lab
+vr.choose_system | Choisis une famille du corps | Choose a body system
+vr.discover | À la découverte du corps | Discover the human body
+vr.systems | Systèmes | Systems
+vr.recenter | Recentrer | Recenter
+vr.recenter_hint | Bouton A / X :\nreplacer les menus | A / X button:\nbring menus back
+vr.visible | Visible | Shown
+vr.hidden | Caché | Hidden
+vr.turn_left | Tourner à gauche | Turn left
+vr.turn_right | Tourner à droite | Turn right
+atlas.explorer_help | Ouvre une famille, puis choisis un organe. L’œil permet de montrer ou cacher une famille. | Open a system, then choose an organ. The eye shows or hides a system.
+atlas.collapse | Tout replier | Collapse all
+atlas.visible_count | {0} / {1} familles affichées | {0} / {1} systems shown
+atlas.clear_search | Effacer la recherche | Clear search
+atlas.toggle_visibility | Afficher ou masquer ce système | Show or hide this system

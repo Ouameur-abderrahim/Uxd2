@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_deltoid
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: deltoid
+  displayName:
+    fr: "Delto\xEFde"
+    en: Deltoid
+  latinName: Musculus deltoideus
+  system: 1
+  layer: 1
+  color: {r: 0.7882353, g: 0.35686275, b: 0.3254902, a: 1}
+  description:
+    fr: "Muscle triangulaire qui forme l'arrondi de l'\xE9paule."
+    en: A triangular muscle forming the round shape of the shoulder.
+  function:
+    fr: "Il l\xE8ve le bras sur le c\xF4t\xE9, vers l'avant et vers l'arri\xE8re."
+    en: It lifts the arm sideways, forwards and backwards.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: epaule shoulder

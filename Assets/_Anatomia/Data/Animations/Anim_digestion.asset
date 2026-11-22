@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1168803207dac4de495d83de4f8abb42, type: 3}
+  m_Name: Anim_digestion
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Simulation.AnimationModuleData
+  id: digestion
+  title:
+    fr: Digestion
+    en: Digestion
+  description:
+    fr: "Le trajet d'une bouch\xE9e, tr\xE8s acc\xE9l\xE9r\xE9 : en r\xE9alit\xE9
+      il dure de 24 \xE0 72 heures."
+    en: 'The journey of a mouthful, greatly sped up: in reality it takes 24 to 72
+      hours.'
+  icon: stomach
+  cycleSeconds: 12
+  systems: 04000000
+  showOrgans: []
+  focusOrgan: 
+  tracks:
+  - effect: 1
+    targets:
+    - mouth:C
+    - pharynx:C
+    - oesophagus:C
+    - stomach:C
+    - small_intestine:C
+    - large_intestine:C
+    phase: 0
+    duty: 1
+    amount: 0.022
+    count: 1
+    color: {r: 0.5411765, g: 0.3529412, b: 0.16862746, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 0
+    targets:
+    - mouth
+    - pharynx
+    - oesophagus
+    - stomach
+    - small_intestine
+    - large_intestine
+    phase: 0
+    duty: 1
+    amount: 0.8
+    count: 1
+    color: {r: 1, g: 0.7019608, b: 0.2784314, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 2
+    targets:
+    - stomach
+    phase: 0.35
+    duty: 0.2
+    amount: 0.05
+    count: 1
+    color: {r: 1, g: 0.7019608, b: 0.2784314, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  steps:
+  - time: 0
+    title:
+      fr: 1. Bouche
+      en: 1. Mouth
+    text:
+      fr: Les dents broient, la salive humidifie et commence la digestion.
+      en: Teeth grind, saliva moistens and starts digestion.
+  - time: 0.15
+    title:
+      fr: "2. \u0152sophage"
+      en: 2. Oesophagus
+    text:
+      fr: "Le p\xE9ristaltisme pousse la bouch\xE9e vers l'estomac."
+      en: Peristalsis pushes the mouthful down to the stomach.
+  - time: 0.35
+    title:
+      fr: 3. Estomac
+      en: 3. Stomach
+    text:
+      fr: Brassage avec le suc gastrique acide.
+      en: Churning with acidic gastric juice.
+  - time: 0.55
+    title:
+      fr: "4. Intestin gr\xEAle"
+      en: 4. Small intestine
+    text:
+      fr: "Bile et sucs du pancr\xE9as terminent la digestion ; les nutriments passent
+        dans le sang."
+      en: Bile and pancreatic juices finish digestion; nutrients pass into the blood.
+  - time: 0.8
+    title:
+      fr: 5. Gros intestin
+      en: 5. Large intestine
+    text:
+      fr: "L'eau est r\xE9cup\xE9r\xE9e, les d\xE9chets forment les selles."
+      en: Water is recovered and waste forms stools.
+  narration: {fileID: 0}

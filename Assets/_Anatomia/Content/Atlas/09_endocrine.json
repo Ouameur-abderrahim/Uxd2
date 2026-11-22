@@ -1,0 +1,42 @@
+{
+ "system": "endocrine", "order": 9, "icon": "gland", "color": "#4FB37C", "defaultLayer": "Viscera",
+ "name": {"fr": "Système endocrinien", "en": "Endocrine system"},
+ "description": {"fr": "Les glandes endocrines libèrent dans le sang des hormones, des messagers chimiques qui règlent la croissance, l'énergie, le stress ou le sommeil.", "en": "Endocrine glands release hormones into the blood: chemical messengers that control growth, energy, stress and sleep."},
+ "organs": [
+  {"id": "pituitary", "name": {"fr": "Hypophyse", "en": "Pituitary gland"}, "latin": "Hypophysis", "color": "#5CC08A", "kw": "hypophyse hormone croissance",
+   "desc": {"fr": "Glande de la taille d'un petit pois, sous le cerveau.", "en": "A pea-sized gland under the brain."},
+   "func": {"fr": "C'est la « chef d'orchestre » des glandes : elle produit l'hormone de croissance et commande d'autres glandes.", "en": "It is the \"conductor\" of the glands: it makes growth hormone and controls other glands."}},
+  {"id": "pineal", "name": {"fr": "Épiphyse (glande pinéale)", "en": "Pineal gland"}, "latin": "Glandula pinealis", "color": "#5CC08A", "kw": "epiphyse melatonine sommeil",
+   "desc": {"fr": "Petite glande au centre du cerveau.", "en": "A small gland in the middle of the brain."},
+   "func": {"fr": "Elle produit la mélatonine, l'hormone qui aide à s'endormir quand il fait nuit.", "en": "It makes melatonin, the hormone that helps you fall asleep when it gets dark."},
+   "fact": {"fr": "Les écrans le soir peuvent retarder la production de mélatonine.", "en": "Screens in the evening can delay melatonin production."}},
+  {"id": "thyroid", "name": {"fr": "Thyroïde", "en": "Thyroid gland"}, "latin": "Glandula thyroidea", "color": "#4FB37C", "kw": "thyroide papillon cou",
+   "desc": {"fr": "Glande en forme de papillon à l'avant du cou, sous le larynx.", "en": "A butterfly-shaped gland at the front of the neck, below the larynx."},
+   "func": {"fr": "Ses hormones règlent la vitesse à laquelle le corps utilise l'énergie.", "en": "Its hormones set how fast the body uses energy."}},
+  {"id": "parathyroids", "name": {"fr": "Parathyroïdes", "en": "Parathyroid glands"}, "latin": "Glandulae parathyroideae", "color": "#3E9E6A", "kw": "parathyroide calcium",
+   "desc": {"fr": "Quatre minuscules glandes à l'arrière de la thyroïde.", "en": "Four tiny glands behind the thyroid."},
+   "func": {"fr": "Elles règlent le calcium dans le sang, important pour les os et les muscles.", "en": "They control blood calcium, which matters for bones and muscles."}},
+  {"id": "adrenal_glands", "name": {"fr": "Glandes surrénales", "en": "Adrenal glands"}, "latin": "Glandulae suprarenales", "color": "#5CC08A", "kw": "surrenale adrenaline stress cortisol",
+   "desc": {"fr": "Deux petites glandes posées sur les reins.", "en": "Two small glands sitting on top of the kidneys."},
+   "func": {"fr": "Elles produisent l'adrénaline (réaction rapide au danger) et le cortisol.", "en": "They produce adrenaline (fast reaction to danger) and cortisol."},
+   "fact": {"fr": "L'adrénaline fait battre ton cœur plus vite en une fraction de seconde.", "en": "Adrenaline makes your heart beat faster in a split second."}},
+  {"ref": "pancreas"}
+ ],
+ "tour": [
+  {"title": {"fr": "Les messagers chimiques", "en": "Chemical messengers"}, "body": {"fr": "Les hormones voyagent dans le sang et agissent à distance, parfois pendant des heures.", "en": "Hormones travel in the blood and act at a distance, sometimes for hours."}},
+  {"organ": "pituitary", "title": {"fr": "1. L'hypophyse", "en": "1. The pituitary"}, "body": {"fr": "La chef d'orchestre, juste sous le cerveau.", "en": "The conductor, just below the brain."}},
+  {"organ": "thyroid", "title": {"fr": "2. La thyroïde", "en": "2. The thyroid"}, "body": {"fr": "Le thermostat de l'énergie du corps.", "en": "The thermostat of the body's energy."}},
+  {"organ": "adrenal_glands", "title": {"fr": "3. Les surrénales", "en": "3. The adrenal glands"}, "body": {"fr": "Les glandes du stress et de l'action.", "en": "The glands of stress and action."}},
+  {"organ": "pancreas", "title": {"fr": "4. Le pancréas", "en": "4. The pancreas"}, "body": {"fr": "Il fabrique l'insuline qui règle le sucre du sang.", "en": "It makes insulin, which controls blood sugar."}}
+ ],
+ "quiz": {
+  "title": {"fr": "Quiz : les hormones", "en": "Quiz: hormones"},
+  "questions": [
+   {"type": "mcq", "prompt": {"fr": "Comment les hormones voyagent-elles ?", "en": "How do hormones travel?"}, "options": [{"fr": "Dans le sang", "en": "In the blood"}, {"fr": "Dans l'air", "en": "Through the air"}, {"fr": "Dans les os", "en": "Inside bones"}, {"fr": "Par les nerfs uniquement", "en": "Only through nerves"}], "correct": 0, "explanation": {"fr": "Elles sont libérées dans le sang par les glandes.", "en": "Glands release them into the blood."}},
+   {"type": "mcq", "prompt": {"fr": "Quelle hormone aide à s'endormir ?", "en": "Which hormone helps you fall asleep?"}, "options": [{"fr": "La mélatonine", "en": "Melatonin"}, {"fr": "L'adrénaline", "en": "Adrenaline"}, {"fr": "L'insuline", "en": "Insulin"}, {"fr": "La testostérone", "en": "Testosterone"}], "correct": 0, "explanation": {"fr": "La mélatonine est produite par l'épiphyse la nuit.", "en": "Melatonin is made by the pineal gland at night."}},
+   {"type": "mcq", "prompt": {"fr": "Où se trouvent les glandes surrénales ?", "en": "Where are the adrenal glands?"}, "options": [{"fr": "Sur les reins", "en": "On top of the kidneys"}, {"fr": "Dans le cou", "en": "In the neck"}, {"fr": "Dans le cerveau", "en": "In the brain"}, {"fr": "Dans les poumons", "en": "In the lungs"}], "correct": 0, "explanation": {"fr": "« Surrénale » veut dire « au-dessus du rein ».", "en": "\"Adrenal\" means \"next to the kidney\"."}},
+   {"type": "identify", "organ": "thyroid", "explanation": {"fr": "La thyroïde est à l'avant du cou.", "en": "The thyroid is at the front of the neck."}},
+   {"type": "identify", "organ": "adrenal_glands", "explanation": {"fr": "Les surrénales coiffent les reins.", "en": "The adrenal glands sit on the kidneys."}}
+  ]
+ }
+}

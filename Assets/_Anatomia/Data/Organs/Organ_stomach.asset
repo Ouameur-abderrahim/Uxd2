@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_stomach
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: stomach
+  displayName:
+    fr: Estomac
+    en: Stomach
+  latinName: Gaster
+  system: 4
+  layer: 7
+  color: {r: 0.8980392, g: 0.627451, b: 0.37254903, a: 1}
+  description:
+    fr: "Poche musculaire en forme de J, sous le diaphragme, \xE0 gauche."
+    en: A J-shaped muscular pouch below the diaphragm, on the left.
+  function:
+    fr: "Il brasse les aliments avec un suc acide qui commence la digestion des prot\xE9ines."
+    en: It churns food with an acidic juice that starts digesting proteins.
+  funFact:
+    fr: "La paroi de l'estomac se renouvelle tous les quelques jours pour ne pas
+      \xEAtre dig\xE9r\xE9e par son propre acide."
+    en: The stomach lining renews itself every few days so it is not digested by
+      its own acid.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: ventre suc gastrique

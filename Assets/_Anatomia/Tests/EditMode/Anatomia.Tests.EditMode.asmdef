@@ -1,0 +1,23 @@
+{
+  "name": "Anatomia.Tests.EditMode",
+  "rootNamespace": "Anatomia.Tests",
+  "references": [
+    "Anatomia.Runtime",
+    "Anatomia.Editor",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner",
+    "Unity.InferenceEngine"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}

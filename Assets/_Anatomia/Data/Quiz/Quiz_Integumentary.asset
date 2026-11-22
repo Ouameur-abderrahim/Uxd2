@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2b5ccd6e57b49c1a54ba4e983b42b5, type: 3}
+  m_Name: Quiz_Integumentary
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Education.QuizData
+  id: integumentary
+  title:
+    fr: 'Quiz : la peau'
+    en: 'Quiz: the skin'
+  questions:
+  - type: 0
+    prompt:
+      fr: Quel est le plus grand organe du corps ?
+      en: Which is the largest organ of the body?
+    options:
+    - fr: La peau
+      en: The skin
+    - fr: Le foie
+      en: The liver
+    - fr: Les poumons
+      en: The lungs
+    - fr: Le cerveau
+      en: The brain
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "La peau couvre environ 2 m\xB2."
+      en: "Skin covers about 2 m\xB2."
+  - type: 0
+    prompt:
+      fr: De quoi sont faits les ongles et les cheveux ?
+      en: What are nails and hair made of?
+    options:
+    - fr: "De k\xE9ratine"
+      en: Keratin
+    - fr: D'os
+      en: Bone
+    - fr: De muscle
+      en: Muscle
+    - fr: De cartilage
+      en: Cartilage
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "La k\xE9ratine est une prot\xE9ine solide."
+      en: Keratin is a tough protein.
+  - type: 0
+    prompt:
+      fr: "Comment la peau aide-t-elle \xE0 refroidir le corps ?"
+      en: How does skin help cool the body?
+    options:
+    - fr: Par la transpiration
+      en: By sweating
+    - fr: En changeant de couleur
+      en: By changing colour
+    - fr: "En s'\xE9paississant"
+      en: By thickening
+    - fr: Elle ne le fait pas
+      en: It doesn't
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "La sueur qui s'\xE9vapore emporte de la chaleur."
+      en: Evaporating sweat carries heat away.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Cheveux et poils \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Hair" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 3722e7f0f9ae7494ea24d2db3b0ebeee, type: 2}
+    explanation:
+      fr: "Les cheveux couvrent le haut de la t\xEAte."
+      en: Hair covers the top of the head.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Ongles \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Nails" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: d93b22d410d8847e688941a6e21a0773, type: 2}
+    explanation:
+      fr: Les ongles sont au bout des doigts et des orteils.
+      en: Nails are at the tips of the fingers and toes.

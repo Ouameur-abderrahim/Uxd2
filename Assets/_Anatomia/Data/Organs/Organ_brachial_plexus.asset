@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_brachial_plexus
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: brachial_plexus
+  displayName:
+    fr: Plexus brachial
+    en: Brachial plexus
+  latinName: Plexus brachialis
+  system: 5
+  layer: 6
+  color: {r: 0.9490196, g: 0.77254903, b: 0.36078432, a: 1}
+  description:
+    fr: "R\xE9seau de nerfs qui na\xEEt dans le cou et part vers le bras."
+    en: A network of nerves starting in the neck and heading to the arm.
+  function:
+    fr: "Il donne naissance \xE0 tous les nerfs du membre sup\xE9rieur."
+    en: It gives rise to all the nerves of the upper limb.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: plexus bras epaule

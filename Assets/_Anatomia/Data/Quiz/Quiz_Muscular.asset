@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2b5ccd6e57b49c1a54ba4e983b42b5, type: 3}
+  m_Name: Quiz_Muscular
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Education.QuizData
+  id: muscular
+  title:
+    fr: 'Quiz : les muscles'
+    en: 'Quiz: muscles'
+  questions:
+  - type: 0
+    prompt:
+      fr: Que relie un tendon ?
+      en: What does a tendon connect?
+    options:
+    - fr: "Un muscle \xE0 un os"
+      en: A muscle to a bone
+    - fr: Deux os
+      en: Two bones
+    - fr: "Le c\u0153ur aux poumons"
+      en: The heart to the lungs
+    - fr: Deux muscles
+      en: Two muscles
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Le tendon transmet la traction du muscle \xE0 l'os."
+      en: The tendon transmits the muscle's pull to the bone.
+  - type: 0
+    prompt:
+      fr: Quel muscle tend le coude ?
+      en: Which muscle straightens the elbow?
+    options:
+    - fr: Le biceps
+      en: The biceps
+    - fr: Le triceps
+      en: The triceps
+    - fr: "Le delto\xEFde"
+      en: The deltoid
+    - fr: "Le trap\xE8ze"
+      en: The trapezius
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: Le triceps tend le coude, le biceps le plie.
+      en: The triceps straightens the elbow, the biceps bends it.
+  - type: 0
+    prompt:
+      fr: Quel est le muscle le plus volumineux du corps ?
+      en: Which is the bulkiest muscle of the body?
+    options:
+    - fr: "Le c\u0153ur"
+      en: The heart
+    - fr: Le grand fessier
+      en: Gluteus maximus
+    - fr: Le biceps
+      en: The biceps
+    - fr: "Le mass\xE9ter"
+      en: The masseter
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: Le grand fessier, qui permet de se relever et de monter les escaliers.
+      en: The gluteus maximus, used to stand up and climb stairs.
+  - type: 0
+    prompt:
+      fr: Pourquoi les muscles travaillent-ils par paires ?
+      en: Why do muscles work in pairs?
+    options:
+    - fr: Parce qu'un muscle ne peut que tirer
+      en: Because a muscle can only pull
+    - fr: "Pour \xEAtre plus beaux"
+      en: To look better
+    - fr: "Parce qu'ils sont fatigu\xE9s"
+      en: Because they get tired
+    - fr: Ce n'est pas vrai
+      en: It isn't true
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: Un muscle raccourcit en tirant ; un autre doit tirer dans l'autre sens.
+      en: A muscle shortens by pulling; another must pull the other way.
+  - type: 0
+    prompt:
+      fr: "O\xF9 se trouve le quadriceps ?"
+      en: Where is the quadriceps?
+    options:
+    - fr: Dans le bras
+      en: In the arm
+    - fr: Dans le dos
+      en: In the back
+    - fr: "\xC0 l'avant de la cuisse"
+      en: At the front of the thigh
+    - fr: Dans le mollet
+      en: In the calf
+    correctIndex: 2
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Les quatre chefs du quadriceps sont \xE0 l'avant de la cuisse."
+      en: The four heads of the quadriceps are at the front of the thigh.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Biceps brachial \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Biceps brachii" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: c4c43b69d394e45809c10f5e42310361, type: 2}
+    explanation:
+      fr: "Le biceps est \xE0 l'avant du bras."
+      en: The biceps is at the front of the upper arm.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Delto\xEFde \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Deltoid" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: ff3113be1bfb84f30abc990e9aff0ba4, type: 2}
+    explanation:
+      fr: "Le delto\xEFde forme l'arrondi de l'\xE9paule."
+      en: The deltoid forms the round of the shoulder.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Gastrocn\xE9mien (jumeaux) \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Gastrocnemius" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: af3a53ed443c64c9bb366dfe1e4d8089, type: 2}
+    explanation:
+      fr: "Le gastrocn\xE9mien forme le mollet."
+      en: The gastrocnemius forms the calf.

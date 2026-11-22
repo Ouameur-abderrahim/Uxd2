@@ -1,0 +1,191 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2b5ccd6e57b49c1a54ba4e983b42b5, type: 3}
+  m_Name: Quiz_Respiratory
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Education.QuizData
+  id: respiratory
+  title:
+    fr: 'Quiz : la respiration'
+    en: 'Quiz: breathing'
+  questions:
+  - type: 0
+    prompt:
+      fr: Quel muscle est le principal moteur de la respiration ?
+      en: Which muscle is the main engine of breathing?
+    options:
+    - fr: Le diaphragme
+      en: The diaphragm
+    - fr: "Le c\u0153ur"
+      en: The heart
+    - fr: Le biceps
+      en: The biceps
+    - fr: L'estomac
+      en: The stomach
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Le diaphragme se contracte \xE0 chaque inspiration et fait entrer l'air
+        dans les poumons."
+      en: The diaphragm contracts with every breath in and draws air into the lungs.
+  - type: 0
+    prompt:
+      fr: "Combien de lobes poss\xE8de le poumon droit ?"
+      en: How many lobes does the right lung have?
+    options:
+    - fr: 2
+      en: 2
+    - fr: 3
+      en: 3
+    - fr: 4
+      en: 4
+    - fr: 5
+      en: 5
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Le poumon droit a 3 lobes ; le gauche n'en a que 2, pour laisser de la
+        place au c\u0153ur."
+      en: The right lung has 3 lobes; the left lung has only 2, to make room for
+        the heart.
+  - type: 0
+    prompt:
+      fr: Que se passe-t-il pendant l'inspiration ?
+      en: What happens when you breathe in?
+    options:
+    - fr: "Le diaphragme descend et les c\xF4tes se soul\xE8vent"
+      en: The diaphragm moves down and the ribs lift
+    - fr: "Le diaphragme monte et les c\xF4tes descendent"
+      en: The diaphragm moves up and the ribs go down
+    - fr: Les poumons rapetissent
+      en: The lungs get smaller
+    - fr: "La trach\xE9e se ferme"
+      en: The trachea closes
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Le diaphragme descend et les c\xF4tes montent : la cage thoracique s'agrandit
+        et l'air entre."
+      en: 'The diaphragm moves down and the ribs lift: the chest gets bigger and
+        air flows in.'
+  - type: 0
+    prompt:
+      fr: "Quel gaz passe de l'air vers le sang dans les alv\xE9oles ?"
+      en: Which gas passes from the air into the blood in the alveoli?
+    options:
+    - fr: "L'oxyg\xE8ne"
+      en: Oxygen
+    - fr: Le dioxyde de carbone
+      en: Carbon dioxide
+    - fr: L'azote
+      en: Nitrogen
+    - fr: "L'h\xE9lium"
+      en: Helium
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "L'oxyg\xE8ne entre dans le sang ; le dioxyde de carbone, lui, en sort
+        et est expir\xE9."
+      en: Oxygen enters the blood; carbon dioxide leaves it and is breathed out.
+  - type: 0
+    prompt:
+      fr: "Combien de paires de c\xF4tes poss\xE8de le corps humain ?"
+      en: How many pairs of ribs does the human body have?
+    options:
+    - fr: 10
+      en: 10
+    - fr: 12
+      en: 12
+    - fr: 14
+      en: 14
+    - fr: 24
+      en: 24
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "12 paires, soit 24 c\xF4tes : 7 vraies, 3 fausses et 2 flottantes de chaque
+        c\xF4t\xE9."
+      en: '12 pairs, so 24 ribs: 7 true, 3 false and 2 floating on each side.'
+  - type: 0
+    prompt:
+      fr: Pourquoi le poumon gauche est-il plus petit que le droit ?
+      en: Why is the left lung smaller than the right lung?
+    options:
+    - fr: "Pour laisser de la place au c\u0153ur"
+      en: To make room for the heart
+    - fr: Parce qu'il travaille moins
+      en: Because it works less
+    - fr: "Parce que le foie est \xE0 gauche"
+      en: Because the liver is on the left
+    - fr: Il n'est pas plus petit
+      en: It is not smaller
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Le c\u0153ur est l\xE9g\xE8rement d\xE9cal\xE9 vers la gauche : le poumon
+        gauche a m\xEAme une encoche, l'incisure cardiaque."
+      en: 'The heart sits slightly to the left: the left lung even has a notch, the
+        cardiac notch.'
+  - type: 0
+    prompt:
+      fr: "\xC0 quoi servent les anneaux de cartilage de la trach\xE9e ?"
+      en: What are the cartilage rings of the trachea for?
+    options:
+    - fr: "\xC0 fabriquer de l'air"
+      en: To make air
+    - fr: "\xC0 dig\xE9rer les aliments"
+      en: To digest food
+    - fr: "\xC0 l'emp\xEAcher de s'aplatir"
+      en: To stop it from collapsing
+    - fr: "\xC0 faire battre le c\u0153ur"
+      en: To make the heart beat
+    correctIndex: 2
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Ils gardent la trach\xE9e bien ouverte pour que l'air passe toujours."
+      en: They keep the trachea open so that air can always pass.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche le diaphragme sur le mod\xE8le."
+      en: 'Challenge: tap the diaphragm on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 54d56c2f7db9f48a780e8069ff9eb165, type: 2}
+    explanation:
+      fr: "Le diaphragme est le grand muscle en forme de d\xF4me situ\xE9 sous les
+        poumons."
+      en: The diaphragm is the large dome-shaped muscle below the lungs.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche la trach\xE9e sur le mod\xE8le."
+      en: 'Challenge: tap the trachea on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 15804d9412fdd42568792b854328ae4f, type: 2}
+    explanation:
+      fr: "La trach\xE9e est le tube annel\xE9 tout en haut du thorax, au-dessus
+        des bronches."
+      en: The trachea is the ringed tube at the very top of the chest, above the
+        bronchi.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche le poumon gauche. Attention : quand le mod\xE8le te fait
+        face, il est du c\xF4t\xE9 droit de ton \xE9cran !"
+      en: 'Challenge: tap the left lung. Careful: when the model faces you, it is
+        on the right side of your screen!'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 95faf5a7722f044378028ae1acff207a, type: 2}
+    explanation:
+      fr: "Le poumon gauche a deux lobes et une encoche pour le c\u0153ur. En anatomie,
+        \xAB gauche \xBB est toujours la gauche du patient."
+      en: The left lung has two lobes and a notch for the heart. In anatomy, "left"
+        always means the patient's left.

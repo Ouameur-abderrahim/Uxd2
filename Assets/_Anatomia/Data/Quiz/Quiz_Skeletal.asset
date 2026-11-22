@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2b5ccd6e57b49c1a54ba4e983b42b5, type: 3}
+  m_Name: Quiz_Skeletal
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Education.QuizData
+  id: skeletal
+  title:
+    fr: 'Quiz : le squelette'
+    en: 'Quiz: the skeleton'
+  questions:
+  - type: 0
+    prompt:
+      fr: "Combien d'os poss\xE8de environ un adulte ?"
+      en: About how many bones does an adult have?
+    options:
+    - fr: 106
+      en: 106
+    - fr: 206
+      en: 206
+    - fr: 306
+      en: 306
+    - fr: 1 000
+      en: 1,000
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Environ 206. Un b\xE9b\xE9 en a plus, car certains os se soudent en grandissant."
+      en: About 206. A baby has more, because some bones fuse as we grow.
+  - type: 0
+    prompt:
+      fr: Quel est l'os le plus long du corps ?
+      en: Which is the longest bone of the body?
+    options:
+    - fr: "L'hum\xE9rus"
+      en: The humerus
+    - fr: Le tibia
+      en: The tibia
+    - fr: "Le f\xE9mur"
+      en: The femur
+    - fr: La colonne
+      en: The spine
+    correctIndex: 2
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Le f\xE9mur, l'os de la cuisse."
+      en: The femur, the thigh bone.
+  - type: 0
+    prompt:
+      fr: "Quel os prot\xE8ge le cerveau ?"
+      en: Which bone protects the brain?
+    options:
+    - fr: Le sternum
+      en: The sternum
+    - fr: "Le cr\xE2ne"
+      en: The skull
+    - fr: La scapula
+      en: The scapula
+    - fr: Le bassin
+      en: The pelvis
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "La bo\xEEte cr\xE2nienne entoure et prot\xE8ge le cerveau."
+      en: The braincase surrounds and protects the brain.
+  - type: 0
+    prompt:
+      fr: Que relient les ligaments ?
+      en: What do ligaments connect?
+    options:
+    - fr: "Un muscle \xE0 un os"
+      en: A muscle to a bone
+    - fr: Deux os entre eux
+      en: Two bones together
+    - fr: Deux nerfs
+      en: Two nerves
+    - fr: La peau aux muscles
+      en: Skin to muscles
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: Les ligaments relient les os ; ce sont les tendons qui relient les muscles
+        aux os.
+      en: Ligaments connect bones; tendons connect muscles to bones.
+  - type: 0
+    prompt:
+      fr: "Quel os de l'avant-bras est du c\xF4t\xE9 du pouce ?"
+      en: Which forearm bone is on the thumb side?
+    options:
+    - fr: L'ulna
+      en: The ulna
+    - fr: Le radius
+      en: The radius
+    - fr: "L'hum\xE9rus"
+      en: The humerus
+    - fr: La fibula
+      en: The fibula
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Le radius est du c\xF4t\xE9 du pouce, l'ulna du c\xF4t\xE9 du petit doigt."
+      en: The radius is on the thumb side, the ulna on the little-finger side.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB F\xE9mur \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Femur" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: cf1495751665641d2a95d5b3416fbec2, type: 2}
+    explanation:
+      fr: "Le f\xE9mur est l'os de la cuisse."
+      en: The femur is the thigh bone.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Cr\xE2ne \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Skull" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 4802f69271f624ef696365cdc630722f, type: 2}
+    explanation:
+      fr: "Le cr\xE2ne est tout en haut du squelette."
+      en: The skull is at the very top of the skeleton.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Bassin \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Pelvis" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: bdabcd1b52ce5429a99e811175a98774, type: 2}
+    explanation:
+      fr: "Le bassin relie la colonne vert\xE9brale aux jambes."
+      en: The pelvis links the spine to the legs.

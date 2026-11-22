@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_cranial_nerves
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: cranial_nerves
+  displayName:
+    fr: "Nerfs cr\xE2niens"
+    en: Cranial nerves
+  latinName: Nervi craniales
+  system: 5
+  layer: 6
+  color: {r: 0.9490196, g: 0.77254903, b: 0.36078432, a: 1}
+  description:
+    fr: "Douze paires de nerfs qui partent directement de l'enc\xE9phale."
+    en: Twelve pairs of nerves leaving the brain directly.
+  function:
+    fr: "Ils servent \xE0 voir, entendre, sentir, go\xFBter, bouger le visage, et
+      le nerf vague r\xE8gle des organes du thorax et du ventre."
+    en: They are used to see, hear, smell, taste and move the face, and the vagus
+      nerve regulates chest and belly organs.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: nerf optique facial trijumeau vague

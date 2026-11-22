@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 623792762ef7449b3b415d0cff21d1e2, type: 3}
+  m_Name: System_Cardiovascular
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomySystemData
+  id: 3
+  displayName:
+    fr: "Syst\xE8me cardiovasculaire"
+    en: Cardiovascular system
+  description:
+    fr: "Le c\u0153ur pompe le sang dans un immense r\xE9seau d'art\xE8res et de
+      veines qui apporte l'oxyg\xE8ne et les nutriments \xE0 chaque cellule."
+    en: The heart pumps blood through a huge network of arteries and veins that brings
+      oxygen and nutrients to every cell.
+  accentColor: {r: 0.85882354, g: 0.23921569, b: 0.32156864, a: 1}
+  icon: heart
+  available: 1
+  hasDetailedModule: 0
+  defaultLayer: 5
+  organs:
+  - {fileID: 11400000, guid: d6f2bdf8b32d048ed8e848fceb8322f9, type: 2}
+  - {fileID: 11400000, guid: 99762c79de930493d96d1153291cedf9, type: 2}
+  - {fileID: 11400000, guid: 978f5a34b03144b60aa8e4546ed03a90, type: 2}
+  - {fileID: 11400000, guid: 73ba53f2231354974981875950041b52, type: 2}
+  - {fileID: 11400000, guid: bcbb1d37123364071a58d9f2cd87bd15, type: 2}
+  - {fileID: 11400000, guid: 7908791e02ec6425b996455ee0436c7c, type: 2}
+  - {fileID: 11400000, guid: 934048f7f80c5421c8e38f478a496f39, type: 2}
+  - {fileID: 11400000, guid: 4dcaf3ded31be47c0a514ea273db01eb, type: 2}
+  - {fileID: 11400000, guid: 28a90e0bacead4eee892ebda78efbb0f, type: 2}
+  - {fileID: 11400000, guid: eb447c42f51fa41cfad5aad5273fc6ca, type: 2}
+  - {fileID: 11400000, guid: d2cd087d1e28f4ce99d22df020132a9a, type: 2}
+  learningCards:
+  - title:
+      fr: Le grand voyage du sang
+      en: The great journey of blood
+    body:
+      fr: "Ton sang fait le tour du corps en environ une minute, pouss\xE9 par le
+        c\u0153ur."
+      en: Your blood travels round your body in about a minute, pushed by the heart.
+    organ: {fileID: 0}
+  - title:
+      fr: "1. Le c\u0153ur"
+      en: 1. The heart
+    body:
+      fr: "Une double pompe : \xE0 droite vers les poumons, \xE0 gauche vers le corps."
+      en: 'A double pump: on the right to the lungs, on the left to the body.'
+    organ: {fileID: 11400000, guid: d6f2bdf8b32d048ed8e848fceb8322f9, type: 2}
+  - title:
+      fr: 2. Les valves
+      en: 2. The valves
+    body:
+      fr: "Des portes \xE0 sens unique qui font avancer le sang dans le bon sens."
+      en: One-way doors keeping blood flowing the right way.
+    organ: {fileID: 11400000, guid: 99762c79de930493d96d1153291cedf9, type: 2}
+  - title:
+      fr: 3. L'aorte
+      en: 3. The aorta
+    body:
+      fr: L'autoroute principale qui part du ventricule gauche.
+      en: The main highway leaving the left ventricle.
+    organ: {fileID: 11400000, guid: 73ba53f2231354974981875950041b52, type: 2}
+  - title:
+      fr: 4. La petite circulation
+      en: 4. The pulmonary circulation
+    body:
+      fr: "Le sang passe dans les poumons pour prendre de l'oxyg\xE8ne et rendre
+        du dioxyde de carbone."
+      en: Blood passes through the lungs to take in oxygen and give off carbon dioxide.
+    organ: {fileID: 11400000, guid: 7908791e02ec6425b996455ee0436c7c, type: 2}
+  - title:
+      fr: 5. Le retour veineux
+      en: 5. The venous return
+    body:
+      fr: "Les veines rapportent le sang vers le c\u0153ur, aid\xE9es par les muscles
+        des jambes."
+      en: Veins bring blood back to the heart, helped by the leg muscles.
+    organ: {fileID: 11400000, guid: d2cd087d1e28f4ce99d22df020132a9a, type: 2}
+  quiz: {fileID: 11400000, guid: aa4b68f365a044fe3b9f200f4f3894ad, type: 2}

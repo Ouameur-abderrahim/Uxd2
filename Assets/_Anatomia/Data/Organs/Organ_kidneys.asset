@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_kidneys
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: kidneys
+  displayName:
+    fr: Reins
+    en: Kidneys
+  latinName: Renes
+  system: 6
+  layer: 7
+  color: {r: 0.65882355, g: 0.25882354, b: 0.23529412, a: 1}
+  description:
+    fr: "Deux organes en forme de haricot, de la taille d'un poing, en haut et \xE0
+      l'arri\xE8re du ventre. Le bassinet recueille l'urine."
+    en: Two bean-shaped organs, about the size of a fist, high at the back of the
+      abdomen. The renal pelvis collects the urine.
+  function:
+    fr: "Ils filtrent le sang, retirent les d\xE9chets et l'exc\xE8s d'eau, et r\xE8glent
+      le sel et la pression du sang."
+    en: They filter the blood, remove waste and excess water, and regulate salt and
+      blood pressure.
+  funFact:
+    fr: Tes reins filtrent environ 180 litres de sang par jour, mais ne produisent
+      qu'environ 1,5 litre d'urine.
+    en: Your kidneys filter about 180 litres of blood plasma a day but make only
+      about 1.5 litres of urine.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: rein bassinet nephron filtration

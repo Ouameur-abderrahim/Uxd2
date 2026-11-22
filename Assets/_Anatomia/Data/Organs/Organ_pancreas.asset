@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_pancreas
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: pancreas
+  displayName:
+    fr: "Pancr\xE9as"
+    en: Pancreas
+  latinName: Pancreas
+  system: 4
+  layer: 7
+  color: {r: 0.91764706, g: 0.7607843, b: 0.4862745, a: 1}
+  description:
+    fr: "Glande allong\xE9e derri\xE8re l'estomac."
+    en: An elongated gland behind the stomach.
+  function:
+    fr: "Il envoie des sucs digestifs dans l'intestin et fabrique l'insuline, qui
+      r\xE8gle le sucre dans le sang."
+    en: It sends digestive juices into the intestine and makes insulin, which controls
+      blood sugar.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: pancreas insuline enzymes

@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1168803207dac4de495d83de4f8abb42, type: 3}
+  m_Name: Anim_circulation
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Simulation.AnimationModuleData
+  id: circulation
+  title:
+    fr: Circulation sanguine
+    en: Blood circulation
+  description:
+    fr: "Deux circuits : la grande circulation vers le corps, la petite circulation
+      vers les poumons. Le trajet des particules est sch\xE9matique."
+    en: 'Two circuits: the systemic circulation to the body and the pulmonary circulation
+      to the lungs. The particle path is schematic.'
+  icon: pulse
+  cycleSeconds: 6
+  systems: 03000000
+  showOrgans: []
+  focusOrgan: 
+  tracks:
+  - effect: 1
+    targets:
+    - heart:LV
+    - aorta:C
+    - femoral_vessels:L
+    phase: 0
+    duty: 0.4
+    amount: 0.012
+    count: 6
+    color: {r: 0.9098039, g: 0.1254902, b: 0.18431373, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 1
+    targets:
+    - femoral_vessels:L
+    - venae_cavae:C
+    - heart:RA
+    phase: 0.4
+    duty: 0.35
+    amount: 0.012
+    count: 6
+    color: {r: 0.18431373, g: 0.35686275, b: 0.9098039, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 1
+    targets:
+    - heart:RV
+    - pulmonary_vessels:C
+    - heart:LA
+    phase: 0.75
+    duty: 0.25
+    amount: 0.01
+    count: 5
+    color: {r: 0.6039216, g: 0.35686275, b: 0.9098039, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 0
+    targets:
+    - aorta
+    - carotid_arteries
+    - arteries
+    - femoral_vessels
+    phase: 0
+    duty: 0.4
+    amount: 0.7
+    count: 1
+    color: {r: 1, g: 0.2509804, b: 0.3137255, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 0
+    targets:
+    - veins
+    - jugular_veins
+    - venae_cavae
+    phase: 0.4
+    duty: 0.35
+    amount: 0.7
+    count: 1
+    color: {r: 0.2509804, g: 0.4392157, b: 1, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 0
+    targets:
+    - pulmonary_vessels
+    phase: 0.75
+    duty: 0.25
+    amount: 0.8
+    count: 1
+    color: {r: 0.6901961, g: 0.4392157, b: 1, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  steps:
+  - time: 0
+    title:
+      fr: '1. Grande circulation : aller'
+      en: '1. Systemic circulation: out'
+    text:
+      fr: "Le ventricule gauche envoie le sang riche en oxyg\xE8ne dans l'aorte puis
+        dans les art\xE8res."
+      en: The left ventricle sends oxygen-rich blood into the aorta and then the
+        arteries.
+  - time: 0.4
+    title:
+      fr: 2. Retour veineux
+      en: 2. Venous return
+    text:
+      fr: "Le sang, appauvri en oxyg\xE8ne, revient par les veines et les veines
+        caves vers l'atrium droit."
+      en: Oxygen-poor blood returns through the veins and venae cavae to the right
+        atrium.
+  - time: 0.75
+    title:
+      fr: 3. Petite circulation
+      en: 3. Pulmonary circulation
+    text:
+      fr: "Le ventricule droit envoie le sang aux poumons, o\xF9 il se recharge en
+        oxyg\xE8ne, puis il revient \xE0 l'atrium gauche."
+      en: The right ventricle sends blood to the lungs, where it reloads with oxygen,
+        then it returns to the left atrium.
+  narration: {fileID: 0}

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_cerebellum
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: cerebellum
+  displayName:
+    fr: Cervelet
+    en: Cerebellum
+  latinName: Cerebellum
+  system: 5
+  layer: 6
+  color: {r: 0.8862745, g: 0.6509804, b: 0.7058824, a: 1}
+  description:
+    fr: "Le \xAB petit cerveau \xBB, situ\xE9 \xE0 l'arri\xE8re et sous le cerveau."
+    en: The "little brain", at the back of and below the cerebrum.
+  function:
+    fr: "Il coordonne les mouvements et l'\xE9quilibre : c'est gr\xE2ce \xE0 lui
+      que tu fais du v\xE9lo sans r\xE9fl\xE9chir."
+    en: 'It coordinates movement and balance: it is what lets you ride a bike without
+      thinking.'
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: equilibre coordination

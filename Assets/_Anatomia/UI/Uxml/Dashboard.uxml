@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="dashboard" class="screen screen--dark">
+        <ui:VisualElement class="topbar topbar--dark">
+            <ui:Button name="btn-back" class="icon-button btn--glass"><Anatomia.UI.IconElement icon="back" /></ui:Button>
+            <ui:Label text="#dash.title" class="topbar__title" />
+        </ui:VisualElement>
+        <ui:ScrollView class="fill" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+            <ui:VisualElement class="dash">
+                <ui:VisualElement class="dash__overall">
+                    <ui:Label name="dash-overall" class="results-score" />
+                    <ui:Label text="#dash.overall" class="text-dim dash__center" />
+                    <ui:VisualElement class="progress dash__bar"><ui:VisualElement name="dash-overall-fill" class="progress__fill" /></ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="stats">
+                    <ui:VisualElement class="stat"><ui:Label name="dash-organs" class="stat__value" /><ui:Label text="#dash.organs" class="stat__label" /></ui:VisualElement>
+                    <ui:VisualElement class="stat"><ui:Label name="dash-quizzes" class="stat__value" /><ui:Label text="#dash.quizzes" class="stat__label" /></ui:VisualElement>
+                    <ui:VisualElement class="stat"><ui:Label name="dash-tours" class="stat__value" /><ui:Label text="#dash.tours" class="stat__label" /></ui:VisualElement>
+                    <ui:VisualElement class="stat"><ui:Label name="dash-anims" class="stat__value" /><ui:Label text="#dash.animations" class="stat__label" /></ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label text="#dash.systems" class="overline dash__section" />
+                <ui:VisualElement name="dash-systems" class="dash__systems" />
+                <ui:Label text="#dash.history" class="overline dash__section" />
+                <ui:VisualElement name="dash-history" class="dash__history" />
+                <ui:Label name="dash-history-empty" text="#dash.history_empty" class="text-dim" />
+            </ui:VisualElement>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

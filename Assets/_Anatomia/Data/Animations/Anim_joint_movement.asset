@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1168803207dac4de495d83de4f8abb42, type: 3}
+  m_Name: Anim_joint_movement
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Simulation.AnimationModuleData
+  id: joint_movement
+  title:
+    fr: Mouvements articulaires
+    en: Joint movements
+  description:
+    fr: 'Flexion du coude gauche et du genou droit : les os tournent autour de l''articulation.'
+    en: 'Bending of the left elbow and right knee: the bones turn around the joint.'
+  icon: bone
+  cycleSeconds: 4
+  systems: 00000000
+  showOrgans: []
+  focusOrgan: 
+  tracks:
+  - effect: 3
+    targets:
+    - radius:L
+    - ulna:L
+    - hand_bones:L
+    phase: 0
+    duty: 1
+    amount: -110
+    count: 1
+    color: {r: 1, g: 0.8235294, b: 0.47843137, a: 1}
+    pivot: humerus:L
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 3
+    targets:
+    - tibia:R
+    - fibula:R
+    - foot_bones:R
+    phase: 0
+    duty: 1
+    amount: 95
+    count: 1
+    color: {r: 1, g: 0.8235294, b: 0.47843137, a: 1}
+    pivot: femur:R
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  steps:
+  - time: 0
+    title:
+      fr: Flexion
+      en: Flexion
+    text:
+      fr: "Le coude et le genou sont des articulations \xAB en charni\xE8re \xBB
+        : elles bougent surtout dans un seul plan."
+      en: 'The elbow and knee are hinge joints: they mostly move in a single plane.'
+  - time: 0.5
+    title:
+      fr: Extension
+      en: Extension
+    text:
+      fr: "Les os reviennent en ligne droite. Les ligaments emp\xEAchent l'articulation
+        d'aller trop loin."
+      en: The bones straighten again. Ligaments stop the joint from going too far.
+  narration: {fileID: 0}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_sternum
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: sternum
+  displayName:
+    fr: Sternum
+    en: Sternum
+  latinName: Sternum
+  system: 0
+  layer: 0
+  color: {r: 0.93, g: 0.9, b: 0.82, a: 1}
+  description:
+    fr: "Le sternum est un os plat au milieu de ta poitrine. Il a trois parties :
+      le manubrium en haut, le corps au milieu et le processus xipho\xEFde en bas."
+    en: 'The sternum (breastbone) is a flat bone in the middle of your chest. It
+      has three parts: the manubrium at the top, the body in the middle and the xiphoid
+      process at the bottom.'
+  function:
+    fr: "Il prot\xE8ge le c\u0153ur et sert d'attache aux c\xF4tes. Pendant l'inspiration,
+      il avance et monte l\xE9g\xE8rement."
+    en: It protects the heart and anchors the ribs. When you breathe in, it moves
+      slightly forward and up.
+  funFact:
+    fr: Chez l'adulte, le sternum mesure environ 17 cm de long.
+    en: In adults, the sternum is about 17 cm long.
+  breathingRole:
+    fr: "Il avance et monte, comme la poign\xE9e d'une pompe."
+    en: It moves forward and up, like a pump handle.
+  keywords: 

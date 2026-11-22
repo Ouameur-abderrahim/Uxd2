@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_thyroid
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: thyroid
+  displayName:
+    fr: "Thyro\xEFde"
+    en: Thyroid gland
+  latinName: Glandula thyroidea
+  system: 8
+  layer: 7
+  color: {r: 0.30980393, g: 0.7019608, b: 0.4862745, a: 1}
+  description:
+    fr: "Glande en forme de papillon \xE0 l'avant du cou, sous le larynx."
+    en: A butterfly-shaped gland at the front of the neck, below the larynx.
+  function:
+    fr: "Ses hormones r\xE8glent la vitesse \xE0 laquelle le corps utilise l'\xE9nergie."
+    en: Its hormones set how fast the body uses energy.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: thyroide papillon cou

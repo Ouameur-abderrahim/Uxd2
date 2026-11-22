@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 623792762ef7449b3b415d0cff21d1e2, type: 3}
+  m_Name: System_Endocrine
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomySystemData
+  id: 8
+  displayName:
+    fr: "Syst\xE8me endocrinien"
+    en: Endocrine system
+  description:
+    fr: "Les glandes endocrines lib\xE8rent dans le sang des hormones, des messagers
+      chimiques qui r\xE8glent la croissance, l'\xE9nergie, le stress ou le sommeil."
+    en: 'Endocrine glands release hormones into the blood: chemical messengers that
+      control growth, energy, stress and sleep.'
+  accentColor: {r: 0.30980393, g: 0.7019608, b: 0.4862745, a: 1}
+  icon: gland
+  available: 1
+  hasDetailedModule: 0
+  defaultLayer: 7
+  organs:
+  - {fileID: 11400000, guid: e26dbcca35b084319879f5965ea91e6a, type: 2}
+  - {fileID: 11400000, guid: 80cc316c7a39a4012a7cc2cb326f164a, type: 2}
+  - {fileID: 11400000, guid: d2301bdbfe9254557b2deaa655407741, type: 2}
+  - {fileID: 11400000, guid: d1d0d23ccecb647d382b0be2bf3297ca, type: 2}
+  - {fileID: 11400000, guid: 3a0c077e63dad4392ae175dd231e305a, type: 2}
+  - {fileID: 11400000, guid: 519717949a77b4c8f88910fea45c7f37, type: 2}
+  learningCards:
+  - title:
+      fr: Les messagers chimiques
+      en: Chemical messengers
+    body:
+      fr: "Les hormones voyagent dans le sang et agissent \xE0 distance, parfois
+        pendant des heures."
+      en: Hormones travel in the blood and act at a distance, sometimes for hours.
+    organ: {fileID: 0}
+  - title:
+      fr: 1. L'hypophyse
+      en: 1. The pituitary
+    body:
+      fr: La chef d'orchestre, juste sous le cerveau.
+      en: The conductor, just below the brain.
+    organ: {fileID: 11400000, guid: e26dbcca35b084319879f5965ea91e6a, type: 2}
+  - title:
+      fr: "2. La thyro\xEFde"
+      en: 2. The thyroid
+    body:
+      fr: "Le thermostat de l'\xE9nergie du corps."
+      en: The thermostat of the body's energy.
+    organ: {fileID: 11400000, guid: d2301bdbfe9254557b2deaa655407741, type: 2}
+  - title:
+      fr: "3. Les surr\xE9nales"
+      en: 3. The adrenal glands
+    body:
+      fr: Les glandes du stress et de l'action.
+      en: The glands of stress and action.
+    organ: {fileID: 11400000, guid: 3a0c077e63dad4392ae175dd231e305a, type: 2}
+  - title:
+      fr: "4. Le pancr\xE9as"
+      en: 4. The pancreas
+    body:
+      fr: "Il fabrique l'insuline qui r\xE8gle le sucre du sang."
+      en: It makes insulin, which controls blood sugar.
+    organ: {fileID: 11400000, guid: 519717949a77b4c8f88910fea45c7f37, type: 2}
+  quiz: {fileID: 11400000, guid: 7eae122727b3c4b6787d7fbfbdca325e, type: 2}

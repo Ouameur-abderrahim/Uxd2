@@ -1,0 +1,43 @@
+{
+ "system": "sensory", "order": 5, "icon": "eye", "color": "#3FB6C9", "defaultLayer": "Nerves",
+ "name": {"fr": "Organes des sens", "en": "Sense organs"},
+ "description": {"fr": "Les yeux, les oreilles et les autres organes des sens captent la lumière, les sons, les odeurs, les goûts et le toucher, puis envoient l'information au cerveau.", "en": "The eyes, ears and other sense organs pick up light, sound, smells, tastes and touch, then send the information to the brain."},
+ "organs": [
+  {"id": "eyes", "name": {"fr": "Yeux", "en": "Eyes"}, "latin": "Bulbus oculi", "color": "#F4F1EA", "kw": "oeil cornee iris cristallin retine sclere vue",
+   "desc": {"fr": "Le globe oculaire comprend la cornée, l'iris, le cristallin, le corps vitré et la rétine, protégés par la sclère blanche.", "en": "The eyeball includes the cornea, iris, lens, vitreous body and retina, protected by the white sclera."},
+   "func": {"fr": "La cornée et le cristallin forment une image sur la rétine, qui la transforme en messages nerveux envoyés par le nerf optique.", "en": "The cornea and lens focus an image on the retina, which turns it into nerve signals sent along the optic nerve."},
+   "fact": {"fr": "L'image sur ta rétine est à l'envers : c'est ton cerveau qui la remet à l'endroit.", "en": "The image on your retina is upside down: your brain turns it the right way up."}},
+  {"id": "lacrimal_apparatus", "name": {"fr": "Appareil lacrymal", "en": "Lacrimal apparatus"}, "latin": "Apparatus lacrimalis", "color": "#9ED7E6", "kw": "larmes glande lacrymale",
+   "desc": {"fr": "La glande lacrymale et les petits conduits qui évacuent les larmes vers le nez.", "en": "The tear gland and the small ducts that drain tears into the nose."},
+   "func": {"fr": "Les larmes nettoient, nourrissent et protègent la cornée.", "en": "Tears clean, feed and protect the cornea."},
+   "fact": {"fr": "Quand tu pleures, ton nez coule parce que les larmes s'y écoulent.", "en": "When you cry, your nose runs because tears drain into it."}},
+  {"id": "external_ear", "name": {"fr": "Oreille externe (pavillon)", "en": "External ear (auricle)"}, "latin": "Auricula", "color": "#E8B49A", "kw": "pavillon oreille lobe helix",
+   "desc": {"fr": "Le pavillon est fait de cartilage couvert de peau.", "en": "The auricle is made of cartilage covered with skin."},
+   "func": {"fr": "Il capte les sons et les dirige vers le conduit auditif.", "en": "It collects sounds and directs them into the ear canal."}},
+  {"id": "ossicles", "name": {"fr": "Osselets de l'oreille", "en": "Ear ossicles"}, "latin": "Ossicula auditus", "color": "#E3D3B0", "kw": "marteau enclume etrier oreille moyenne",
+   "desc": {"fr": "Le marteau, l'enclume et l'étrier, dans l'oreille moyenne.", "en": "The hammer (malleus), anvil (incus) and stirrup (stapes), in the middle ear."},
+   "func": {"fr": "Ils transmettent et amplifient les vibrations du tympan jusqu'à l'oreille interne.", "en": "They pass on and amplify vibrations from the eardrum to the inner ear."},
+   "fact": {"fr": "L'étrier est le plus petit os du corps : environ 3 mm.", "en": "The stapes is the smallest bone in the body: about 3 mm."}},
+  {"id": "inner_ear", "name": {"fr": "Oreille interne et tympan", "en": "Inner ear and eardrum"}, "latin": "Auris interna", "color": "#B7A6E6", "kw": "cochlee vestibule tympan equilibre trompe",
+   "desc": {"fr": "Le tympan, la cochlée en forme d'escargot et le vestibule, ainsi que la trompe auditive.", "en": "The eardrum, the snail-shaped cochlea and the vestibule, plus the auditory tube."},
+   "func": {"fr": "La cochlée transforme les sons en messages nerveux ; le vestibule détecte les mouvements de la tête pour l'équilibre.", "en": "The cochlea turns sounds into nerve signals; the vestibule senses head movements for balance."}}
+ ],
+ "tour": [
+  {"title": {"fr": "Tes capteurs", "en": "Your sensors"}, "body": {"fr": "Les organes des sens sont des capteurs reliés au cerveau par des nerfs.", "en": "Sense organs are sensors connected to the brain by nerves."}},
+  {"organ": "eyes", "title": {"fr": "1. L'œil", "en": "1. The eye"}, "body": {"fr": "Comme un appareil photo : une lentille et un capteur, la rétine.", "en": "Like a camera: a lens and a sensor, the retina."}},
+  {"organ": "external_ear", "title": {"fr": "2. Le pavillon", "en": "2. The auricle"}, "body": {"fr": "Il capte les sons comme une antenne.", "en": "It collects sounds like an antenna."}},
+  {"organ": "ossicles", "title": {"fr": "3. Les osselets", "en": "3. The ossicles"}, "body": {"fr": "Trois minuscules os qui amplifient les vibrations.", "en": "Three tiny bones amplifying vibrations."}},
+  {"organ": "inner_ear", "title": {"fr": "4. L'oreille interne", "en": "4. The inner ear"}, "body": {"fr": "Elle sert à entendre… et à garder l'équilibre !", "en": "It is used for hearing… and for balance!"}}
+ ],
+ "quiz": {
+  "title": {"fr": "Quiz : les sens", "en": "Quiz: the senses"},
+  "questions": [
+   {"type": "mcq", "prompt": {"fr": "Quelle partie de l'œil transforme la lumière en messages nerveux ?", "en": "Which part of the eye turns light into nerve signals?"}, "options": [{"fr": "La rétine", "en": "The retina"}, {"fr": "L'iris", "en": "The iris"}, {"fr": "Les cils", "en": "The eyelashes"}, {"fr": "La sclère", "en": "The sclera"}], "correct": 0, "explanation": {"fr": "La rétine contient les cellules sensibles à la lumière.", "en": "The retina contains the light-sensitive cells."}},
+   {"type": "mcq", "prompt": {"fr": "Quel est le plus petit os du corps ?", "en": "Which is the smallest bone of the body?"}, "options": [{"fr": "L'étrier", "en": "The stapes"}, {"fr": "La rotule", "en": "The kneecap"}, {"fr": "Une phalange", "en": "A phalanx"}, {"fr": "L'os hyoïde", "en": "The hyoid"}], "correct": 0, "explanation": {"fr": "L'étrier, dans l'oreille moyenne, mesure environ 3 mm.", "en": "The stapes, in the middle ear, is about 3 mm long."}},
+   {"type": "mcq", "prompt": {"fr": "Quel organe aide aussi à garder l'équilibre ?", "en": "Which organ also helps with balance?"}, "options": [{"fr": "L'oreille interne", "en": "The inner ear"}, {"fr": "Le nez", "en": "The nose"}, {"fr": "La langue", "en": "The tongue"}, {"fr": "Les ongles", "en": "The nails"}], "correct": 0, "explanation": {"fr": "Le vestibule détecte les mouvements de la tête.", "en": "The vestibule senses head movements."}},
+   {"type": "mcq", "prompt": {"fr": "À quoi servent les larmes ?", "en": "What are tears for?"}, "options": [{"fr": "À protéger et nettoyer l'œil", "en": "To protect and clean the eye"}, {"fr": "À mieux entendre", "en": "To hear better"}, {"fr": "À digérer", "en": "To digest"}, {"fr": "À rien", "en": "Nothing"}], "correct": 0, "explanation": {"fr": "Elles humidifient et nettoient la cornée en permanence.", "en": "They constantly moisten and clean the cornea."}},
+   {"type": "identify", "organ": "eyes", "explanation": {"fr": "Les yeux sont dans les orbites du crâne.", "en": "The eyes sit in the skull's orbits."}},
+   {"type": "identify", "organ": "external_ear", "explanation": {"fr": "Le pavillon est sur le côté de la tête.", "en": "The auricle is on the side of the head."}}
+  ]
+ }
+}

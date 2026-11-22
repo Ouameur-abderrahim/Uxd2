@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_lymph_nodes
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: lymph_nodes
+  displayName:
+    fr: "N\u0153uds lymphatiques (ganglions)"
+    en: Lymph nodes
+  latinName: Nodi lymphoidei
+  system: 9
+  layer: 7
+  color: {r: 0.56078434, g: 0.7607843, b: 0.36862746, a: 1}
+  description:
+    fr: Des centaines de petits renflements le long des vaisseaux lymphatiques, nombreux
+      dans le cou, les aisselles et l'aine.
+    en: Hundreds of small swellings along the lymph vessels, many in the neck, armpits
+      and groin.
+  function:
+    fr: Ils filtrent la lymphe et abritent des globules blancs qui attaquent les
+      microbes.
+    en: They filter lymph and house white blood cells that attack germs.
+  funFact:
+    fr: 'Quand tu es malade, tes ganglions du cou peuvent gonfler : ils travaillent
+      dur !'
+    en: 'When you are ill, the nodes in your neck can swell: they are working hard!'
+  breathingRole:
+    fr: 
+    en: 
+  keywords: ganglion lymphe

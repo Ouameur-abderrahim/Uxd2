@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_salivary_glands
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: salivary_glands
+  displayName:
+    fr: Glandes salivaires
+    en: Salivary glands
+  latinName: Glandulae salivariae
+  system: 4
+  layer: 7
+  color: {r: 0.9098039, g: 0.7607843, b: 0.47843137, a: 1}
+  description:
+    fr: 'Trois paires de glandes : parotides, submandibulaires et sublinguales.'
+    en: 'Three pairs of glands: parotid, submandibular and sublingual.'
+  function:
+    fr: "Elles produisent la salive qui humidifie les aliments et commence \xE0 dig\xE9rer
+      l'amidon."
+    en: They make saliva, which moistens food and starts to digest starch.
+  funFact:
+    fr: Tu produis environ 1 litre de salive par jour.
+    en: You make about 1 litre of saliva a day.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: parotide sublinguale submandibulaire salive

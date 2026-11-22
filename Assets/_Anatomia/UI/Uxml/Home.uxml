@@ -1,0 +1,92 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="home" class="screen screen--dark home">
+        <ui:VisualElement class="orb orb--a" picking-mode="Ignore" />
+        <ui:VisualElement class="orb orb--b" picking-mode="Ignore" />
+        <ui:VisualElement class="home__header">
+            <ui:VisualElement class="brand-badge"><Anatomia.UI.IconElement icon="sparkle" class="home__logo" /></ui:VisualElement>
+            <ui:VisualElement>
+                <ui:Label text="Anatomia" class="home__brand" />
+                <ui:Label text="#kids.brand" class="home__brand-note" />
+            </ui:VisualElement>
+            <ui:VisualElement class="spacer" />
+            <ui:Button name="btn-lang" text="EN" class="pill-button" />
+            <ui:Button name="btn-credits" class="icon-button icon-button--small btn--glass">
+                <Anatomia.UI.IconElement icon="info" />
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:ScrollView class="home__scroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+            <ui:VisualElement class="home__content">
+                <ui:Label text="#home.greeting" class="title-l home__greeting" />
+                <ui:Label text="#home.subtitle" class="text-dim home__subtitle" />
+                <ui:VisualElement name="home-atlas-card" class="hero hero--atlas">
+                    <ui:VisualElement class="adventure-copy">
+                        <ui:Label text="#home.atlas_overline" class="overline adventure-tag" />
+                        <ui:Label text="#home.atlas_title" class="adventure-title" />
+                        <ui:Label text="#home.atlas_desc" class="adventure-desc" />
+                        <ui:VisualElement class="adventure-facts">
+                            <ui:VisualElement class="fact-chip"><Anatomia.UI.IconElement icon="eye" /><ui:Label text="#kids.observe" /></ui:VisualElement>
+                            <ui:VisualElement class="fact-chip"><Anatomia.UI.IconElement icon="play" /><ui:Label text="#kids.animate" /></ui:VisualElement>
+                            <ui:VisualElement class="fact-chip"><Anatomia.UI.IconElement icon="quiz" /><ui:Label text="#kids.play" /></ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:Button name="btn-atlas" text="#home.atlas_start" class="btn adventure-start" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="buddy-scene" picking-mode="Ignore">
+                        <ui:VisualElement class="buddy-orbit" picking-mode="Ignore" />
+                        <Anatomia.UI.IconElement icon="sparkle" class="buddy-spark buddy-spark--one" />
+                        <Anatomia.UI.IconElement icon="sparkle" class="buddy-spark buddy-spark--two" />
+                        <ui:VisualElement class="buddy-sticker buddy-sticker--heart"><Anatomia.UI.IconElement icon="heart" /></ui:VisualElement>
+                        <ui:VisualElement class="buddy-sticker buddy-sticker--brain"><Anatomia.UI.IconElement icon="brain" /></ui:VisualElement>
+                        <ui:VisualElement class="buddy-shadow" picking-mode="Ignore" />
+                        <ui:VisualElement class="buddy-arm buddy-arm--left" picking-mode="Ignore" />
+                        <ui:VisualElement class="buddy-arm buddy-arm--right" picking-mode="Ignore" />
+                        <ui:VisualElement class="buddy-leg buddy-leg--left" picking-mode="Ignore" />
+                        <ui:VisualElement class="buddy-leg buddy-leg--right" picking-mode="Ignore" />
+                        <ui:VisualElement class="buddy-body" picking-mode="Ignore"><Anatomia.UI.IconElement icon="lungs" class="buddy-lungs" /></ui:VisualElement>
+                        <ui:VisualElement class="buddy-head" picking-mode="Ignore">
+                            <ui:VisualElement class="buddy-hair" picking-mode="Ignore" />
+                            <ui:VisualElement class="buddy-eye buddy-eye--left" picking-mode="Ignore" />
+                            <ui:VisualElement class="buddy-eye buddy-eye--right" picking-mode="Ignore" />
+                            <ui:VisualElement class="buddy-cheek buddy-cheek--left" picking-mode="Ignore" />
+                            <ui:VisualElement class="buddy-cheek buddy-cheek--right" picking-mode="Ignore" />
+                            <ui:VisualElement class="buddy-smile" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:Label text="#kids.buddy" class="buddy-caption" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="section-heading"><Anatomia.UI.IconElement icon="sparkle" /><ui:Label text="#kids.next" class="title-m" /></ui:VisualElement>
+                <ui:VisualElement class="home__activities">
+                    <ui:VisualElement name="home-continue-card" class="hero mission-card">
+                        <ui:VisualElement class="hero__top">
+                            <ui:VisualElement class="hero__badge"><Anatomia.UI.IconElement icon="lungs" /></ui:VisualElement>
+                            <ui:VisualElement class="mission-heading">
+                                <ui:Label text="#home.featured" class="overline" />
+                                <ui:Label name="home-system-name" text="" class="hero__name" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:Label text="#home.featured_desc" class="text-dim" />
+                        <ui:VisualElement class="spacer" />
+                        <ui:Label name="home-progress-label" text="0 %" class="hero__progress-label" />
+                        <ui:VisualElement class="progress"><ui:VisualElement name="home-progress-fill" class="progress__fill" /></ui:VisualElement>
+                        <ui:Button name="btn-continue" text="#home.start_ar" class="btn" />
+                        <ui:Button name="btn-continue-3d" text="#home.start_3d" class="btn btn--glass" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="home__grid">
+                        <ui:Button name="btn-systems" class="tile tile--worlds">
+                            <ui:VisualElement class="tile-badge"><Anatomia.UI.IconElement icon="layers" /></ui:VisualElement>
+                            <ui:Label text="#home.systems" class="tile-title" />
+                            <ui:Label text="#kids.worlds_desc" class="tile-note" />
+                            <ui:Label text="#kids.discover" class="tile-link" />
+                        </ui:Button>
+                        <ui:Button name="btn-progress" class="tile tile--last">
+                            <ui:VisualElement class="tile-badge"><Anatomia.UI.IconElement icon="trophy" /></ui:VisualElement>
+                            <ui:Label text="#home.progress" class="tile-title" />
+                            <ui:Label text="#kids.progress_desc" class="tile-note" />
+                            <ui:Label text="#kids.see_progress" class="tile-link" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="home__status"><Anatomia.UI.IconElement icon="cube" /><ui:Label name="home-ar-status" text="" /></ui:VisualElement>
+            </ui:VisualElement>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

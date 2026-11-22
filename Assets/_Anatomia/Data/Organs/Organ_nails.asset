@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_nails
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: nails
+  displayName:
+    fr: Ongles
+    en: Nails
+  latinName: Ungues
+  system: 10
+  layer: 4
+  color: {r: 0.9529412, g: 0.8509804, b: 0.8117647, a: 1}
+  description:
+    fr: "Plaques de k\xE9ratine au bout des doigts et des orteils."
+    en: Keratin plates at the tips of fingers and toes.
+  function:
+    fr: "Ils prot\xE8gent le bout des doigts et aident \xE0 saisir les petits objets."
+    en: They protect fingertips and help pick up small objects.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: ongle

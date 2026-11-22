@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_soleus
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: soleus
+  displayName:
+    fr: "Sol\xE9aire"
+    en: Soleus
+  latinName: Musculus soleus
+  system: 1
+  layer: 1
+  color: {r: 0.7490196, g: 0.32156864, b: 0.3019608, a: 1}
+  description:
+    fr: "Muscle plat du mollet, sous le gastrocn\xE9mien."
+    en: A flat calf muscle beneath the gastrocnemius.
+  function:
+    fr: "Il garde l'\xE9quilibre debout et aide \xE0 pousser sur la pointe des pieds."
+    en: It keeps you balanced when standing and helps you push onto your toes.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: mollet calf

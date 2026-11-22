@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 941e3302b4940496895176f77555fa90, type: 3}
+  m_Name: SystemCatalog
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomyCatalog
+  systems:
+  - {fileID: 11400000, guid: 24c0126d5153045d79ec8fc8d901c99a, type: 2}
+  - {fileID: 11400000, guid: 2b9e719fba73f4e6ba2a07cf1c21960a, type: 2}
+  - {fileID: 11400000, guid: 00b420be0955f4e72b025102e830dc02, type: 2}
+  - {fileID: 11400000, guid: 72d0b6c967d3643b686a5b243a431568, type: 2}
+  - {fileID: 11400000, guid: 678110eb7c6d3482a8dffadc4857757e, type: 2}
+  - {fileID: 11400000, guid: f0be9407eb3c7468aa9ced29f5c31602, type: 2}
+  - {fileID: 11400000, guid: 79e65a3a0d82843c78c7821619fe794b, type: 2}
+  - {fileID: 11400000, guid: 07cf589642a7c4e5997076b20ae0bb25, type: 2}
+  - {fileID: 11400000, guid: ebc32db3ac2ca40f484b5a25363666a8, type: 2}
+  - {fileID: 11400000, guid: a66d5b07722924dd2a83dd2fd07a0480, type: 2}
+  - {fileID: 11400000, guid: c722203065e8e46a386d466d7634ae1c, type: 2}
+  - {fileID: 11400000, guid: a1ad5f13d3c554576b89450b748c87ee, type: 2}
+  animations:
+  - {fileID: 11400000, guid: 26eb161dc2349455093e2034ce44acc1, type: 2}
+  - {fileID: 11400000, guid: 453e9731f0c4d4b8ea005e663a3e880c, type: 2}
+  - {fileID: 11400000, guid: b9d061d4ec6e049ef888b0cba67794e4, type: 2}
+  - {fileID: 11400000, guid: 418f612597bb14d8ba249ba8054a0461, type: 2}
+  - {fileID: 11400000, guid: 470aad44ed4884894832e8aafb00c452, type: 2}
+  - {fileID: 11400000, guid: 17a523ef02f6341b68c034fe23f587e1, type: 2}
+  - {fileID: 11400000, guid: 5685b81f1383745d8991c6af811f4f36, type: 2}
+  - {fileID: 11400000, guid: 61dacfc0b42b0452c855a6f15432ea0b, type: 2}

@@ -1,0 +1,33 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="quiz" class="screen" picking-mode="Ignore">
+        <ui:VisualElement class="topbar" picking-mode="Ignore">
+            <ui:Button name="btn-back" class="icon-button"><Anatomia.UI.IconElement icon="close" /></ui:Button>
+            <ui:Label text="#quiz.title" class="topbar__title" />
+        </ui:VisualElement>
+        <ui:VisualElement class="quiz-top" picking-mode="Ignore">
+            <ui:VisualElement class="quiz-top__row" picking-mode="Ignore">
+                <ui:Label name="quiz-progress-label" class="chip" picking-mode="Ignore" />
+                <ui:Label name="quiz-score" class="chip chip--success" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement class="progress" picking-mode="Ignore">
+                <ui:VisualElement name="quiz-progress-fill" class="progress__fill" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="quiz-card" class="panel quiz-card">
+            <ui:ScrollView mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+                <ui:Label name="quiz-type" class="chip chip--light quiz-type" />
+                <ui:Label name="quiz-prompt" class="quiz-prompt" />
+                <ui:Label name="quiz-identify-hint" text="#quiz.identify_hint" class="quiz-identify-hint" />
+                <ui:VisualElement name="quiz-options" />
+                <ui:VisualElement name="quiz-feedback" class="feedback">
+                    <ui:VisualElement class="feedback__head">
+                        <Anatomia.UI.IconElement name="feedback-icon" icon="check" class="feedback__icon" />
+                        <ui:Label name="feedback-title" class="feedback__title" />
+                    </ui:VisualElement>
+                    <ui:Label name="feedback-text" class="feedback__text" />
+                    <ui:Button name="btn-next" class="btn btn--block"><ui:Label text="#quiz.next" /><Anatomia.UI.IconElement icon="forward" /></ui:Button>
+                </ui:VisualElement>
+            </ui:ScrollView>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

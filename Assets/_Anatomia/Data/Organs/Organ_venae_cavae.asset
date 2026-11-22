@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_venae_cavae
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: venae_cavae
+  displayName:
+    fr: Veines caves
+    en: Venae cavae
+  latinName: Venae cavae
+  system: 3
+  layer: 5
+  color: {r: 0.23921569, g: 0.3882353, b: 0.7882353, a: 1}
+  description:
+    fr: "Les deux plus grosses veines : la veine cave sup\xE9rieure et la veine cave
+      inf\xE9rieure."
+    en: 'The two largest veins: the superior and inferior vena cava.'
+  function:
+    fr: "Elles ram\xE8nent le sang pauvre en oxyg\xE8ne vers l'atrium droit du c\u0153ur."
+    en: They bring oxygen-poor blood back to the right atrium of the heart.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: veine cave superieure inferieure

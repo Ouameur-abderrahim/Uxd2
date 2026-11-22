@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_ureters
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: ureters
+  displayName:
+    fr: "Uret\xE8res"
+    en: Ureters
+  latinName: Ureteres
+  system: 6
+  layer: 7
+  color: {r: 0.84705883, g: 0.7058824, b: 0.29803923, a: 1}
+  description:
+    fr: "Deux fins conduits de 25 \xE0 30 cm entre les reins et la vessie."
+    en: Two thin tubes, 25 to 30 cm long, between the kidneys and the bladder.
+  function:
+    fr: "Ils conduisent l'urine vers la vessie gr\xE2ce \xE0 des contractions."
+    en: They carry urine to the bladder through contractions.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: uretere conduit

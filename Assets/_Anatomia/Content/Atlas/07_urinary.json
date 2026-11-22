@@ -1,0 +1,238 @@
+{
+ "system": "urinary",
+ "order": 7,
+ "icon": "kidney",
+ "color": "#C6A23A",
+ "defaultLayer": "Viscera",
+ "name": {
+  "fr": "Système urinaire",
+  "en": "Urinary system"
+ },
+ "description": {
+  "fr": "Les reins filtrent le sang et fabriquent l'urine, qui descend par les uretères jusqu'à la vessie avant d'être évacuée.",
+  "en": "The kidneys filter the blood and make urine, which flows down the ureters to the bladder before leaving the body."
+ },
+ "organs": [
+  {
+   "id": "kidneys",
+   "name": {
+    "fr": "Reins",
+    "en": "Kidneys"
+   },
+   "latin": "Renes",
+   "color": "#A8423C",
+   "kw": "rein bassinet nephron filtration",
+   "desc": {
+    "fr": "Deux organes en forme de haricot, de la taille d'un poing, en haut et à l'arrière du ventre. Le bassinet recueille l'urine.",
+    "en": "Two bean-shaped organs, about the size of a fist, high at the back of the abdomen. The renal pelvis collects the urine."
+   },
+   "func": {
+    "fr": "Ils filtrent le sang, retirent les déchets et l'excès d'eau, et règlent le sel et la pression du sang.",
+    "en": "They filter the blood, remove waste and excess water, and regulate salt and blood pressure."
+   },
+   "fact": {
+    "fr": "Tes reins filtrent environ 180 litres de sang par jour, mais ne produisent qu'environ 1,5 litre d'urine.",
+    "en": "Your kidneys filter about 180 litres of blood plasma a day but make only about 1.5 litres of urine."
+   }
+  },
+  {
+   "id": "ureters",
+   "name": {
+    "fr": "Uretères",
+    "en": "Ureters"
+   },
+   "latin": "Ureteres",
+   "color": "#D8B44C",
+   "kw": "uretere conduit",
+   "desc": {
+    "fr": "Deux fins conduits de 25 à 30 cm entre les reins et la vessie.",
+    "en": "Two thin tubes, 25 to 30 cm long, between the kidneys and the bladder."
+   },
+   "func": {
+    "fr": "Ils conduisent l'urine vers la vessie grâce à des contractions.",
+    "en": "They carry urine to the bladder through contractions."
+   }
+  },
+  {
+   "id": "bladder",
+   "name": {
+    "fr": "Vessie",
+    "en": "Urinary bladder"
+   },
+   "latin": "Vesica urinaria",
+   "color": "#E2C15E",
+   "kw": "vessie urine",
+   "desc": {
+    "fr": "Réservoir musculaire au bas du ventre, derrière le pubis.",
+    "en": "A muscular reservoir low in the belly, behind the pubic bone."
+   },
+   "func": {
+    "fr": "Elle stocke l'urine puis se contracte pour la vider.",
+    "en": "It stores urine, then contracts to empty it."
+   },
+   "fact": {
+    "fr": "Une vessie adulte peut contenir environ un demi-litre.",
+    "en": "An adult bladder can hold about half a litre."
+   }
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "fr": "La station d'épuration",
+    "en": "The water treatment plant"
+   },
+   "body": {
+    "fr": "Tout ton sang passe dans les reins plusieurs dizaines de fois par jour.",
+    "en": "All your blood passes through the kidneys dozens of times a day."
+   }
+  },
+  {
+   "organ": "kidneys",
+   "title": {
+    "fr": "1. Les reins",
+    "en": "1. The kidneys"
+   },
+   "body": {
+    "fr": "Des millions de petits filtres, les néphrons, nettoient le sang.",
+    "en": "Millions of tiny filters, the nephrons, clean the blood."
+   }
+  },
+  {
+   "organ": "ureters",
+   "title": {
+    "fr": "2. Les uretères",
+    "en": "2. The ureters"
+   },
+   "body": {
+    "fr": "L'urine descend goutte à goutte.",
+    "en": "Urine flows down drop by drop."
+   }
+  },
+  {
+   "organ": "bladder",
+   "title": {
+    "fr": "3. La vessie",
+    "en": "3. The bladder"
+   },
+   "body": {
+    "fr": "Un réservoir élastique.",
+    "en": "A stretchy reservoir."
+   }
+  }
+ ],
+ "quiz": {
+  "title": {
+   "fr": "Quiz : le système urinaire",
+   "en": "Quiz: the urinary system"
+  },
+  "questions": [
+   {
+    "type": "mcq",
+    "prompt": {
+     "fr": "Quel est le rôle des reins ?",
+     "en": "What do the kidneys do?"
+    },
+    "options": [
+     {
+      "fr": "Filtrer le sang",
+      "en": "Filter the blood"
+     },
+     {
+      "fr": "Digérer les graisses",
+      "en": "Digest fats"
+     },
+     {
+      "fr": "Pomper le sang",
+      "en": "Pump blood"
+     },
+     {
+      "fr": "Respirer",
+      "en": "Breathe"
+     }
+    ],
+    "correct": 0,
+    "explanation": {
+     "fr": "Ils retirent déchets et excès d'eau du sang.",
+     "en": "They remove waste and excess water from the blood."
+    }
+   },
+   {
+    "type": "mcq",
+    "prompt": {
+     "fr": "Quel conduit relie un rein à la vessie ?",
+     "en": "Which tube links a kidney to the bladder?"
+    },
+    "options": [
+     {
+      "fr": "L'urètre",
+      "en": "The urethra"
+     },
+     {
+      "fr": "L'uretère",
+      "en": "The ureter"
+     },
+     {
+      "fr": "L'œsophage",
+      "en": "The oesophagus"
+     },
+     {
+      "fr": "L'aorte",
+      "en": "The aorta"
+     }
+    ],
+    "correct": 1,
+    "explanation": {
+     "fr": "L'uretère ; l'urètre, lui, part de la vessie vers l'extérieur.",
+     "en": "The ureter; the urethra leads from the bladder to the outside."
+    }
+   },
+   {
+    "type": "mcq",
+    "prompt": {
+     "fr": "Combien de reins avons-nous ?",
+     "en": "How many kidneys do we have?"
+    },
+    "options": [
+     {
+      "fr": "1",
+      "en": "1"
+     },
+     {
+      "fr": "2",
+      "en": "2"
+     },
+     {
+      "fr": "3",
+      "en": "3"
+     },
+     {
+      "fr": "4",
+      "en": "4"
+     }
+    ],
+    "correct": 1,
+    "explanation": {
+     "fr": "Deux, mais on peut vivre normalement avec un seul.",
+     "en": "Two, but you can live normally with just one."
+    }
+   },
+   {
+    "type": "identify",
+    "organ": "kidneys",
+    "explanation": {
+     "fr": "Les reins sont en haut et à l'arrière du ventre.",
+     "en": "The kidneys are high at the back of the abdomen."
+    }
+   },
+   {
+    "type": "identify",
+    "organ": "bladder",
+    "explanation": {
+     "fr": "La vessie est tout en bas du ventre.",
+     "en": "The bladder is at the very bottom of the abdomen."
+    }
+   }
+  ]
+ }
+}

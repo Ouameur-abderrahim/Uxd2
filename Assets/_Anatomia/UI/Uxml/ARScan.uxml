@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="arscan" class="screen" picking-mode="Ignore">
+        <ui:VisualElement class="topbar" picking-mode="Ignore">
+            <ui:Button name="btn-back" class="icon-button"><Anatomia.UI.IconElement icon="back" /></ui:Button>
+            <ui:Label text="#ar.title" class="topbar__title" />
+            <ui:VisualElement class="spacer" picking-mode="Ignore" />
+            <ui:Button name="btn-restart" class="icon-button"><Anatomia.UI.IconElement icon="reset" /></ui:Button>
+            <ui:Button name="btn-3d" text="#ar.use3d" class="pill-button chip" />
+        </ui:VisualElement>
+        <ui:VisualElement class="banner-wrap" picking-mode="Ignore">
+            <ui:VisualElement name="tracking-banner" class="banner">
+                <Anatomia.UI.IconElement icon="info" />
+                <ui:Label name="tracking-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="scan-center" picking-mode="Ignore">
+            <ui:VisualElement class="scan-card" picking-mode="Ignore">
+                <Anatomia.UI.IconElement name="scan-icon" icon="phone" />
+                <ui:Label name="scan-text" text="#ar.hint_scan" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="scan-bottom" picking-mode="Ignore">
+            <ui:Label name="scan-status" class="chip" picking-mode="Ignore" />
+            <ui:Button name="btn-place" class="btn"><Anatomia.UI.IconElement icon="check" /><ui:Label text="#ar.place" /></ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

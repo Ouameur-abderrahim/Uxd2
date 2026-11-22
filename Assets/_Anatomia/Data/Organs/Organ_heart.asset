@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_heart
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: heart
+  displayName:
+    fr: "C\u0153ur"
+    en: Heart
+  latinName: Cor
+  system: 3
+  layer: 7
+  color: {r: 0.7607843, g: 0.20784314, b: 0.24705882, a: 1}
+  description:
+    fr: "Le c\u0153ur est un muscle creux de la taille d'un poing, divis\xE9 en quatre
+      cavit\xE9s : deux atriums (oreillettes) en haut et deux ventricules en bas."
+    en: 'The heart is a hollow muscle the size of a fist, divided into four chambers:
+      two atria at the top and two ventricles at the bottom.'
+  function:
+    fr: "Le c\xF4t\xE9 droit envoie le sang vers les poumons pour qu'il se charge
+      en oxyg\xE8ne ; le c\xF4t\xE9 gauche l'envoie dans tout le corps."
+    en: The right side sends blood to the lungs to pick up oxygen; the left side
+      sends it to the whole body.
+  funFact:
+    fr: "Ton c\u0153ur bat environ 100 000 fois par jour."
+    en: Your heart beats about 100,000 times a day.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: coeur oreillette ventricule atrium pompe

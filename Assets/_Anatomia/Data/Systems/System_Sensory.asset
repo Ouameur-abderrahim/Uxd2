@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 623792762ef7449b3b415d0cff21d1e2, type: 3}
+  m_Name: System_Sensory
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomySystemData
+  id: 11
+  displayName:
+    fr: Organes des sens
+    en: Sense organs
+  description:
+    fr: "Les yeux, les oreilles et les autres organes des sens captent la lumi\xE8re,
+      les sons, les odeurs, les go\xFBts et le toucher, puis envoient l'information
+      au cerveau."
+    en: The eyes, ears and other sense organs pick up light, sound, smells, tastes
+      and touch, then send the information to the brain.
+  accentColor: {r: 0.24705882, g: 0.7137255, b: 0.7882353, a: 1}
+  icon: eye
+  available: 1
+  hasDetailedModule: 0
+  defaultLayer: 6
+  organs:
+  - {fileID: 11400000, guid: 7c18a71513f88415ea6da650b43ece5c, type: 2}
+  - {fileID: 11400000, guid: b7c4e6fa04d2846c2bd1a75bfcfa5929, type: 2}
+  - {fileID: 11400000, guid: 721265bc9d80f4af6a4440b49999dce5, type: 2}
+  - {fileID: 11400000, guid: a6f90c2cc4e344e168bf77cd13e1ce30, type: 2}
+  - {fileID: 11400000, guid: 650b7044a0e82463d852af097c58d73b, type: 2}
+  learningCards:
+  - title:
+      fr: Tes capteurs
+      en: Your sensors
+    body:
+      fr: "Les organes des sens sont des capteurs reli\xE9s au cerveau par des nerfs."
+      en: Sense organs are sensors connected to the brain by nerves.
+    organ: {fileID: 0}
+  - title:
+      fr: "1. L'\u0153il"
+      en: 1. The eye
+    body:
+      fr: "Comme un appareil photo : une lentille et un capteur, la r\xE9tine."
+      en: 'Like a camera: a lens and a sensor, the retina.'
+    organ: {fileID: 11400000, guid: 7c18a71513f88415ea6da650b43ece5c, type: 2}
+  - title:
+      fr: 2. Le pavillon
+      en: 2. The auricle
+    body:
+      fr: Il capte les sons comme une antenne.
+      en: It collects sounds like an antenna.
+    organ: {fileID: 11400000, guid: 721265bc9d80f4af6a4440b49999dce5, type: 2}
+  - title:
+      fr: 3. Les osselets
+      en: 3. The ossicles
+    body:
+      fr: Trois minuscules os qui amplifient les vibrations.
+      en: Three tiny bones amplifying vibrations.
+    organ: {fileID: 11400000, guid: a6f90c2cc4e344e168bf77cd13e1ce30, type: 2}
+  - title:
+      fr: 4. L'oreille interne
+      en: 4. The inner ear
+    body:
+      fr: "Elle sert \xE0 entendre\u2026 et \xE0 garder l'\xE9quilibre !"
+      en: "It is used for hearing\u2026 and for balance!"
+    organ: {fileID: 11400000, guid: 650b7044a0e82463d852af097c58d73b, type: 2}
+  quiz: {fileID: 11400000, guid: b4d9ec459ebe14530a4b0f95243e4673, type: 2}

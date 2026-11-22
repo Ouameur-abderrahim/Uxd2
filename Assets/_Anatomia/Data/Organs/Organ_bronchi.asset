@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_bronchi
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: bronchi
+  displayName:
+    fr: Bronches
+    en: Bronchi
+  latinName: Bronchi
+  system: 2
+  layer: 2
+  color: {r: 0.4, g: 0.66, b: 0.95, a: 1}
+  description:
+    fr: "Au bas de la trach\xE9e, \xE0 un endroit appel\xE9 la car\xE8ne, l'air se
+      partage entre deux bronches principales, une pour chaque poumon. Elles se divisent
+      ensuite comme les branches d'un arbre : c'est l'arbre bronchique."
+    en: 'At the bottom of the trachea, at a point called the carina, air splits into
+      two main bronchi, one for each lung. They then divide like the branches of
+      a tree: the bronchial tree.'
+  function:
+    fr: "Elles distribuent l'air dans toutes les parties des poumons, jusqu'aux bronchioles
+      puis aux alv\xE9oles."
+    en: They deliver air to every part of the lungs, down to the bronchioles and
+      then the alveoli.
+  funFact:
+    fr: "La bronche droite est plus large et plus verticale que la gauche : un objet
+      aval\xE9 de travers y tombe donc plus souvent."
+    en: The right bronchus is wider and more vertical than the left one, so an object
+      swallowed the wrong way usually ends up there.
+  breathingRole:
+    fr: Elles s'allongent un peu quand les poumons se gonflent.
+    en: They stretch slightly as the lungs inflate.

@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="splash" class="screen screen--dark splash">
+        <ui:VisualElement class="orb orb--a" picking-mode="Ignore" />
+        <ui:VisualElement class="orb orb--b" picking-mode="Ignore" />
+        <ui:VisualElement class="splash__logo-ring">
+            <Anatomia.UI.IconElement icon="lungs" class="splash__logo" />
+        </ui:VisualElement>
+        <ui:Label text="Anatomia AR" class="title-xl" />
+        <ui:Label text="#splash.tagline" class="splash__tagline" />
+        <ui:VisualElement class="progress splash__progress">
+            <ui:VisualElement name="splash-progress-fill" class="progress__fill" />
+        </ui:VisualElement>
+        <ui:Label text="#splash.credit" class="splash__credit" />
+    </ui:VisualElement>
+</ui:UXML>

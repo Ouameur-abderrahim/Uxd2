@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2b5ccd6e57b49c1a54ba4e983b42b5, type: 3}
+  m_Name: Quiz_Nervous
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Education.QuizData
+  id: nervous
+  title:
+    fr: "Quiz : le syst\xE8me nerveux"
+    en: 'Quiz: the nervous system'
+  questions:
+  - type: 0
+    prompt:
+      fr: "Quelle partie g\xE8re l'\xE9quilibre ?"
+      en: Which part handles balance?
+    options:
+    - fr: Le cervelet
+      en: The cerebellum
+    - fr: L'estomac
+      en: The stomach
+    - fr: La moelle osseuse
+      en: Bone marrow
+    - fr: "Le c\u0153ur"
+      en: The heart
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Le cervelet coordonne \xE9quilibre et mouvements."
+      en: The cerebellum coordinates balance and movement.
+  - type: 0
+    prompt:
+      fr: "O\xF9 passe la moelle \xE9pini\xE8re ?"
+      en: Where does the spinal cord run?
+    options:
+    - fr: "Dans le f\xE9mur"
+      en: Inside the femur
+    - fr: "Dans la colonne vert\xE9brale"
+      en: Inside the spine
+    - fr: "Dans la trach\xE9e"
+      en: Inside the trachea
+    - fr: "Dans le cr\xE2ne seulement"
+      en: Only in the skull
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Les vert\xE8bres forment un canal qui la prot\xE8ge."
+      en: The vertebrae form a canal that protects it.
+  - type: 0
+    prompt:
+      fr: "L'h\xE9misph\xE8re gauche du cerveau commande surtout\u2026"
+      en: "The left hemisphere of the brain mainly controls\u2026"
+    options:
+    - fr: "le c\xF4t\xE9 droit du corps"
+      en: the right side of the body
+    - fr: "le c\xF4t\xE9 gauche du corps"
+      en: the left side of the body
+    - fr: uniquement les yeux
+      en: only the eyes
+    - fr: rien du tout
+      en: nothing at all
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Les voies nerveuses se croisent : chaque h\xE9misph\xE8re commande le
+        c\xF4t\xE9 oppos\xE9."
+      en: 'Nerve pathways cross over: each hemisphere controls the opposite side.'
+  - type: 0
+    prompt:
+      fr: Quel est le nerf le plus long du corps ?
+      en: Which is the longest nerve of the body?
+    options:
+    - fr: Le nerf optique
+      en: The optic nerve
+    - fr: Le nerf sciatique
+      en: The sciatic nerve
+    - fr: Le nerf facial
+      en: The facial nerve
+    - fr: Le nerf ulnaire
+      en: The ulnar nerve
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: Le nerf sciatique descend de la fesse jusqu'au pied.
+      en: The sciatic nerve runs from the buttock to the foot.
+  - type: 0
+    prompt:
+      fr: "Quelle partie g\xE8re la respiration automatique ?"
+      en: Which part runs automatic breathing?
+    options:
+    - fr: "Le tronc c\xE9r\xE9bral"
+      en: The brainstem
+    - fr: Le cervelet
+      en: The cerebellum
+    - fr: Les nerfs de la main
+      en: Hand nerves
+    - fr: Le corps calleux
+      en: The corpus callosum
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Le bulbe, dans le tronc c\xE9r\xE9bral, r\xE8gle respiration et rythme
+        cardiaque."
+      en: The medulla, in the brainstem, sets breathing and heart rate.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Cerveau (h\xE9misph\xE8res) \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Cerebrum (hemispheres)" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: d3d59dea523dd49438d10c5cd24a5402, type: 2}
+    explanation:
+      fr: "Le cerveau occupe presque toute la bo\xEEte cr\xE2nienne."
+      en: The cerebrum fills most of the skull.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Cervelet \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Cerebellum" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: acb297988259446b0b03c7ad6743cca3, type: 2}
+    explanation:
+      fr: "Le cervelet est \xE0 l'arri\xE8re, sous le cerveau."
+      en: The cerebellum is at the back, under the cerebrum.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Nerf sciatique \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Sciatic nerve" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: aecab4b695bcf42dba449c44a1b93e51, type: 2}
+    explanation:
+      fr: "Le nerf sciatique passe \xE0 l'arri\xE8re de la cuisse."
+      en: The sciatic nerve runs down the back of the thigh.

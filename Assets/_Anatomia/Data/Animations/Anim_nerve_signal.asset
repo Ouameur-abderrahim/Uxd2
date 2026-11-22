@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1168803207dac4de495d83de4f8abb42, type: 3}
+  m_Name: Anim_nerve_signal
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Simulation.AnimationModuleData
+  id: nerve_signal
+  title:
+    fr: Influx nerveux
+    en: Nerve signal
+  description:
+    fr: "Un ordre de mouvement part du cerveau droit et commande la jambe gauche
+      (les voies se croisent). Vitesse tr\xE8s ralentie."
+    en: A movement command leaves the right side of the brain and controls the left
+      leg (pathways cross over). Greatly slowed down.
+  icon: nerve
+  cycleSeconds: 3
+  systems: 05000000
+  showOrgans: []
+  focusOrgan: 
+  tracks:
+  - effect: 1
+    targets:
+    - cerebrum:R
+    - brainstem:R
+    - spinal_cord:C
+    - sciatic_nerve:L
+    - nerves_lower_limb:L
+    phase: 0
+    duty: 0.8
+    amount: 0.012
+    count: 3
+    color: {r: 1, g: 0.88235295, b: 0.3019608, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 0
+    targets:
+    - cerebrum
+    - brainstem
+    - spinal_cord
+    - sciatic_nerve
+    - nerves_lower_limb
+    phase: 0
+    duty: 0.8
+    amount: 0.9
+    count: 1
+    color: {r: 1, g: 0.88235295, b: 0.3019608, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  steps:
+  - time: 0
+    title:
+      fr: 1. Le cortex moteur
+      en: 1. The motor cortex
+    text:
+      fr: "Des neurones du cerveau d\xE9cident du mouvement."
+      en: Neurons in the cerebrum decide on the movement.
+  - time: 0.25
+    title:
+      fr: "2. La moelle \xE9pini\xE8re"
+      en: 2. The spinal cord
+    text:
+      fr: "Le message descend dans la moelle, apr\xE8s avoir chang\xE9 de c\xF4t\xE9
+        dans le tronc c\xE9r\xE9bral."
+      en: The message travels down the spinal cord, after crossing sides in the brainstem.
+  - time: 0.55
+    title:
+      fr: 3. Le nerf
+      en: 3. The nerve
+    text:
+      fr: Le nerf sciatique transmet l'ordre jusqu'aux muscles de la jambe.
+      en: The sciatic nerve carries the command to the leg muscles.
+  narration: {fileID: 0}

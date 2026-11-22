@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_muscles_trunk
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: muscles_trunk
+  displayName:
+    fr: Autres muscles du tronc
+    en: Other muscles of the trunk
+  latinName: Musculi trunci
+  system: 1
+  layer: 1
+  color: {r: 0.7254902, g: 0.3372549, b: 0.30980393, a: 1}
+  description:
+    fr: Muscles profonds du dos, de la paroi du ventre et du bassin.
+    en: Deep muscles of the back, the belly wall and the pelvis.
+  function:
+    fr: Ils tiennent la colonne droite et maintiennent les organes.
+    en: They keep the spine upright and hold the organs in place.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: dos ventre colonne

@@ -1,0 +1,5245 @@
+{
+ "source": "Z-Anatomy Startup.blend (CC BY-SA 4.0), derived from BodyParts3D (CC BY-SA 2.1 JP)",
+ "frame": "metres; Blender Z-up, +X = patient's left, -Y = anterior (FBX exported -Z forward, Y up)",
+ "systems": {
+  "cardiovascular": {
+   "file": "Atlas_Cardiovascular.fbx",
+   "meshes": [
+    {
+     "mesh": "aorta__C",
+     "organ": "aorta",
+     "part": "C",
+     "tris": 584,
+     "sourceTris": 672,
+     "sources": [
+      "Abdominal aorta",
+      "Aortic arch",
+      "Ascending aorta",
+      "Thoracic aorta"
+     ]
+    },
+    {
+     "mesh": "arteries__C",
+     "organ": "arteries",
+     "part": "C",
+     "tris": 1669,
+     "sourceTris": 5482,
+     "sources": [
+      "Anterior communicating artery",
+      "Anterior inferior pancreaticoduodenal artery",
+      "Basilar artery",
+      "Brachiocephalic trunk",
+      "Coeliac trunk",
+      "Common hepatic artery",
+      "Inferior mesenteric artery",
+      "Inferior pancreaticoduodenal artery",
+      "Median sacral artery",
+      "Right renal artery",
+      "Superior anorectal artery",
+      "Superior mesenteric artery"
+     ]
+    },
+    {
+     "mesh": "arteries__L",
+     "organ": "arteries",
+     "part": "L",
+     "tris": 9514,
+     "sourceTris": 178176,
+     "sources": [
+      "(Deep branch of transverse cervical artery).l",
+      "(Superficial branch of transverse cervical artery).l",
+      "(Ulnar recurrent artery).l",
+      "Accessory branch of middle meningeal artery.l",
+      "Angular artery.l",
+      "Anterior branch of renal artery.l",
+      "Anterior cerebral artery.l",
+      "Anterior circumflex humeral artery.l",
+      "Anterior deep temporal artery.l",
+      "Anterior division of internal iliac artery.l",
+      "Anterior ethmoidal artery.l",
+      "Anterior inferior cerebellar artery.l",
+      "Anterior septal branches of anterior ethmoidal artery.l",
+      "Anterior spinal artery.l",
+      "Anterior temporal branch.l",
+      "Anterior tibial artery.l",
+      "Arcuate artery.l",
+      "Artery of central sulcus.l",
+      "Artery of precentral sulcus.l",
+      "Artery of pterygoid canal.l",
+      "Ascending branch of left colic artery",
+      "Ascending pharyngeal artery.l",
+      "Axillary artery.l",
+      "Brachial artery.l",
+      "Branch to angular gyrus.l",
+      "Buccal artery.l",
+      "Calcaneal branches of fibular artery.l",
+      "Calcaneal branches of posterior tibial artery.l",
+      "Central retinal artery.l",
+      "Circumflex scapular artery.l",
+      "Common iliac artery.l",
+      "Common interosseous artery.l",
+      "Common palmar digital arteries.l",
+      "Common plantar digital arteries.l",
+      "Costocervical trunk.l",
+      "Deep brachial artery.l",
+      "Deep cervical artery.l",
+      "Deep external pudendal artery.l",
+      "Deep femoral artery.l",
+      "Deep palmar arch.l",
+      "Deep plantar artery.l",
+      "Deep venous palmar arch.l",
+      "Descending branch of lateral circumflex femoral artery.l",
+      "Descending branch of left colic artery",
+      "Descending palatine artery.l",
+      "Distal lateral striate branches.l",
+      "Dorsal carpal anastomosis.l",
+      "Dorsal carpal branch of ulnar artery.l",
+      "Dorsal digital arteries of foot.l",
+      "Dorsal digital arteries of hand.l",
+      "Dorsal metacarpal arteries.l",
+      "Dorsal metatarsal arteries.l",
+      "Dorsal venous arch of foot.l",
+      "Dorsalis pedis artery.l",
+      "External iliac artery.l",
+      "Facial artery.l",
+      "Fibular artery.l",
+      "First posterior intercostal artery.l",
+      "Frontal branch of superficial temporal artery.l",
+      "Greater palatine artery.l",
+      "Iliacus branch of iliolumbar artery.l",
+      "Iliolumbar artery.l",
+      "Inferior alveolar artery.l",
+      "Inferior epigastric artery.l",
+      "Inferior gluteal artery.l",
+      "Inferior labial artery.l",
+      "Inferior lateral genicular artery.l",
+      "Inferior medial genicular artery.l",
+      "Inferior suprarenal artery.l",
+      "Inferior thyroid artery.l",
+      "Inferior ulnar collateral artery.l",
+      "Infra-orbital artery.l",
+      "Insular branches of middle cerebral artery (M2-segment).l",
+      "Internal iliac artery.l",
+      "Internal pudendal artery.l",
+      "Internal thoracic artery.l",
+      "Intrarenal arteries of left kidney",
+      "Lacrimal artery.l",
+      "Lateral circumflex femoral artery.l",
+      "Lateral frontobasal artery.l",
+      "Lateral occipital artery.l",
+      "Lateral plantar artery.l",
+      "Lateral pontine branches of basilar artery.l",
+      "Lateral tarsal artery.l",
+      "Lateral thoracic artery.l",
+      "Left colic artery",
+      "Left gastric artery",
+      "Left renal artery",
+      "Left subclavian artery",
+      "Long posterior ciliary arteries.l",
+      "Lumbar arteries.l",
+      "Lumbar branch of iliolumbar artery.l",
+      "Maxillary artery.l",
+      "Medial circumflex femoral artery.l",
+      "Medial occipital artery.l",
+      "Medial plantar artery.l",
+      "Medial pontine branches of basilar artery.l",
+      "Mental branch of inferior alveolar artery.l",
+      "Middle cerebral artery (M1-segment).l",
+      "Middle cerebral artery (M3 segment).l",
+      "Middle collateral artery.l",
+      "Middle genicular artery.l",
+      "Middle meningeal artery.l",
+      "Musculophrenic artery.l",
+      "Mylohyoid branch of inferior alveolar artery.l",
+      "Obturator artery.l",
+      "Occipital artery.l",
+      "Ophthalmic artery.l",
+      "Orbitofrontal branches of anterior cerebral artery.l",
+      "Palmar carpal branch of radial artery.l",
+      "Palmar metacarpal arteries.l",
+      "Parietal branches of middle cerebral artery.l",
+      "Parieto-occipital artery.l",
+      "Patellar anastomosis.l",
+      "Pectoral branches of thoraco-acromial artery.l",
+      "Perforating branches of plantar metatarsal arteries.l",
+      "Perforating femoral arteries.l",
+      "Pericallosal artery.l",
+      "Plantar arch.l",
+      "Plantar metatarsal arteries.l",
+      "Plantar venous arch.l",
+      "Postcentral arterial branch.l",
+      "Posterior branch of renal artery.l",
+      "Posterior cerebral artery.l",
+      "Posterior circumflex humeral artery.l",
+      "Posterior communicating artery.l",
+      "Posterior deep temporal artery.l",
+      "Posterior division of internal iliac artery.l",
+      "Posterior ethmoidal artery.l",
+      "Posterior inferior cerebellar artery.l",
+      "Posterior intercostal arteries.l",
+      "Posterior interosseous artery.l",
+      "Posterior lateral nasal branches of sphenopalatine artery..l",
+      "Posterior parietal artery.l",
+      "Posterior septal branches of sphenopalatine artery.l",
+      "Posterior superior alveolar artery.l",
+      "Posterior temporal branch.l",
+      "Posterior tibial artery.l",
+      "Prefrontal artery.l",
+      "Proper palmar digital arteries.l",
+      "Proper plantar digital arteries.l",
+      "Proximal lateral striate branches.l",
+      "Radial artery.l",
+      "Radial collateral artery.l",
+      "Recurrent interosseous artery.l",
+      "Second posterior intercostal artery.l",
+      "Septal branches of posterior ethmoidal artery.l",
+      "Short posterior ciliary arteries.l",
+      "Sigmoid arteries",
+      "Spinal branch of iliolumbar artery.l",
+      "Splenic artery",
+      "Subcostal artery.l",
+      "Submental artery.l",
+      "Subscapular artery.l",
+      "Superficial branch of medial plantar artery.l",
+      "Superficial epigastric artery.l",
+      "Superficial external pudendal artery.l",
+      "Superficial palmar arch.l",
+      "Superficial temporal artery.l",
+      "Superficial venous palmar arch.l",
+      "Superior cerebellar artery.l",
+      "Superior epigastric artery.l",
+      "Superior gluteal artery.l",
+      "Superior labial artery.l",
+      "Superior lateral genicular artery.l",
+      "Superior medial genicular artery.l",
+      "Superior ulnar collateral artery.l",
+      "Supra-orbital artery.l",
+      "Suprascapular artery.l",
+      "Supratrochlear artery.l",
+      "Supreme intercostal artery.l",
+      "Temporal branches of middle cerebral artery.l",
+      "Temporo-occipital branch.l",
+      "Thoraco-acromial artery.l",
+      "Thoracodorsal artery.l",
+      "Thyrocervical trunk.l",
+      "Transverse cervical artery.l",
+      "Transverse facial artery.l",
+      "Ulnar artery.l",
+      "Vertebral artery.l"
+     ]
+    },
+    {
+     "mesh": "arteries__R",
+     "organ": "arteries",
+     "part": "R",
+     "tris": 9628,
+     "sourceTris": 182448,
+     "sources": [
+      "(Deep branch of transverse cervical artery).r",
+      "(Superficial branch of transverse cervical artery).r",
+      "(Ulnar recurrent artery).r",
+      "Accessory branch of middle meningeal artery.r",
+      "Angular artery.r",
+      "Anterior branch of renal artery.r",
+      "Anterior cerebral artery.r",
+      "Anterior circumflex humeral artery.r",
+      "Anterior deep temporal artery.r",
+      "Anterior division of internal iliac artery.r",
+      "Anterior ethmoidal artery.r",
+      "Anterior inferior cerebellar artery.r",
+      "Anterior septal branches of anterior ethmoidal artery.r",
+      "Anterior spinal artery.r",
+      "Anterior temporal branch.r",
+      "Anterior tibial artery.r",
+      "Appendicular artery",
+      "Arcuate artery.r",
+      "Artery of central sulcus.r",
+      "Artery of precentral sulcus.r",
+      "Artery of pterygoid canal.r",
+      "Ascending pharyngeal artery.r",
+      "Axillary artery.r",
+      "Brachial artery.r",
+      "Branch to angular gyrus.r",
+      "Buccal artery.r",
+      "Calcaneal branches of fibular artery.r",
+      "Calcaneal branches of posterior tibial artery.r",
+      "Central retinal artery.r",
+      "Circumflex scapular artery.r",
+      "Colic branch of ileocolic artery",
+      "Common iliac artery.r",
+      "Common interosseous artery.r",
+      "Common palmar digital arteries.r",
+      "Common plantar digital arteries.r",
+      "Costocervical trunk.r",
+      "Deep brachial artery.r",
+      "Deep cervical artery.r",
+      "Deep external pudendal artery.r",
+      "Deep femoral artery.r",
+      "Deep palmar arch.r",
+      "Deep plantar artery.r",
+      "Deep venous palmar arch.r",
+      "Descending branch of lateral circumflex femoral artery",
+      "Descending palatine artery.r",
+      "Distal lateral striate branches.r",
+      "Dorsal carpal anastomosis.r",
+      "Dorsal carpal branch of ulnar artery.r",
+      "Dorsal digital arteries of foot.r",
+      "Dorsal digital arteries of hand.r",
+      "Dorsal metacarpal arteries.r",
+      "Dorsal metatarsal arteries.r",
+      "Dorsal venous arch of foot.r",
+      "Dorsalis pedis artery.r",
+      "External iliac artery.r",
+      "Facial artery.r",
+      "Fibular artery.r",
+      "First posterior intercostal artery.r",
+      "Frontal branch of superficial temporal artery.r",
+      "Gastroduodenal artery",
+      "Greater palatine artery.r",
+      "Ileal branch of ileocolic artery",
+      "Ileocolic artery",
+      "Iliacus branch of iliolumbar artery.r",
+      "Iliolumbar artery.r",
+      "Inferior alveolar artery.r",
+      "Inferior epigastric artery.r",
+      "Inferior gluteal artery.r",
+      "Inferior labial artery.r",
+      "Inferior lateral genicular artery.r",
+      "Inferior medial genicular artery.r",
+      "Inferior phrenic artery",
+      "Inferior suprarenal artery.r",
+      "Inferior thyroid artery.r",
+      "Inferior ulnar collateral artery.r",
+      "Infra-orbital artery.r",
+      "Insular branches of middle cerebral artery (M2).r",
+      "Internal iliac artery.r",
+      "Internal pudendal artery.r",
+      "Internal thoracic artery.r",
+      "Intrarenal arteries of right kidney",
+      "Lacrimal artery.r",
+      "Lateral circumflex femoral artery.r",
+      "Lateral frontobasal artery.r",
+      "Lateral occipital artery.r",
+      "Lateral plantar artery.r",
+      "Lateral pontine branches of basilar artery.r",
+      "Lateral tarsal artery.r",
+      "Lateral thoracic artery.r",
+      "Long posterior ciliary arteries.r",
+      "Lumbar arteries.r",
+      "Lumbar branch of iliolumbar artery.r",
+      "Maxillary artery.r",
+      "Medial circumflex femoral artery.r",
+      "Medial occipital artery.r",
+      "Medial plantar artery.r",
+      "Medial pontine branches of basilar artery.r",
+      "Mental branch of inferior alveolar artery.r",
+      "Middle cerebral artery (M1-segment).r",
+      "Middle cerebral artery (M3-segment).r",
+      "Middle colic artery",
+      "Middle collateral artery.r",
+      "Middle genicular artery.r",
+      "Middle meningeal artery.r",
+      "Musculophrenic artery.r",
+      "Mylohyoid branch of inferior alveolar artery.r",
+      "Obturator artery.r",
+      "Occipital artery.r",
+      "Ophthalmic artery.r",
+      "Orbitofrontal branches of anterior cerebral artery.r",
+      "Palmar carpal branch of radial artery.r",
+      "Palmar metacarpal arteries.r",
+      "Parietal branches of middle cerebral artery.r",
+      "Parieto-occipital artery.r",
+      "Patellar anastomosis.r",
+      "Pectoral branches of thoraco-acromial artery.r",
+      "Perforating branches of plantar metatarsal arteries.r",
+      "Perforating femoral arteries.r",
+      "Pericallosal artery.r",
+      "Plantar arch.r",
+      "Plantar metatarsal arteries.r",
+      "Plantar venous arch.r",
+      "Postcentral arterial branch.r",
+      "Posterior branch of renal artery.r",
+      "Posterior cerebral artery.r",
+      "Posterior circumflex humeral artery.r",
+      "Posterior communicating artery.r",
+      "Posterior deep temporal artery.r",
+      "Posterior division of internal iliac artery.r",
+      "Posterior ethmoidal artery.r",
+      "Posterior inferior cerebellar artery.r",
+      "Posterior intercostal arteries.r",
+      "Posterior interosseous artery.r",
+      "Posterior lateral nasal branches of sphenopalatine artery..r",
+      "Posterior parietal artery.r",
+      "Posterior septal branches of sphenopalatine artery.r",
+      "Posterior superior alveolar artery.r",
+      "Posterior temporal branch.r",
+      "Posterior tibial artery.r",
+      "Prefrontal artery.r",
+      "Proper hepatic artery",
+      "Proper palmar digital arteries.r",
+      "Proper plantar digital arteries.r",
+      "Proximal lateral striate branches.r",
+      "Radial artery.r",
+      "Radial collateral artery.r",
+      "Recurrent interosseous artery.r",
+      "Right colic artery",
+      "Right subclavian artery",
+      "Second posterior intercostal artery.r",
+      "Septal branches of posterior ethmoidal artery.r",
+      "Short posterior ciliary arteries.r",
+      "Spinal branch of iliolumbar artery.r",
+      "Subcostal artery.r",
+      "Submental artery.r",
+      "Subscapular artery.r",
+      "Superficial branch of medial plantar artery.r",
+      "Superficial epigastric artery.r",
+      "Superficial external pudendal artery.r",
+      "Superficial palmar arch.r",
+      "Superficial temporal artery.r",
+      "Superficial venous palmar arch.r",
+      "Superior cerebellar artery.r",
+      "Superior epigastric artery.r",
+      "Superior gluteal artery.r",
+      "Superior labial artery.r",
+      "Superior lateral genicular artery.r",
+      "Superior medial genicular artery.r",
+      "Superior phrenic arteries",
+      "Superior ulnar collateral artery.r",
+      "Supra-orbital artery.r",
+      "Suprascapular artery.r",
+      "Supratrochlear artery.r",
+      "Supreme intercostal artery.r",
+      "Temporal branches of middle cerebral artery.r",
+      "Temporo-occipital branch.r",
+      "Thoraco-acromial artery.r",
+      "Thoracodorsal artery.r",
+      "Thyrocervical trunk.r",
+      "Transverse cervical artery.r",
+      "Transverse facial artery.r",
+      "Ulnar artery.r",
+      "Vertebral artery.r"
+     ]
+    },
+    {
+     "mesh": "carotid_arteries__L",
+     "organ": "carotid_arteries",
+     "part": "L",
+     "tris": 698,
+     "sourceTris": 960,
+     "sources": [
+      "External carotid artery.l",
+      "Internal carotid artery.l",
+      "Left common carotid artery"
+     ]
+    },
+    {
+     "mesh": "carotid_arteries__R",
+     "organ": "carotid_arteries",
+     "part": "R",
+     "tris": 680,
+     "sourceTris": 912,
+     "sources": [
+      "External carotid artery.r",
+      "Internal carotid artery.r",
+      "Right common carotid artery"
+     ]
+    },
+    {
+     "mesh": "coronary_vessels__C",
+     "organ": "coronary_vessels",
+     "part": "C",
+     "tris": 4042,
+     "sourceTris": 32172,
+     "sources": [
+      "Anterior interventricular artery",
+      "Callosomarginal artery.l",
+      "Callosomarginal artery.r",
+      "Circumflex artery of heart",
+      "Coronary sinus",
+      "Frontal branches of callosomarginal artery.l",
+      "Frontal branches of callosomarginal artery.r",
+      "Great cardiac vein",
+      "Inferior vein of left ventricle (//Posterior '')",
+      "Left coronary artery",
+      "Marginal artery",
+      "Middle cardiac vein",
+      "Right coronary artery",
+      "Right inferolateral branch of right coronary artery",
+      "Septal branches of anterior interventricular artery"
+     ]
+    },
+    {
+     "mesh": "femoral_vessels__L",
+     "organ": "femoral_vessels",
+     "part": "L",
+     "tris": 1325,
+     "sourceTris": 3456,
+     "sources": [
+      "Femoral artery.l",
+      "Femoral vein.l",
+      "Great saphenous vein.l",
+      "Popliteal artery.l",
+      "Popliteal vein.l"
+     ]
+    },
+    {
+     "mesh": "femoral_vessels__R",
+     "organ": "femoral_vessels",
+     "part": "R",
+     "tris": 1325,
+     "sourceTris": 3456,
+     "sources": [
+      "Femoral artery.r",
+      "Femoral vein.r",
+      "Great saphenous vein.r",
+      "Popliteal artery.r",
+      "Popliteal vein.r"
+     ]
+    },
+    {
+     "mesh": "heart__LA",
+     "organ": "heart",
+     "part": "LA",
+     "tris": 1610,
+     "sourceTris": 5105,
+     "sources": [
+      "Left atrium"
+     ]
+    },
+    {
+     "mesh": "heart__LV",
+     "organ": "heart",
+     "part": "LV",
+     "tris": 3477,
+     "sourceTris": 23812,
+     "sources": [
+      "Inferior papillary muscle of left ventricle",
+      "Left ventricle"
+     ]
+    },
+    {
+     "mesh": "heart__RA",
+     "organ": "heart",
+     "part": "RA",
+     "tris": 3395,
+     "sourceTris": 22682,
+     "sources": [
+      "Right atrium"
+     ]
+    },
+    {
+     "mesh": "heart__RV",
+     "organ": "heart",
+     "part": "RV",
+     "tris": 3620,
+     "sourceTris": 25800,
+     "sources": [
+      "Anterior papillary muscle of right ventricle",
+      "Inferior papillary muscle of right ventricle",
+      "Right ventricle",
+      "Septal papillary muscle of right ventricle"
+     ]
+    },
+    {
+     "mesh": "heart_valves__C",
+     "organ": "heart_valves",
+     "part": "C",
+     "tris": 4274,
+     "sourceTris": 35953,
+     "sources": [
+      "Anterior semilunar leaflet of pulmonary valve",
+      "Inferior leaflet of right atrioventricular valve",
+      "Left coronary leaflet",
+      "Left semilunar leaflet of pulmonary valve",
+      "Non-coronary leaflet",
+      "Posterior leaflet of left atrioventricular valve",
+      "Right coronary leaflet",
+      "Right semilunar leaflet of pulmonary valve",
+      "Septal leaflet of right atrioventricular valve"
+     ]
+    },
+    {
+     "mesh": "jugular_veins__L",
+     "organ": "jugular_veins",
+     "part": "L",
+     "tris": 780,
+     "sourceTris": 1200,
+     "sources": [
+      "Anterior jugular vein.l",
+      "External jugular vein.l",
+      "Internal jugular vein.l"
+     ]
+    },
+    {
+     "mesh": "jugular_veins__R",
+     "organ": "jugular_veins",
+     "part": "R",
+     "tris": 780,
+     "sourceTris": 1200,
+     "sources": [
+      "Anterior jugular vein.r",
+      "External jugular vein.r",
+      "Internal jugular vein.r"
+     ]
+    },
+    {
+     "mesh": "pulmonary_vessels__C",
+     "organ": "pulmonary_vessels",
+     "part": "C",
+     "tris": 3952,
+     "sourceTris": 30758,
+     "sources": [
+      "Anterior basal segmental artery of left lung",
+      "Anterior basal segmental artery of right lung",
+      "Anterior segmental artery of left lung",
+      "Anterior segmental artery of right lung",
+      "Anterior vein of left lung",
+      "Anterior vein of right lung",
+      "Apical segmental artery of left lung",
+      "Apical segmental artery of right lung",
+      "Apical vein of right lung",
+      "Apicoposterior vein of left lung",
+      "Bifurcation of pulmonary trunk",
+      "Inferior basal vein of left lung",
+      "Inferior basal vein of right lung",
+      "Inferior lingular artery of left lung",
+      "Inferior lingular vein of left lung",
+      "Inferior lobar artery of right lung",
+      "Lateral basal segmental artery of left lung",
+      "Lateral basal segmental artery of right lung",
+      "Lateral segmental artery of right lung",
+      "Lateral vein of right lung",
+      "Left inferior pulmonary vein",
+      "Left pulmonary artery",
+      "Left superior pulmonary vein",
+      "Lingular vein of left lung",
+      "Medial basal segmental artery of left lung",
+      "Medial basal segmental artery of right lung",
+      "Medial segmental artery of right lung",
+      "Medial vein of right lung",
+      "Middle lobar artery of right lung",
+      "Posterior basal segmental artery of left lung",
+      "Posterior basal segmental artery of right lung",
+      "Posterior segmental artery of left lung",
+      "Posterior segmental artery of right lung",
+      "Posterior vein of right lung",
+      "Pulmonary trunk",
+      "Right inferior pulmonary vein",
+      "Right pulmonary artery",
+      "Right superior pulmonary vein",
+      "Superior basal vein of left lung",
+      "Superior basal vein of right lung",
+      "Superior lingular artery of left lung",
+      "Superior lingular vein of left lung",
+      "Superior lobar artery of right lung",
+      "Superior segmental artery of left lung",
+      "Superior segmental artery of right lung",
+      "Superior vein of left lung",
+      "Superior vein of right lung"
+     ]
+    },
+    {
+     "mesh": "veins__C",
+     "organ": "veins",
+     "part": "C",
+     "tris": 5662,
+     "sourceTris": 63104,
+     "sources": [
+      "Accessory hemi-azygos vein",
+      "Anterior intercavernous sinus",
+      "Azygos vein",
+      "Basilar venous plexus",
+      "Hemi-azygos vein",
+      "Hepatic portal vein",
+      "Hepatic veins",
+      "Inferior sagittal sinus",
+      "Left brachiocephalic vein",
+      "Left renal vein",
+      "Occipital sinus",
+      "Posterior intercavernous sinus",
+      "Right ascending lumbar vein",
+      "Straight sinus",
+      "Superior sagittal sinus"
+     ]
+    },
+    {
+     "mesh": "veins__L",
+     "organ": "veins",
+     "part": "L",
+     "tris": 6335,
+     "sourceTris": 78992,
+     "sources": [
+      "????????",
+      "?x.l",
+      "Angular vein.l",
+      "Anterior circumflex humeral vein.l",
+      "Anterior division of retromandibular vein.l",
+      "Anterior tibial veins.l",
+      "Axillary vein.l",
+      "Basilic vein.l",
+      "Brachial veins.l",
+      "Cavernous sinus.l",
+      "Cephalic vein.l",
+      "Circumflex scapular vein.l",
+      "Common facial vein.l",
+      "Common iliac vein.l",
+      "Deep femoral vein.l",
+      "Dorsal digital veins of foot.l",
+      "Dorsal digital veins of hand.l",
+      "Dorsal metatarsal veins.l",
+      "Dorsal venous network of hand.l",
+      "External iliac vein.l",
+      "External pudendal veins.l",
+      "Facial vein.l",
+      "Fibular veins.l",
+      "Genicular veins.l",
+      "Iliolumbar vein.l",
+      "Inferior epigastric vein.l",
+      "Inferior gluteal veins.l",
+      "Inferior labial veins.l",
+      "Inferior mesenteric vein",
+      "Inferior ophthalmic vein.l",
+      "Inferior petrosal sinus.l",
+      "Inferior vein of left ventricle",
+      "Intercapitular veins of foot.l",
+      "Internal iliac vein.l",
+      "Internal pudendal vein.l",
+      "Internal thoracic veins.l",
+      "Intrarenal veins of left kidney",
+      "Lateral circumflex femoral veins.l",
+      "Lateral plantar veins.l",
+      "Lateral sacral veins.l",
+      "Lateral thoracic vein.l",
+      "Left ascending lumbar vein",
+      "Left gastro-omental vein",
+      "Left subclavian vein",
+      "Left subcostal vein",
+      "Left superior intercostal vein",
+      "Lingual vein.l",
+      "Lumbar veins.l",
+      "Maxillary veins.l",
+      "Medial circumflex femoral veins.l",
+      "Medial plantar veins.l",
+      "Median antebrachial vein.l",
+      "Median cubital vein.l",
+      "Musculophrenic veins.l",
+      "Occipital vein.l",
+      "Palmar digital veins.l",
+      "Perforating veins.l",
+      "Plantar digital veins.l",
+      "Plantar metatarsal veins.l",
+      "Posterior auricular vein.l",
+      "Posterior circumflex humeral vein.l",
+      "Posterior division of retromandibular vein.l",
+      "Posterior tibial veins.l",
+      "Radial veins.l",
+      "Retromandibular vein.l",
+      "Sigmoid sinus.l",
+      "Sigmoid veins",
+      "Small saphenous vein.l",
+      "Splenic vein",
+      "Submental vein.l",
+      "Subscapular vein.l",
+      "Superficial epigastric vein.l",
+      "Superficial temporal veins.l",
+      "Superior epigastric veins.l",
+      "Superior gluteal veins.l",
+      "Superior labial vein.l",
+      "Superior ophthalmic vein.l",
+      "Superior petrosal sinus.l",
+      "Superior thyroid vein.l",
+      "Suprascapular vein.l",
+      "Thoracodorsal vein.l",
+      "Transverse sinus.l",
+      "Ulnar veins.l",
+      "Vertebral vein.l"
+     ]
+    },
+    {
+     "mesh": "veins__R",
+     "organ": "veins",
+     "part": "R",
+     "tris": 6347,
+     "sourceTris": 79280,
+     "sources": [
+      "?x.r",
+      "Angular vein.r",
+      "Anterior circumflex humeral vein.r",
+      "Anterior division of retromandibular vein.r",
+      "Anterior tibial veins.r",
+      "Axillary vein.r",
+      "Basilic vein.r",
+      "Brachial veins.r",
+      "Cavernous sinus.r",
+      "Cephalic vein.r",
+      "Circumflex scapular vein.r",
+      "Common facial vein.r",
+      "Common iliac vein.r",
+      "Deep femoral vein.r",
+      "Dorsal digital veins of foot.r",
+      "Dorsal digital veins of hand.r",
+      "Dorsal metatarsal veins.r",
+      "Dorsal venous network of hand.r",
+      "External iliac vein.r",
+      "External pudendal veins.r",
+      "Facial vein.r",
+      "Fibular veins.r",
+      "Genicular veins.r",
+      "Iliolumbar vein.r",
+      "Inferior epigastric vein.r",
+      "Inferior gluteal veins.r",
+      "Inferior labial veins.r",
+      "Inferior ophthalmic vein.r",
+      "Inferior petrosal sinus.r",
+      "Intercapitular veins of foot.r",
+      "Internal iliac vein.r",
+      "Internal pudendal vein.r",
+      "Internal thoracic veins.r",
+      "Intrarenal veins of right kidney",
+      "Lateral circumflex femoral veins.r",
+      "Lateral plantar veins.r",
+      "Lateral sacral veins.r",
+      "Lateral thoracic vein.r",
+      "Lingual vein.r",
+      "Lumbar veins.r",
+      "Maxillary veins.r",
+      "Medial circumflex femoral veins.r",
+      "Medial plantar veins.r",
+      "Median antebrachial vein.r",
+      "Median cubital vein.r",
+      "Middle colic vein",
+      "Musculophrenic veins.r",
+      "Occipital vein.r",
+      "Palmar digital veins.r",
+      "Perforating veins.r",
+      "Plantar digital veins.r",
+      "Plantar metatarsal veins.r",
+      "Posterior auricular vein.r",
+      "Posterior circumflex humeral vein.r",
+      "Posterior division of retromandibular vein.r",
+      "Posterior tibial veins.r",
+      "Radial veins.r",
+      "Retromandibular vein.r",
+      "Right brachiocephalic vein",
+      "Right colic vein",
+      "Right gastro-omental vein",
+      "Right renal vein",
+      "Right subclavian vein",
+      "Right subcostal vein",
+      "Right superior intercostal vein",
+      "Right superior phrenic vein",
+      "Sigmoid sinus.r",
+      "Small saphenous vein.r",
+      "Submental vein.r",
+      "Subscapular vein.r",
+      "Superficial epigastric vein.r",
+      "Superficial temporal veins.r",
+      "Superior epigastric veins.r",
+      "Superior gluteal veins.r",
+      "Superior labial vein.r",
+      "Superior mesenteric vein",
+      "Superior ophthalmic vein.r",
+      "Superior petrosal sinus.r",
+      "Superior thyroid vein.r",
+      "Suprascapular vein.r",
+      "Thoracodorsal vein.r",
+      "Transverse sinus.r",
+      "Ulnar veins.r",
+      "Vertebral vein.r"
+     ]
+    },
+    {
+     "mesh": "venae_cavae__C",
+     "organ": "venae_cavae",
+     "part": "C",
+     "tris": 288,
+     "sourceTris": 288,
+     "sources": [
+      "Inferior vena cava (abdominal part)",
+      "Inferior vena cava (thoracic part)",
+      "Superior vena cava"
+     ]
+    }
+   ],
+   "tris": 69985,
+   "sourceTris": 775908
+  },
+  "digestive": {
+   "file": "Atlas_Digestive.fbx",
+   "meshes": [
+    {
+     "mesh": "gallbladder__C",
+     "organ": "gallbladder",
+     "part": "C",
+     "tris": 1058,
+     "sourceTris": 1058,
+     "sources": [
+      "Bile duct",
+      "Gallbladder"
+     ]
+    },
+    {
+     "mesh": "large_intestine__C",
+     "organ": "large_intestine",
+     "part": "C",
+     "tris": 8722,
+     "sourceTris": 62746,
+     "sources": [
+      "Ascending colon",
+      "Descending colon",
+      "Sigmoid colon",
+      "Transverse colon",
+      "Vermiform appendix"
+     ]
+    },
+    {
+     "mesh": "liver__C",
+     "organ": "liver",
+     "part": "C",
+     "tris": 3857,
+     "sourceTris": 12270,
+     "sources": [
+      "Liver"
+     ]
+    },
+    {
+     "mesh": "mouth__C",
+     "organ": "mouth",
+     "part": "C",
+     "tris": 6086,
+     "sourceTris": 30544,
+     "sources": [
+      "Gingiva",
+      "Soft palate",
+      "Tongue",
+      "Uvula of palate"
+     ]
+    },
+    {
+     "mesh": "oesophagus__C",
+     "organ": "oesophagus",
+     "part": "C",
+     "tris": 2598,
+     "sourceTris": 5568,
+     "sources": [
+      "Oesophagus"
+     ]
+    },
+    {
+     "mesh": "pancreas__C",
+     "organ": "pancreas",
+     "part": "C",
+     "tris": 4556,
+     "sourceTris": 17126,
+     "sources": [
+      "Accessory pancreatic duct",
+      "Pancreas",
+      "Pancreatic duct"
+     ]
+    },
+    {
+     "mesh": "pharynx__C",
+     "organ": "pharynx",
+     "part": "C",
+     "tris": 2466,
+     "sourceTris": 5020,
+     "sources": [
+      "Laryngopharynx",
+      "Oropharynx"
+     ]
+    },
+    {
+     "mesh": "salivary_glands__L",
+     "organ": "salivary_glands",
+     "part": "L",
+     "tris": 1912,
+     "sourceTris": 3016,
+     "sources": [
+      "(Accessory parotid gland).l",
+      "Parotid duct.l",
+      "Parotid gland.l",
+      "Sublingual gland.l",
+      "Submandibular duct.l",
+      "Submandibular gland.l"
+     ]
+    },
+    {
+     "mesh": "salivary_glands__R",
+     "organ": "salivary_glands",
+     "part": "R",
+     "tris": 1912,
+     "sourceTris": 3016,
+     "sources": [
+      "(Accessory parotid gland).r",
+      "Parotid duct.r",
+      "Parotid gland.r",
+      "Sublingual gland.r",
+      "Submandibular duct.r",
+      "Submandibular gland.r"
+     ]
+    },
+    {
+     "mesh": "small_intestine__C",
+     "organ": "small_intestine",
+     "part": "C",
+     "tris": 2775,
+     "sourceTris": 6358,
+     "sources": [
+      "Duodenum",
+      "Jejunum"
+     ]
+    },
+    {
+     "mesh": "stomach__C",
+     "organ": "stomach",
+     "part": "C",
+     "tris": 3388,
+     "sourceTris": 9468,
+     "sources": [
+      "Stomach"
+     ]
+    },
+    {
+     "mesh": "teeth__L",
+     "organ": "teeth",
+     "part": "L",
+     "tris": 5330,
+     "sourceTris": 23436,
+     "sources": [
+      "Lower canine.l",
+      "Lower first molar tooth.l",
+      "Lower first premolar.l",
+      "Lower lateral incisor.l",
+      "Lower medial incisor.l",
+      "Lower second molar tooth.l",
+      "Lower second premolar.l",
+      "Upper canine.l",
+      "Upper first molar tooth.l",
+      "Upper first premolar.l",
+      "Upper lateral incisor.l",
+      "Upper medial incisor.l",
+      "Upper second molar tooth.l",
+      "Upper second premolar.l"
+     ]
+    },
+    {
+     "mesh": "teeth__R",
+     "organ": "teeth",
+     "part": "R",
+     "tris": 5330,
+     "sourceTris": 23436,
+     "sources": [
+      "Lower canine.r",
+      "Lower first molar tooth.r",
+      "Lower first premolar.r",
+      "Lower lateral incisor.r",
+      "Lower medial incisor.r",
+      "Lower second molar tooth.r",
+      "Lower second premolar.r",
+      "Upper canine.r",
+      "Upper first molar tooth.r",
+      "Upper first premolar.r",
+      "Upper lateral incisor.r",
+      "Upper medial incisor.r",
+      "Upper second molar tooth.r",
+      "Upper second premolar.r"
+     ]
+    }
+   ],
+   "tris": 49990,
+   "sourceTris": 203062
+  },
+  "endocrine": {
+   "file": "Atlas_Endocrine.fbx",
+   "meshes": [
+    {
+     "mesh": "adrenal_glands__L",
+     "organ": "adrenal_glands",
+     "part": "L",
+     "tris": 3996,
+     "sourceTris": 3996,
+     "sources": [
+      "Suprarenal gland.l"
+     ]
+    },
+    {
+     "mesh": "adrenal_glands__R",
+     "organ": "adrenal_glands",
+     "part": "R",
+     "tris": 2294,
+     "sourceTris": 2294,
+     "sources": [
+      "Suprarenal gland.r"
+     ]
+    },
+    {
+     "mesh": "parathyroids__L",
+     "organ": "parathyroids",
+     "part": "L",
+     "tris": 256,
+     "sourceTris": 256,
+     "sources": [
+      "Inferior parathyroid gland.l",
+      "Superior parathyroid gland.l"
+     ]
+    },
+    {
+     "mesh": "parathyroids__R",
+     "organ": "parathyroids",
+     "part": "R",
+     "tris": 256,
+     "sourceTris": 256,
+     "sources": [
+      "Inferior parathyroid gland.r",
+      "Superior parathyroid gland.r"
+     ]
+    },
+    {
+     "mesh": "pineal__C",
+     "organ": "pineal",
+     "part": "C",
+     "tris": 634,
+     "sourceTris": 634,
+     "sources": [
+      "Pineal gland"
+     ]
+    },
+    {
+     "mesh": "pituitary__C",
+     "organ": "pituitary",
+     "part": "C",
+     "tris": 1272,
+     "sourceTris": 1272,
+     "sources": [
+      "Adenohypophysis",
+      "Neurohypophysis"
+     ]
+    },
+    {
+     "mesh": "thyroid__C",
+     "organ": "thyroid",
+     "part": "C",
+     "tris": 2600,
+     "sourceTris": 2600,
+     "sources": [
+      "Thyroid gland"
+     ]
+    }
+   ],
+   "tris": 11308,
+   "sourceTris": 11308
+  },
+  "integumentary": {
+   "file": "Atlas_Integumentary.fbx",
+   "meshes": [
+    {
+     "mesh": "hair__C",
+     "organ": "hair",
+     "part": "C",
+     "tris": 7725,
+     "sourceTris": 18151,
+     "sources": [
+      "Hairs of eyebrow.l",
+      "Hairs of eyebrow.r",
+      "Hairs of head"
+     ]
+    },
+    {
+     "mesh": "nails__L",
+     "organ": "nails",
+     "part": "L",
+     "tris": 4718,
+     "sourceTris": 6772,
+     "sources": [
+      "Nail plate (foot).l",
+      "Nail plate.l",
+      "Perionyx (foot).l",
+      "Perionyx.l"
+     ]
+    },
+    {
+     "mesh": "nails__R",
+     "organ": "nails",
+     "part": "R",
+     "tris": 4718,
+     "sourceTris": 6772,
+     "sources": [
+      "Nail plate (foot).r",
+      "Nail plate.r",
+      "Perionyx (foot).r",
+      "Perionyx.r"
+     ]
+    },
+    {
+     "mesh": "skin_head__L",
+     "organ": "skin_head",
+     "part": "L",
+     "tris": 3930,
+     "sourceTris": 4700,
+     "sources": [
+      "Angle of mouth.l",
+      "Eyebrow.l",
+      "Frontal region.l",
+      "Infra-orbital region.l",
+      "Mastoid region.l",
+      "Nasal region.l",
+      "Nasolabial sulcus.l",
+      "Occipital region.l",
+      "Oral region.l",
+      "Orbital region.l",
+      "Parietal region.l",
+      "Parotideomasseteric region.l",
+      "Philtrum.l",
+      "Temporal region.l",
+      "Tubercle of upper lip.l",
+      "Zygomatic region.l"
+     ]
+    },
+    {
+     "mesh": "skin_head__R",
+     "organ": "skin_head",
+     "part": "R",
+     "tris": 3930,
+     "sourceTris": 4700,
+     "sources": [
+      "Angle of mouth.r",
+      "Eyebrow.r",
+      "Frontal region.r",
+      "Infra-orbital region.r",
+      "Mastoid region.r",
+      "Nasal region.r",
+      "Nasolabial sulcus.r",
+      "Occipital region.r",
+      "Oral region.r",
+      "Orbital region.r",
+      "Parietal region.r",
+      "Parotideomasseteric region.r",
+      "Philtrum.r",
+      "Temporal region.r",
+      "Tubercle of upper lip.r",
+      "Zygomatic region.r"
+     ]
+    },
+    {
+     "mesh": "skin_lower_limb__L",
+     "organ": "skin_lower_limb",
+     "part": "L",
+     "tris": 6927,
+     "sourceTris": 14597,
+     "sources": [
+      "Anterior region of ankle.l",
+      "Anterior region of knee.l",
+      "Anterior region of leg.l",
+      "Anterior region of thigh.l",
+      "Distal transverse arch of foot.l",
+      "Dorsal surfaces of digits of foot.l",
+      "Dorsum of foot.l",
+      "Femoral triangle.l",
+      "Gluteal fold.l",
+      "Hallucial eminence.l",
+      "Heel region.l",
+      "Lateral border of foot.l",
+      "Lateral malleolus.l",
+      "Lateral part of longitudinal arch of foot.l",
+      "Lateral retromalleolar region.l",
+      "Medial border of foot.l",
+      "Medial malleolus.l",
+      "Medial part of longitudinal arch of foot.l",
+      "Medial retromalleolar region.l",
+      "Metatarsal region.l",
+      "Plantar surfaces of digits of foot.l",
+      "Popliteal fossa.l",
+      "Posterior region of knee.l",
+      "Posterior region of leg.l",
+      "Posterior region of thigh.l",
+      "Proximal transverse arch of foot.l",
+      "Sole.l"
+     ]
+    },
+    {
+     "mesh": "skin_lower_limb__R",
+     "organ": "skin_lower_limb",
+     "part": "R",
+     "tris": 6927,
+     "sourceTris": 14597,
+     "sources": [
+      "Anterior region of ankle.r",
+      "Anterior region of knee.r",
+      "Anterior region of leg.r",
+      "Anterior region of thigh.r",
+      "Distal transverse arch of foot.r",
+      "Dorsal surfaces of digits of foot.r",
+      "Dorsum of foot.r",
+      "Femoral triangle.r",
+      "Gluteal fold.r",
+      "Hallucial eminence.r",
+      "Heel region.r",
+      "Lateral border of foot.r",
+      "Lateral malleolus.r",
+      "Lateral part of longitudinal arch of foot.r",
+      "Lateral retromalleolar region.r",
+      "Medial border of foot.r",
+      "Medial malleolus.r",
+      "Medial part of longitudinal arch of foot.r",
+      "Medial retromalleolar region.r",
+      "Metatarsal region.r",
+      "Plantar surfaces of digits of foot.r",
+      "Popliteal fossa.r",
+      "Posterior region of knee.r",
+      "Posterior region of leg.r",
+      "Posterior region of thigh.r",
+      "Proximal transverse arch of foot.r",
+      "Sole.r"
+     ]
+    },
+    {
+     "mesh": "skin_neck__L",
+     "organ": "skin_neck",
+     "part": "L",
+     "tris": 3256,
+     "sourceTris": 3256,
+     "sources": [
+      "Buccal region.l",
+      "Carotid triangle.l",
+      "Greater supraclavicular fossa.l",
+      "Lateral region of neck.l",
+      "Mental region.l",
+      "Mentolabial sulcus.l",
+      "Muscular triangle.l",
+      "Posterior region of neck.l",
+      "Sternocleidomastoid region.l",
+      "Submandibular triangle.l",
+      "Submental triangle.l"
+     ]
+    },
+    {
+     "mesh": "skin_neck__R",
+     "organ": "skin_neck",
+     "part": "R",
+     "tris": 3256,
+     "sourceTris": 3256,
+     "sources": [
+      "Buccal region.r",
+      "Carotid triangle.r",
+      "Greater supraclavicular fossa.r",
+      "Lateral region of neck.r",
+      "Mental region.r",
+      "Mentolabial sulcus.r",
+      "Muscular triangle.r",
+      "Posterior region of neck.r",
+      "Sternocleidomastoid region.r",
+      "Submandibular triangle.r",
+      "Submental triangle.r"
+     ]
+    },
+    {
+     "mesh": "skin_trunk__L",
+     "organ": "skin_trunk",
+     "part": "L",
+     "tris": 4898,
+     "sourceTris": 7296,
+     "sources": [
+      "Deltopectoral triangle.l",
+      "Epigastric region.l",
+      "Gluteal region.l",
+      "Hypochondriac region.l",
+      "Hypogastric region.l",
+      "Infraclavicular fossa.l",
+      "Inframammary region.l",
+      "Infrascapular region.l",
+      "Inguinal region.l",
+      "Interscapular region.l",
+      "Lateral region of abdomen.l",
+      "Lateral region of thorax.l",
+      "Lesser supraclavicular fossa.l",
+      "Lumbar region.l",
+      "Mammary region.l",
+      "Pectoral region.l",
+      "Presternal region.l",
+      "Sacral region.l",
+      "Scapular region.l",
+      "Triangle of auscultation.l",
+      "Umbilical region.l",
+      "Umbilicus.l",
+      "Vertebral region.l"
+     ]
+    },
+    {
+     "mesh": "skin_trunk__R",
+     "organ": "skin_trunk",
+     "part": "R",
+     "tris": 4898,
+     "sourceTris": 7296,
+     "sources": [
+      "Deltopectoral triangle.r",
+      "Epigastric region.r",
+      "Gluteal region.r",
+      "Hypochondriac region.r",
+      "Hypogastric region.r",
+      "Infraclavicular fossa.r",
+      "Inframammary region.r",
+      "Infrascapular region.r",
+      "Inguinal region.r",
+      "Interscapular region.r",
+      "Lateral region of abdomen.r",
+      "Lateral region of thorax.r",
+      "Lesser supraclavicular fossa.r",
+      "Lumbar region.r",
+      "Mammary region.r",
+      "Pectoral region.r",
+      "Presternal region.r",
+      "Sacral region.r",
+      "Scapular region.r",
+      "Triangle of auscultation.r",
+      "Umbilical region.r",
+      "Umbilicus.r",
+      "Vertebral region.r"
+     ]
+    },
+    {
+     "mesh": "skin_upper_limb__L",
+     "organ": "skin_upper_limb",
+     "part": "L",
+     "tris": 7402,
+     "sourceTris": 16668,
+     "sources": [
+      "Anterior region of arm.l",
+      "Anterior region of elbow.l",
+      "Anterior region of forearm.l",
+      "Anterior region of wrist.l",
+      "Cubital fossa.l",
+      "Deltoid region.l",
+      "Dorsal surfaces of digits of hand.l",
+      "Dorsum of hand.l",
+      "Hip region.l",
+      "Lateral bicipital groove.l",
+      "Lateral border of forearm.l",
+      "Medial bicipital groove.l",
+      "Medial border of forearm.l",
+      "Palm.l",
+      "Palmar surfaces of digits of hand.l",
+      "Posterior region of arm.l",
+      "Posterior region of elbow.l",
+      "Posterior region of forearm.l",
+      "Posterior region of wrist.l",
+      "Radial foveola.l"
+     ]
+    },
+    {
+     "mesh": "skin_upper_limb__R",
+     "organ": "skin_upper_limb",
+     "part": "R",
+     "tris": 7402,
+     "sourceTris": 16668,
+     "sources": [
+      "Anterior region of arm.r",
+      "Anterior region of elbow.r",
+      "Anterior region of forearm.r",
+      "Anterior region of wrist.r",
+      "Cubital fossa.r",
+      "Deltoid region.r",
+      "Dorsal surfaces of digits of hand.r",
+      "Dorsum of hand.r",
+      "Hip region.r",
+      "Lateral bicipital groove.r",
+      "Lateral border of forearm.r",
+      "Medial bicipital groove.r",
+      "Medial border of forearm.r",
+      "Palm.r",
+      "Palmar surfaces of digits of hand.r",
+      "Posterior region of arm.r",
+      "Posterior region of elbow.r",
+      "Posterior region of forearm.r",
+      "Posterior region of wrist.r",
+      "Radial foveola.r"
+     ]
+    }
+   ],
+   "tris": 69987,
+   "sourceTris": 124729
+  },
+  "lymphatic": {
+   "file": "Atlas_Lymphatic.fbx",
+   "meshes": [
+    {
+     "mesh": "lymph_nodes__C",
+     "organ": "lymph_nodes",
+     "part": "C",
+     "tris": 7118,
+     "sourceTris": 30576,
+     "sources": [
+      "(Retropyloric nodes)",
+      "Central superior mesenteric nodes",
+      "Coeliac nodes",
+      "Ileocolic nodes",
+      "Inferior diaphragmatic nodes",
+      "Inferior tracheobronchial nodes",
+      "Intermediate common iliac nodes",
+      "Intermediate lumbar nodes",
+      "Juxta-intestinal mesenteric nodes",
+      "Juxta-oesophageal nodes",
+      "Lateral aortic nodes",
+      "Lateral caval nodes",
+      "Lateral common iliac nodes",
+      "Medial common iliac nodes",
+      "Node of arch of azygos vein",
+      "Paracolic superior mesenteric nodes",
+      "Pararectal nodes",
+      "Paratracheal cervical nodes",
+      "Paratracheal thoracic nodes",
+      "Postvesical nodes",
+      "Pre-aortic nodes",
+      "Precaval nodes",
+      "Prevertebral nodes",
+      "Prevesical nodes",
+      "Retro-aortic nodes",
+      "Retrocaval nodes",
+      "Subaortic nodes",
+      "Superficial anterior cervical nodes",
+      "Superior diaphragmatic nodes",
+      "Superior tracheobronchial nodes"
+     ]
+    },
+    {
+     "mesh": "lymph_nodes__L",
+     "organ": "lymph_nodes",
+     "part": "L",
+     "tris": 8070,
+     "sourceTris": 39312,
+     "sources": [
+      "(Anterior tibial node).l",
+      "(Fibular node).l",
+      "(Intermediate deep inguinal node).l",
+      "(Lateral lacunar node).l",
+      "(Posterior tibial node).l",
+      "(Proximal deep inguinal node).l",
+      "Anterior axillary nodes.l",
+      "Anterior inferior jugular nodes.l",
+      "Apical axillary nodes.l",
+      "Brachial nodes.l",
+      "Bucinator node.l",
+      "Central axillary nodes.l",
+      "Cubital nodes.l",
+      "Deep popliteal nodes.l",
+      "Inferior deep lateral cervical nodes.l",
+      "Inferior epigastric nodes.l",
+      "Inferior gluteal nodes.l",
+      "Inferior pancreatic nodes",
+      "Inferior superficial inguinal nodes.l",
+      "Infra-auricular nodes.l",
+      "Infraclavicular nodes.l",
+      "Intercostal nodes.l",
+      "Intermediate external iliac nodes.l",
+      "Interpectoral nodes.l",
+      "Intraglandular parotid nodes.l",
+      "Intrapulmonary nodes",
+      "Jugulodigastric node.l",
+      "Lateral axillary nodes.l",
+      "Lateral sacral nodes.l",
+      "Lateral superior jugular node.l",
+      "Lateral vesical nodes.l",
+      "Left colic nodes",
+      "Mandibular node.l",
+      "Mastoid nodes.l",
+      "Medial external iliac nodes.l",
+      "Nasolabial node.l",
+      "Node of ligamentum arteriosum",
+      "Obturator nodes.l",
+      "Occipital nodes.l",
+      "Parasternal nodes.l",
+      "Posterior axillary nodes.l",
+      "Pre-auricular nodes.l",
+      "Pretracheal nodes.l",
+      "Retropharyngeal nodes.l",
+      "Sigmoid nodes",
+      "Splenic nodes",
+      "Submandibular nodes.l",
+      "Submental nodes.l",
+      "Superficial lateral cervical nodes.l",
+      "Superficial parotid nodes.l",
+      "Superficial popliteal nodes.l",
+      "Superior gluteal nodes.l",
+      "Superior pancreatic nodes",
+      "Superolateral superficial inguinal nodes.l",
+      "Superomedial superficial inguinal nodes.l",
+      "Supraclavicular nodes.l",
+      "Supratrochlear nodes.l",
+      "Thyroid nodes.l"
+     ]
+    },
+    {
+     "mesh": "lymph_nodes__R",
+     "organ": "lymph_nodes",
+     "part": "R",
+     "tris": 8052,
+     "sourceTris": 39144,
+     "sources": [
+      "(Anterior tibial node).r",
+      "(Fibular node).r",
+      "(Intermediate deep inguinal node).r",
+      "(Lateral lacunar node).r",
+      "(Posterior tibial node).r",
+      "(Proximal deep inguinal node).r",
+      "(Subpyloric nodes)",
+      "(Suprapyloric node)",
+      "Anterior axillary nodes.r",
+      "Anterior inferior jugular nodes.r",
+      "Apical axillary nodes.r",
+      "Appendicular nodes",
+      "Brachial nodes.r",
+      "Brachiocephalic nodes",
+      "Bucinator node.r",
+      "Central axillary nodes.r",
+      "Cubital nodes.r",
+      "Cystic node",
+      "Deep popliteal nodes.r",
+      "Inferior deep lateral cervical nodes.r",
+      "Inferior epigastric nodes.r",
+      "Inferior gluteal nodes.r",
+      "Inferior superficial inguinal nodes.r",
+      "Infra-auricular nodes.r",
+      "Infraclavicular nodes.r",
+      "Intercostal nodes.r",
+      "Intermediate external iliac nodes.r",
+      "Interpectoral nodes.r",
+      "Intraglandular parotid nodes.r",
+      "Jugulodigastric node.r",
+      "Lateral axillary nodes.r",
+      "Lateral pericardial nodes",
+      "Lateral sacral nodes.r",
+      "Lateral superior jugular node.r",
+      "Lateral vesical nodes.r",
+      "Mandibular node.r",
+      "Mastoid nodes.r",
+      "Medial external iliac nodes.r",
+      "Middle colic nodes",
+      "Nasolabial node.r",
+      "Obturator nodes.r",
+      "Occipital nodes.r",
+      "Parasternal nodes.r",
+      "Posterior axillary nodes.r",
+      "Pre-auricular nodes.r",
+      "Precaecal nodes",
+      "Prepericardial nodes",
+      "Pretracheal nodes.r",
+      "Retrocaecal nodes",
+      "Retropharyngeal nodes.r",
+      "Right colic nodes",
+      "Right gastric nodes",
+      "Right gastro-omental nodes",
+      "Submandibular nodes.r",
+      "Submental nodes.r",
+      "Superficial lateral cervical nodes.r",
+      "Superficial parotid nodes.r",
+      "Superficial popliteal nodes.r",
+      "Superior gluteal nodes.r",
+      "Superior pancreaticoduodenal nodes",
+      "Superolateral superficial inguinal nodes.r",
+      "Superomedial superficial inguinal nodes.r",
+      "Supraclavicular nodes.r",
+      "Supratrochlear nodes.r",
+      "Thyroid nodes.r"
+     ]
+    },
+    {
+     "mesh": "spleen__C",
+     "organ": "spleen",
+     "part": "C",
+     "tris": 1330,
+     "sourceTris": 1330,
+     "sources": [
+      "Spleen"
+     ]
+    },
+    {
+     "mesh": "thymus__C",
+     "organ": "thymus",
+     "part": "C",
+     "tris": 5090,
+     "sourceTris": 15640,
+     "sources": [
+      "Left lobe of thymus",
+      "Right lobe of thymus"
+     ]
+    },
+    {
+     "mesh": "tonsils__L",
+     "organ": "tonsils",
+     "part": "L",
+     "tris": 168,
+     "sourceTris": 168,
+     "sources": [
+      "Palatine tonsil.l"
+     ]
+    },
+    {
+     "mesh": "tonsils__R",
+     "organ": "tonsils",
+     "part": "R",
+     "tris": 168,
+     "sourceTris": 168,
+     "sources": [
+      "Palatine tonsil.r"
+     ]
+    }
+   ],
+   "tris": 29996,
+   "sourceTris": 126338
+  },
+  "muscular": {
+   "file": "Atlas_Muscular.fbx",
+   "meshes": [
+    {
+     "mesh": "abdominal_obliques__L",
+     "organ": "abdominal_obliques",
+     "part": "L",
+     "tris": 4653,
+     "sourceTris": 58491,
+     "sources": [
+      "External abdominal oblique muscle.l",
+      "Internal abdominal oblique muscle.l"
+     ]
+    },
+    {
+     "mesh": "abdominal_obliques__R",
+     "organ": "abdominal_obliques",
+     "part": "R",
+     "tris": 4653,
+     "sourceTris": 58491,
+     "sources": [
+      "External abdominal oblique muscle.r",
+      "Internal abdominal oblique muscle.r"
+     ]
+    },
+    {
+     "mesh": "adductors__L",
+     "organ": "adductors",
+     "part": "L",
+     "tris": 2356,
+     "sourceTris": 14986,
+     "sources": [
+      "(Adductor minimus).l",
+      "Adductor brevis.l",
+      "Adductor longus.l",
+      "Adductor magnus.l"
+     ]
+    },
+    {
+     "mesh": "adductors__R",
+     "organ": "adductors",
+     "part": "R",
+     "tris": 2356,
+     "sourceTris": 14986,
+     "sources": [
+      "(Adductor minimus).r",
+      "Adductor brevis.r",
+      "Adductor longus.r",
+      "Adductor magnus.r"
+     ]
+    },
+    {
+     "mesh": "biceps_brachii__L",
+     "organ": "biceps_brachii",
+     "part": "L",
+     "tris": 1480,
+     "sourceTris": 5914,
+     "sources": [
+      "Long head of biceps brachii.l",
+      "Short head of biceps brachii.l"
+     ]
+    },
+    {
+     "mesh": "biceps_brachii__R",
+     "organ": "biceps_brachii",
+     "part": "R",
+     "tris": 1480,
+     "sourceTris": 5914,
+     "sources": [
+      "Long head of biceps brachii.r",
+      "Short head of biceps brachii.r"
+     ]
+    },
+    {
+     "mesh": "calcaneal_tendon__L",
+     "organ": "calcaneal_tendon",
+     "part": "L",
+     "tris": 1273,
+     "sourceTris": 4377,
+     "sources": [
+      "Calcaneal tendon.l"
+     ]
+    },
+    {
+     "mesh": "calcaneal_tendon__R",
+     "organ": "calcaneal_tendon",
+     "part": "R",
+     "tris": 1273,
+     "sourceTris": 4377,
+     "sources": [
+      "Calcaneal tendon.r"
+     ]
+    },
+    {
+     "mesh": "deltoid__L",
+     "organ": "deltoid",
+     "part": "L",
+     "tris": 1948,
+     "sourceTris": 10244,
+     "sources": [
+      "Acromial part of deltoid muscle.l",
+      "Clavicular part of deltoid muscle.l",
+      "Scapular spinal part of deltoid muscle.l"
+     ]
+    },
+    {
+     "mesh": "deltoid__R",
+     "organ": "deltoid",
+     "part": "R",
+     "tris": 1948,
+     "sourceTris": 10244,
+     "sources": [
+      "Acromial part of deltoid muscle.r",
+      "Clavicular part of deltoid muscle.r",
+      "Scapular spinal part of deltoid muscle.r"
+     ]
+    },
+    {
+     "mesh": "facial_muscles__L",
+     "organ": "facial_muscles",
+     "part": "L",
+     "tris": 1978,
+     "sourceTris": 10580,
+     "sources": [
+      "Depressor anguli oris.l",
+      "Depressor labii inferioris.l",
+      "Depressor septi nasi.l",
+      "Levator labii superioris.l",
+      "Mentalis muscle.l",
+      "Nasalis muscle.l",
+      "Orbicularis oris muscle.l",
+      "Orbital part of orbicularis oculi.l",
+      "Palpebral part of orbicularis oculi.l",
+      "Procerus muscle.l",
+      "Risorius muscle.l",
+      "Zygomaticus major muscle.l",
+      "Zygomaticus minor muscle.l"
+     ]
+    },
+    {
+     "mesh": "facial_muscles__R",
+     "organ": "facial_muscles",
+     "part": "R",
+     "tris": 1978,
+     "sourceTris": 10580,
+     "sources": [
+      "Depressor anguli oris.r",
+      "Depressor labii inferioris.r",
+      "Depressor septi nasi.r",
+      "Levator labii superioris.r",
+      "Mentalis muscle.r",
+      "Nasalis muscle.r",
+      "Orbicularis oris muscle.r",
+      "Orbital part of orbicularis oculi.r",
+      "Palpebral part of orbicularis oculi.r",
+      "Procerus muscle.r",
+      "Risorius muscle.r",
+      "Zygomaticus major muscle.r",
+      "Zygomaticus minor muscle.r"
+     ]
+    },
+    {
+     "mesh": "gastrocnemius__L",
+     "organ": "gastrocnemius",
+     "part": "L",
+     "tris": 2052,
+     "sourceTris": 11370,
+     "sources": [
+      "Lateral head of gastrocnemius.l",
+      "Medial head of gastrocnemius.l"
+     ]
+    },
+    {
+     "mesh": "gastrocnemius__R",
+     "organ": "gastrocnemius",
+     "part": "R",
+     "tris": 2052,
+     "sourceTris": 11370,
+     "sources": [
+      "Lateral head of gastrocnemius.r",
+      "Medial head of gastrocnemius.r"
+     ]
+    },
+    {
+     "mesh": "gluteus_maximus__L",
+     "organ": "gluteus_maximus",
+     "part": "L",
+     "tris": 1110,
+     "sourceTris": 3326,
+     "sources": [
+      "Gluteus maximus muscle.l"
+     ]
+    },
+    {
+     "mesh": "gluteus_maximus__R",
+     "organ": "gluteus_maximus",
+     "part": "R",
+     "tris": 1110,
+     "sourceTris": 3326,
+     "sources": [
+      "Gluteus maximus muscle.r"
+     ]
+    },
+    {
+     "mesh": "hamstrings__L",
+     "organ": "hamstrings",
+     "part": "L",
+     "tris": 2820,
+     "sourceTris": 21492,
+     "sources": [
+      "Long head of biceps femoris.l",
+      "Semimembranosus muscle.l",
+      "Semitendinosus muscle.l",
+      "Short head of biceps femoris.l"
+     ]
+    },
+    {
+     "mesh": "hamstrings__R",
+     "organ": "hamstrings",
+     "part": "R",
+     "tris": 2820,
+     "sourceTris": 21492,
+     "sources": [
+      "Long head of biceps femoris.r",
+      "Semimembranosus muscle.r",
+      "Semitendinosus muscle.r",
+      "Short head of biceps femoris.r"
+     ]
+    },
+    {
+     "mesh": "intercostal_muscles__L",
+     "organ": "intercostal_muscles",
+     "part": "L",
+     "tris": 6662,
+     "sourceTris": 119848,
+     "sources": [
+      "External intercostal muscles.l",
+      "Innermost intercostal muscles.l",
+      "Internal intercostal muscles.l"
+     ]
+    },
+    {
+     "mesh": "intercostal_muscles__R",
+     "organ": "intercostal_muscles",
+     "part": "R",
+     "tris": 6662,
+     "sourceTris": 119848,
+     "sources": [
+      "External intercostal muscles.r",
+      "Innermost intercostal muscles.r",
+      "Internal intercostal muscles.r"
+     ]
+    },
+    {
+     "mesh": "latissimus_dorsi__L",
+     "organ": "latissimus_dorsi",
+     "part": "L",
+     "tris": 2826,
+     "sourceTris": 21580,
+     "sources": [
+      "Latissimus dorsi muscle.l"
+     ]
+    },
+    {
+     "mesh": "latissimus_dorsi__R",
+     "organ": "latissimus_dorsi",
+     "part": "R",
+     "tris": 2826,
+     "sourceTris": 21580,
+     "sources": [
+      "Latissimus dorsi muscle.r"
+     ]
+    },
+    {
+     "mesh": "masseter__L",
+     "organ": "masseter",
+     "part": "L",
+     "tris": 942,
+     "sourceTris": 2398,
+     "sources": [
+      "Deep part of masseter.l",
+      "Superficial part of masseter.l"
+     ]
+    },
+    {
+     "mesh": "masseter__R",
+     "organ": "masseter",
+     "part": "R",
+     "tris": 942,
+     "sourceTris": 2398,
+     "sources": [
+      "Deep part of masseter.r",
+      "Superficial part of masseter.r"
+     ]
+    },
+    {
+     "mesh": "muscles_head__L",
+     "organ": "muscles_head",
+     "part": "L",
+     "tris": 4906,
+     "sourceTris": 64974,
+     "sources": [
+      "Bucinator.l",
+      "Common tendinous ring.l",
+      "Corrugator supercilii.l",
+      "Epicranial aponeurosis.l",
+      "Frontalis muscle.l",
+      "Inferior head of lateral pterygoid muscle.l",
+      "Inferior oblique muscle.l",
+      "Inferior rectus muscle.l",
+      "Inferior tarsus.l",
+      "Lateral rectus muscle.l",
+      "Levator anguli oris.l",
+      "Levator nasolabialis.l",
+      "Levator palpebrae superioris.l",
+      "Medial pterygoid muscle.l",
+      "Medial rectus muscle.l",
+      "Obliquus superior capitis muscle.l",
+      "Occipitalis muscle.l",
+      "Posterior belly of digastric muscle.l",
+      "Rectus anterior capitis muscle.l",
+      "Rectus lateralis capitis muscle.l",
+      "Rectus posterior major capitis muscle.l",
+      "Rectus posterior minor capitis muscle.l",
+      "Stylohyoid muscle.l",
+      "Superior head of lateral pterygoid muscle.l",
+      "Superior oblique muscle.l",
+      "Superior pharyngeal constrictor.l",
+      "Superior rectus muscle.l",
+      "Superior tarsus.l",
+      "Temporoparietalis muscle.l",
+      "Trochlea of superior oblique muscle.l"
+     ]
+    },
+    {
+     "mesh": "muscles_head__R",
+     "organ": "muscles_head",
+     "part": "R",
+     "tris": 4906,
+     "sourceTris": 64974,
+     "sources": [
+      "Bucinator.r",
+      "Common tendinous ring.r",
+      "Corrugator supercilii.r",
+      "Epicranial aponeurosis.r",
+      "Frontalis muscle.r",
+      "Inferior head of lateral pterygoid muscle.r",
+      "Inferior oblique muscle.r",
+      "Inferior rectus muscle.r",
+      "Inferior tarsus.r",
+      "Lateral rectus muscle.r",
+      "Levator anguli oris.r",
+      "Levator nasolabialis.r",
+      "Levator palpebrae superioris.r",
+      "Medial pterygoid muscle.r",
+      "Medial rectus muscle.r",
+      "Obliquus superior capitis muscle.r",
+      "Occipitalis muscle.r",
+      "Posterior belly of digastric muscle.r",
+      "Rectus anterior capitis muscle.r",
+      "Rectus lateralis capitis muscle.r",
+      "Rectus posterior major capitis muscle.r",
+      "Rectus posterior minor capitis muscle.r",
+      "Stylohyoid muscle.r",
+      "Superior head of lateral pterygoid muscle.r",
+      "Superior oblique muscle.r",
+      "Superior pharyngeal constrictor.r",
+      "Superior rectus muscle.r",
+      "Superior tarsus.r",
+      "Temporoparietalis muscle.r",
+      "Trochlea of superior oblique muscle.r"
+     ]
+    },
+    {
+     "mesh": "muscles_lower_limb__L",
+     "organ": "muscles_lower_limb",
+     "part": "L",
+     "tris": 7295,
+     "sourceTris": 143661,
+     "sources": [
+      "(Opponens digiti minimi muscle of foot).l",
+      "Abductor digiti minimi of foot.l",
+      "Abductor hallucis.l",
+      "Anterior intermuscular septum of leg.l",
+      "Coccygeus muscle.l",
+      "Dorsal interossei muscles of foot.l",
+      "Extensor digitorum brevis.l",
+      "Extensor digitorum longus.l",
+      "Extensor hallucis brevis.l",
+      "Extensor hallucis longus.l",
+      "External anal sphincter.l",
+      "Fibularis brevis muscle.l",
+      "Fibularis longus muscle.l",
+      "Fibularis tertius muscle.l",
+      "Flexor digiti minimi of foot.l",
+      "Flexor digitorum brevis.l",
+      "Flexor digitorum longus.l",
+      "Flexor hallucis longus.l",
+      "Gracilis muscle.l",
+      "Iliococcygeus muscle.l",
+      "Iliotibial tract.l",
+      "Inferior gemellus muscle.l",
+      "Lateral femoral intermuscular septum.l",
+      "Lateral head of flexor hallucis brevis.l",
+      "Lumbrical muscles of foot.l",
+      "Medial femoral intermuscular septum.l",
+      "Medial head of flexor hallucis brevis.l",
+      "Oblique head of adductor hallucis.l",
+      "Obturator externus.l",
+      "Obturator internus.l",
+      "Pectineus muscle.l",
+      "Plantar aponeurosis.l",
+      "Plantar interossei muscles.l",
+      "Plantaris muscle.l",
+      "Popliteus muscle.l",
+      "Posterior intermuscular septum of leg.l",
+      "Pubo-analis muscle.l",
+      "Pubococcygeus muscle.l",
+      "Quadratus femoris muscle.l",
+      "Quadratus plantae muscle.l",
+      "Superficial transverse metatarsal ligament.l",
+      "Tendinous arch of levator ani.l",
+      "Tendon of extensor digitorum longus.l",
+      "Tibialis posterior muscle.l",
+      "Transverse head of adductor hallucis.l",
+      "Transverse intermuscular septum of leg.l"
+     ]
+    },
+    {
+     "mesh": "muscles_lower_limb__R",
+     "organ": "muscles_lower_limb",
+     "part": "R",
+     "tris": 7295,
+     "sourceTris": 143661,
+     "sources": [
+      "(Opponens digiti minimi muscle of foot).r",
+      "Abductor digiti minimi of foot.r",
+      "Abductor hallucis.r",
+      "Anterior intermuscular septum of leg.r",
+      "Coccygeus muscle.r",
+      "Dorsal interossei muscles of foot.r",
+      "Extensor digitorum brevis.r",
+      "Extensor digitorum longus.r",
+      "Extensor hallucis brevis.r",
+      "Extensor hallucis longus.r",
+      "External anal sphincter.r",
+      "Fibularis brevis muscle.r",
+      "Fibularis longus muscle.r",
+      "Fibularis tertius muscle.r",
+      "Flexor digiti minimi of foot.r",
+      "Flexor digitorum brevis.r",
+      "Flexor digitorum longus.r",
+      "Flexor hallucis longus.r",
+      "Gracilis muscle.r",
+      "Iliococcygeus muscle.r",
+      "Iliotibial tract.r",
+      "Inferior gemellus muscle.r",
+      "Lateral femoral intermuscular septum.r",
+      "Lateral head of flexor hallucis brevis.r",
+      "Lumbrical muscles of foot.r",
+      "Medial femoral intermuscular septum.r",
+      "Medial head of flexor hallucis brevis.r",
+      "Oblique head of adductor hallucis.r",
+      "Obturator externus.r",
+      "Obturator internus.r",
+      "Pectineus muscle.r",
+      "Plantar aponeurosis.r",
+      "Plantar interossei muscles.r",
+      "Plantaris muscle.r",
+      "Popliteus muscle.r",
+      "Posterior intermuscular septum of leg.r",
+      "Pubo-analis muscle.r",
+      "Pubococcygeus muscle.r",
+      "Quadratus femoris muscle.r",
+      "Quadratus plantae muscle.r",
+      "Superficial transverse metatarsal ligament.r",
+      "Tendinous arch of levator ani.r",
+      "Tendon of extensor digitorum longus.r",
+      "Tibialis posterior muscle.r",
+      "Transverse head of adductor hallucis.r",
+      "Transverse intermuscular septum of leg.r"
+     ]
+    },
+    {
+     "mesh": "muscles_neck__C",
+     "organ": "muscles_neck",
+     "part": "C",
+     "tris": 820,
+     "sourceTris": 1822,
+     "sources": [
+      "Transverse arytenoid muscle"
+     ]
+    },
+    {
+     "mesh": "muscles_neck__L",
+     "organ": "muscles_neck",
+     "part": "L",
+     "tris": 5873,
+     "sourceTris": 93144,
+     "sources": [
+      "Anterior belly of digastric muscle.l",
+      "Ary-epiglottic part of oblique arytenoid muscle.l",
+      "External part of thyro-arytenoid muscle.l",
+      "Genioglossus muscle.l",
+      "Geniohyoid muscle.l",
+      "Hyoglossus muscle.l",
+      "Inferior pharyngeal constrictor.l",
+      "Intermediate tendon of digastric muscle.l",
+      "Interspinales colli muscles.l",
+      "Lateral crico-arytenoid muscle.l",
+      "Levator scapulae.l",
+      "Longissimus capitis muscle.l",
+      "Longus capitis muscle.l",
+      "Longus colli muscle.l",
+      "Middle pharyngeal constrictor.l",
+      "Multifidus colli muscle.l",
+      "Mylohyoid muscle.l",
+      "Oblique part of cricothyroid muscle.l",
+      "Obliquus inferior capitis muscle.l",
+      "Omohyoid muscle.l",
+      "Palatopharyngeus muscle.l",
+      "Platysma.l",
+      "Posterior crico-arytenoid muscle.l",
+      "Scalenus anterior muscle.l",
+      "Scalenus medius muscle.l",
+      "Scalenus posterior muscle.l",
+      "Semispinalis colli muscle.l",
+      "Spinalis capitis muscle.l",
+      "Spinalis colli muscle.l",
+      "Splenius capitis muscle.l",
+      "Sternohyoid muscle.l",
+      "Sternothyroid muscle.l",
+      "Straight part of cricothyroid muscle.l",
+      "Stylopharyngeus muscle.l",
+      "Thyro-epiglottic part of thyro-arytenoid muscle.l",
+      "Thyrohyoid muscle.l"
+     ]
+    },
+    {
+     "mesh": "muscles_neck__R",
+     "organ": "muscles_neck",
+     "part": "R",
+     "tris": 5873,
+     "sourceTris": 93144,
+     "sources": [
+      "Anterior belly of digastric muscle.r",
+      "Ary-epiglottic part of oblique arytenoid muscle.r",
+      "External part of thyro-arytenoid muscle.r",
+      "Genioglossus muscle.r",
+      "Geniohyoid muscle.r",
+      "Hyoglossus muscle.r",
+      "Inferior pharyngeal constrictor.r",
+      "Intermediate tendon of digastric muscle.r",
+      "Interspinales colli muscles.r",
+      "Lateral crico-arytenoid muscle.r",
+      "Levator scapulae.r",
+      "Longissimus capitis muscle.r",
+      "Longus capitis muscle.r",
+      "Longus colli muscle.r",
+      "Middle pharyngeal constrictor.r",
+      "Multifidus colli muscle.r",
+      "Mylohyoid muscle.r",
+      "Oblique part of cricothyroid muscle.r",
+      "Obliquus inferior capitis muscle.r",
+      "Omohyoid muscle.r",
+      "Palatopharyngeus muscle.r",
+      "Platysma.r",
+      "Posterior crico-arytenoid muscle.r",
+      "Scalenus anterior muscle.r",
+      "Scalenus medius muscle.r",
+      "Scalenus posterior muscle.r",
+      "Semispinalis colli muscle.r",
+      "Spinalis capitis muscle.r",
+      "Spinalis colli muscle.r",
+      "Splenius capitis muscle.r",
+      "Sternohyoid muscle.r",
+      "Sternothyroid muscle.r",
+      "Straight part of cricothyroid muscle.r",
+      "Stylopharyngeus muscle.r",
+      "Thyro-epiglottic part of thyro-arytenoid muscle.r",
+      "Thyrohyoid muscle.r"
+     ]
+    },
+    {
+     "mesh": "muscles_trunk__C",
+     "organ": "muscles_trunk",
+     "part": "C",
+     "tris": 338,
+     "sourceTris": 338,
+     "sources": [
+      "Linea alba"
+     ]
+    },
+    {
+     "mesh": "muscles_trunk__L",
+     "organ": "muscles_trunk",
+     "part": "L",
+     "tris": 7902,
+     "sourceTris": 168605,
+     "sources": [
+      "Dorsal parts of lateral intertransversarii lumborum muscles.l",
+      "Gluteus medius muscle.l",
+      "Gluteus minimus muscle.l",
+      "Iliacus muscle.l",
+      "Iliocostalis colli muscle",
+      "Iliocostalis lumborum muscle.l",
+      "Iliocostalis thoracis muscle.l",
+      "Iliopectineal arch.l",
+      "Infraspinatus muscle.l",
+      "Inguinal ligament.l",
+      "Interspinales lumborum muscles.l",
+      "Interspinales thoracis muscles.l",
+      "Levatores breves costarum.l",
+      "Levatores longi costarum.l",
+      "Longissimus colli muscle.l",
+      "Longissimus thoracis muscle.l",
+      "Multifidus lumborum muscle.l",
+      "Multifidus thoracis muscle.l",
+      "Pectoralis minor muscle.l",
+      "Piriformis muscle.l",
+      "Psoas major.l",
+      "Pyramidalis muscle.l",
+      "Quadratus lumborum muscle.l",
+      "Rhomboid major muscle.l",
+      "Rhomboid minor muscle.l",
+      "Rotatores.l",
+      "Semispinalis thoracis muscle.l",
+      "Serratus posterior inferior muscle.l",
+      "Serratus posterior superior muscle.l",
+      "Spinalis thoracis muscle.l",
+      "Splenius colli muscle.l",
+      "Subclavius muscle.l",
+      "Subscapularis muscle.l",
+      "Superior gemellus muscle.l",
+      "Supraspinatus muscle.l",
+      "Teres major muscle.l",
+      "Teres minor muscle.l",
+      "Transversus abdominis muscle.l",
+      "Transversus thoracis muscle.l",
+      "Ventral parts of lateral intertransversarii lumborum muscles.l"
+     ]
+    },
+    {
+     "mesh": "muscles_trunk__R",
+     "organ": "muscles_trunk",
+     "part": "R",
+     "tris": 7909,
+     "sourceTris": 168859,
+     "sources": [
+      "Dorsal parts of lateral intertransversarii lumborum muscles.r",
+      "Gluteus medius muscle.r",
+      "Gluteus minimus muscle.r",
+      "Iliacus muscle.r",
+      "Iliocostalis colli muscle.r",
+      "Iliocostalis lumborum muscle.r",
+      "Iliocostalis thoracis muscle.r",
+      "Iliopectineal arch.r",
+      "Infraspinatus muscle.r",
+      "Inguinal ligament.r",
+      "Interspinales lumborum muscles.r",
+      "Interspinales thoracis muscles.r",
+      "Levatores breves costarum.r",
+      "Levatores longi costarum.r",
+      "Longissimus colli muscle.r",
+      "Longissimus thoracis muscle.r",
+      "Multifidus lumborum muscle.r",
+      "Multifidus thoracis muscle.r",
+      "Pectoralis minor muscle.r",
+      "Piriformis muscle.r",
+      "Psoas major.r",
+      "Pyramidalis muscle.r",
+      "Quadratus lumborum muscle.r",
+      "Rhomboid major muscle.r",
+      "Rhomboid minor muscle.r",
+      "Rotatores.r",
+      "Semispinalis thoracis muscle.r",
+      "Serratus posterior inferior muscle.r",
+      "Serratus posterior superior muscle.r",
+      "Spinalis thoracis muscle.r",
+      "Splenius colli muscle.r",
+      "Subclavius muscle.r",
+      "Subscapularis muscle.r",
+      "Superior gemellus muscle.r",
+      "Supraspinatus muscle.r",
+      "Teres major muscle.r",
+      "Teres minor muscle.r",
+      "Transversus abdominis muscle.r",
+      "Transversus thoracis muscle.r",
+      "Ventral parts of lateral intertransversarii lumborum muscles.r"
+     ]
+    },
+    {
+     "mesh": "muscles_upper_limb__L",
+     "organ": "muscles_upper_limb",
+     "part": "L",
+     "tris": 6078,
+     "sourceTris": 99750,
+     "sources": [
+      "Abductor digiti minimi of hand.l",
+      "Abductor pollicis brevis.l",
+      "Abductor pollicis longus.l",
+      "Anconeus muscle.l",
+      "Brachialis muscle.l",
+      "Brachioradialis muscle.l",
+      "Coracobrachialis muscle.l",
+      "Cruciform part of fibrous sheath of digit of hand.l",
+      "Deep head of flexor pollicis brevis.l",
+      "Deep head of pronator teres.l",
+      "Dorsal interossei muscles of hand.l",
+      "Extensor carpi radialis brevis.l",
+      "Extensor carpi radialis longus.l",
+      "Extensor digiti minimi.l",
+      "Extensor digitorum.l",
+      "Extensor indicis.l",
+      "Extensor pollicis brevis.l",
+      "Extensor pollicis longus.l",
+      "Flexor carpi radialis.l",
+      "Flexor digiti minimi of hand.l",
+      "Flexor digitorum profundus.l",
+      "Flexor pollicis longus.l",
+      "Humeral head of extensor carpi ulnaris.l",
+      "Humeral head of flexor carpi ulnaris.l",
+      "Humero-ulnar head of flexor digitorum superficialis.l",
+      "Lateral intermuscular septum of arm.l",
+      "Lumbrical muscles of hand.l",
+      "Medial intermuscular septum of arm.l",
+      "Oblique head of adductor pollicis.l",
+      "Opponens digiti minimi muscle of hand.l",
+      "Opponens pollicis muscle.l",
+      "Palmar aponeurosis.l",
+      "Palmar interossei muscles.l",
+      "Palmaris longus muscle.l",
+      "Pronator quadratus.l",
+      "Radial head of flexor digitorum superficialis.l",
+      "Superficial head of flexor pollicis brevis.l",
+      "Superficial head of pronator teres.l",
+      "Superficial transverse metacarpal ligament.l",
+      "Supinator.l",
+      "Synovial sheaths of digits of hand.l",
+      "Transverse head of adductor pollicis.l",
+      "Ulnar head of extensor carpi ulnaris.l",
+      "Ulnar head of flexor carpi ulnaris.l"
+     ]
+    },
+    {
+     "mesh": "muscles_upper_limb__R",
+     "organ": "muscles_upper_limb",
+     "part": "R",
+     "tris": 6078,
+     "sourceTris": 99750,
+     "sources": [
+      "Abductor digiti minimi of hand.r",
+      "Abductor pollicis brevis.r",
+      "Abductor pollicis longus.r",
+      "Anconeus muscle.r",
+      "Brachialis muscle.r",
+      "Brachioradialis muscle.r",
+      "Coracobrachialis muscle.r",
+      "Cruciform part of fibrous sheath of digit of hand.r",
+      "Deep head of flexor pollicis brevis.r",
+      "Deep head of pronator teres.r",
+      "Dorsal interossei muscles of hand.r",
+      "Extensor carpi radialis brevis.r",
+      "Extensor carpi radialis longus.r",
+      "Extensor digiti minimi.r",
+      "Extensor digitorum.r",
+      "Extensor indicis.r",
+      "Extensor pollicis brevis.r",
+      "Extensor pollicis longus.r",
+      "Flexor carpi radialis.r",
+      "Flexor digiti minimi of hand.r",
+      "Flexor digitorum profundus.r",
+      "Flexor pollicis longus.r",
+      "Humeral head of extensor carpi ulnaris.r",
+      "Humeral head of flexor carpi ulnaris.r",
+      "Humero-ulnar head of flexor digitorum superficialis.r",
+      "Lateral intermuscular septum of arm.r",
+      "Lumbrical muscles of hand.r",
+      "Medial intermuscular septum of arm.r",
+      "Oblique head of adductor pollicis.r",
+      "Opponens digiti minimi muscle of hand.r",
+      "Opponens pollicis muscle.r",
+      "Palmar aponeurosis.r",
+      "Palmar interossei muscles.r",
+      "Palmaris longus muscle.r",
+      "Pronator quadratus.r",
+      "Radial head of flexor digitorum superficialis.r",
+      "Superficial head of flexor pollicis brevis.r",
+      "Superficial head of pronator teres.r",
+      "Superficial transverse metacarpal ligament.r",
+      "Supinator.r",
+      "Synovial sheaths of digits of hand.r",
+      "Transverse head of adductor pollicis.r",
+      "Ulnar head of extensor carpi ulnaris.r",
+      "Ulnar head of flexor carpi ulnaris.r"
+     ]
+    },
+    {
+     "mesh": "pectoralis_major__L",
+     "organ": "pectoralis_major",
+     "part": "L",
+     "tris": 1436,
+     "sourceTris": 5580,
+     "sources": [
+      "(Abdominal part of pectoralis major muscle).l",
+      "Clavicular head of pectoralis major muscle.l",
+      "Sternocostal head of pectoralis major muscle.l"
+     ]
+    },
+    {
+     "mesh": "pectoralis_major__R",
+     "organ": "pectoralis_major",
+     "part": "R",
+     "tris": 1436,
+     "sourceTris": 5580,
+     "sources": [
+      "(Abdominal part of pectoralis major muscle).r",
+      "Clavicular head of pectoralis major muscle.r",
+      "Sternocostal head of pectoralis major muscle.r"
+     ]
+    },
+    {
+     "mesh": "quadriceps__L",
+     "organ": "quadriceps",
+     "part": "L",
+     "tris": 3346,
+     "sourceTris": 30256,
+     "sources": [
+      "Rectus femoris muscle.l",
+      "Vastus intermedius muscle.l",
+      "Vastus lateralis muscle.l",
+      "Vastus medialis muscle.l"
+     ]
+    },
+    {
+     "mesh": "quadriceps__R",
+     "organ": "quadriceps",
+     "part": "R",
+     "tris": 3346,
+     "sourceTris": 30256,
+     "sources": [
+      "Rectus femoris muscle.r",
+      "Vastus intermedius muscle.r",
+      "Vastus lateralis muscle.r",
+      "Vastus medialis muscle.r"
+     ]
+    },
+    {
+     "mesh": "rectus_abdominis__L",
+     "organ": "rectus_abdominis",
+     "part": "L",
+     "tris": 2762,
+     "sourceTris": 20604,
+     "sources": [
+      "Rectus abdominis muscle.l"
+     ]
+    },
+    {
+     "mesh": "rectus_abdominis__R",
+     "organ": "rectus_abdominis",
+     "part": "R",
+     "tris": 2762,
+     "sourceTris": 20604,
+     "sources": [
+      "Rectus abdominis muscle.r"
+     ]
+    },
+    {
+     "mesh": "sartorius__L",
+     "organ": "sartorius",
+     "part": "L",
+     "tris": 1356,
+     "sourceTris": 4966,
+     "sources": [
+      "Sartorius muscle.l"
+     ]
+    },
+    {
+     "mesh": "sartorius__R",
+     "organ": "sartorius",
+     "part": "R",
+     "tris": 1356,
+     "sourceTris": 4966,
+     "sources": [
+      "Sartorius muscle.r"
+     ]
+    },
+    {
+     "mesh": "serratus_anterior__L",
+     "organ": "serratus_anterior",
+     "part": "L",
+     "tris": 3056,
+     "sourceTris": 25240,
+     "sources": [
+      "Serratus anterior muscle.l"
+     ]
+    },
+    {
+     "mesh": "serratus_anterior__R",
+     "organ": "serratus_anterior",
+     "part": "R",
+     "tris": 3056,
+     "sourceTris": 25240,
+     "sources": [
+      "Serratus anterior muscle.r"
+     ]
+    },
+    {
+     "mesh": "soleus__L",
+     "organ": "soleus",
+     "part": "L",
+     "tris": 1584,
+     "sourceTris": 6774,
+     "sources": [
+      "Soleus muscle.l"
+     ]
+    },
+    {
+     "mesh": "soleus__R",
+     "organ": "soleus",
+     "part": "R",
+     "tris": 1584,
+     "sourceTris": 6774,
+     "sources": [
+      "Soleus muscle.r"
+     ]
+    },
+    {
+     "mesh": "sternocleidomastoid__L",
+     "organ": "sternocleidomastoid",
+     "part": "L",
+     "tris": 1354,
+     "sourceTris": 4952,
+     "sources": [
+      "Sternocleidomastoid muscle.l"
+     ]
+    },
+    {
+     "mesh": "sternocleidomastoid__R",
+     "organ": "sternocleidomastoid",
+     "part": "R",
+     "tris": 1354,
+     "sourceTris": 4952,
+     "sources": [
+      "Sternocleidomastoid muscle.r"
+     ]
+    },
+    {
+     "mesh": "temporalis__L",
+     "organ": "temporalis",
+     "part": "L",
+     "tris": 1948,
+     "sourceTris": 10260,
+     "sources": [
+      "Temporalis muscle.l"
+     ]
+    },
+    {
+     "mesh": "temporalis__R",
+     "organ": "temporalis",
+     "part": "R",
+     "tris": 1948,
+     "sourceTris": 10260,
+     "sources": [
+      "Temporalis muscle.r"
+     ]
+    },
+    {
+     "mesh": "tibialis_anterior__L",
+     "organ": "tibialis_anterior",
+     "part": "L",
+     "tris": 1142,
+     "sourceTris": 3526,
+     "sources": [
+      "Tibialis anterior muscle.l"
+     ]
+    },
+    {
+     "mesh": "tibialis_anterior__R",
+     "organ": "tibialis_anterior",
+     "part": "R",
+     "tris": 1142,
+     "sourceTris": 3526,
+     "sources": [
+      "Tibialis anterior muscle.r"
+     ]
+    },
+    {
+     "mesh": "trapezius__L",
+     "organ": "trapezius",
+     "part": "L",
+     "tris": 2304,
+     "sourceTris": 14348,
+     "sources": [
+      "Ascending part of trapezius muscle.l",
+      "Descending part of trapezius muscle.l",
+      "Transverse part of trapezius muscle.l"
+     ]
+    },
+    {
+     "mesh": "trapezius__R",
+     "organ": "trapezius",
+     "part": "R",
+     "tris": 2304,
+     "sourceTris": 14348,
+     "sources": [
+      "Ascending part of trapezius muscle.r",
+      "Descending part of trapezius muscle.r",
+      "Transverse part of trapezius muscle.r"
+     ]
+    },
+    {
+     "mesh": "triceps_brachii__L",
+     "organ": "triceps_brachii",
+     "part": "L",
+     "tris": 1948,
+     "sourceTris": 10264,
+     "sources": [
+      "Lateral head of triceps brachii.l",
+      "Long head of triceps brachii.l",
+      "Medial head of triceps brachii.l"
+     ]
+    },
+    {
+     "mesh": "triceps_brachii__R",
+     "organ": "triceps_brachii",
+     "part": "R",
+     "tris": 1948,
+     "sourceTris": 10264,
+     "sources": [
+      "Lateral head of triceps brachii.r",
+      "Long head of triceps brachii.r",
+      "Medial head of triceps brachii.r"
+     ]
+    }
+   ],
+   "tris": 169945,
+   "sourceTris": 1985434
+  },
+  "nervous": {
+   "file": "Atlas_Nervous.fbx",
+   "meshes": [
+    {
+     "mesh": "brachial_plexus__L",
+     "organ": "brachial_plexus",
+     "part": "L",
+     "tris": 769,
+     "sourceTris": 1392,
+     "sources": [
+      "Anterior division of inferior trunk of brachial plexus.l",
+      "Anterior division of middle trunk of brachial plexus.l",
+      "Anterior division of superior trunk of brachial plexus.l",
+      "Inferior trunk of brachial plexus.l",
+      "Middle trunk of brachial plexus.l",
+      "Posterior cord of brachial plexus.l",
+      "Posterior division of inferior trunk of brachial plexus.l",
+      "Posterior division of middle trunk of brachial plexus.l",
+      "Posterior division of superior trunk of brachial plexus.l",
+      "Roots of brachial plexus.l",
+      "Superior trunk of brachial plexus.l"
+     ]
+    },
+    {
+     "mesh": "brachial_plexus__R",
+     "organ": "brachial_plexus",
+     "part": "R",
+     "tris": 769,
+     "sourceTris": 1392,
+     "sources": [
+      "Anterior division of inferior trunk of brachial plexus.r",
+      "Anterior division of middle trunk of brachial plexus.r",
+      "Anterior division of superior trunk of brachial plexus.r",
+      "Inferior trunk of brachial plexus.r",
+      "Middle trunk of brachial plexus.r",
+      "Posterior cord of brachial plexus.r",
+      "Posterior division of inferior trunk of brachial plexus.r",
+      "Posterior division of middle trunk of brachial plexus.r",
+      "Posterior division of superior trunk of brachial plexus.r",
+      "Roots of brachial plexus.r",
+      "Superior trunk of brachial plexus.r"
+     ]
+    },
+    {
+     "mesh": "brainstem__L",
+     "organ": "brainstem",
+     "part": "L",
+     "tris": 3591,
+     "sourceTris": 30231,
+     "sources": [
+      "Base of peduncle.l",
+      "Inferior colliculus.l",
+      "Medulla oblongata.l",
+      "Midbrain.l",
+      "Olive.l",
+      "Pons.l",
+      "Pyramid of medulla oblongata.l",
+      "Superior colliculus.l"
+     ]
+    },
+    {
+     "mesh": "brainstem__R",
+     "organ": "brainstem",
+     "part": "R",
+     "tris": 3591,
+     "sourceTris": 30231,
+     "sources": [
+      "Base of peduncle.r",
+      "Inferior colliculus.r",
+      "Medulla oblongata.r",
+      "Midbrain.r",
+      "Olive.r",
+      "Pons.r",
+      "Pyramid of medulla oblongata.r",
+      "Superior colliculus.r"
+     ]
+    },
+    {
+     "mesh": "cerebellum__C",
+     "organ": "cerebellum",
+     "part": "C",
+     "tris": 2346,
+     "sourceTris": 12897,
+     "sources": [
+      "Central lobule",
+      "Culmen",
+      "Declive",
+      "Folium of vermis",
+      "Lingula of cerebellum",
+      "Nodule of vermis",
+      "Pyramis of vermis",
+      "Tuber of vermis",
+      "Uvula of vermis"
+     ]
+    },
+    {
+     "mesh": "cerebellum__L",
+     "organ": "cerebellum",
+     "part": "L",
+     "tris": 5216,
+     "sourceTris": 63760,
+     "sources": [
+      "Anterior quadrangular lobule.l",
+      "Biventral lobule.l",
+      "Flocculus.l",
+      "Gracile lobule.l",
+      "Inferior semilunar lobule.l",
+      "Peduncle of flocculus.l",
+      "Posterior quadrangular lobule.l",
+      "Superior cerebellar peduncle.l",
+      "Superior semilunar lobule.l",
+      "Tonsil of cerebellum.l",
+      "Wing of central lobule.l"
+     ]
+    },
+    {
+     "mesh": "cerebellum__R",
+     "organ": "cerebellum",
+     "part": "R",
+     "tris": 5216,
+     "sourceTris": 63760,
+     "sources": [
+      "Anterior quadrangular lobule.r",
+      "Biventral lobule.r",
+      "Flocculus.r",
+      "Gracile lobule.r",
+      "Inferior semilunar lobule.r",
+      "Peduncle of flocculus.r",
+      "Posterior quadrangular lobule.r",
+      "Superior cerebellar peduncle.r",
+      "Superior semilunar lobule.r",
+      "Tonsil of cerebellum.r",
+      "Wing of central lobule.r"
+     ]
+    },
+    {
+     "mesh": "cerebrum__L",
+     "organ": "cerebrum",
+     "part": "L",
+     "tris": 4666,
+     "sourceTris": 51032,
+     "sources": [
+      " Posterior transverse collateral sulcus.l",
+      "Angular gyrus.l",
+      "Anterior occipital sulcus*.l",
+      "Calcarine sulcus.l",
+      "Central sulcus.l",
+      "Cingulate gyrus (Posteroventral part*).l",
+      "Cingulate gyrus and sulcus (Middle anterior part).l",
+      "Cingulate gyrus and sulcus (Middle posterior part).l",
+      "Cingulate gyrus and sulcus (Posterior dorsal part).l",
+      "Cingulate sulcus (Marginal part*).l",
+      "Circular sulcus of insula.l",
+      "Collateral sulcus.l",
+      "Cuneus.l",
+      "Inferior frontal sulcus.l",
+      "Inferior occipital gyrus and sulcus*.l",
+      "Inferior temporal gyrus.l",
+      "Inferior temporal sulcus.l",
+      "Insula (Subcentral gyrus and ant. and post. sulci*).l",
+      "Intraparietal sulcus.l",
+      "Lateral occipital gyrus (Middle occipital gyrus*).l",
+      "Lateral occipitotemporal gyrus.l",
+      "Lingual gyrus.l",
+      "Lunate sulcus.l",
+      "Medial occipitotemporal gyrus (Parahippocampal*).l",
+      "Middle frontal gyrus.l",
+      "Middle temporal gyrus.l",
+      "Occipitotemporal sulcus (Lateral part*).l",
+      "Olfactory sulcus.l",
+      "Opercular part of inferior frontal gyrus.l",
+      "Orbital gyri (Frontomarginal gyrus and sulcus*).l",
+      "Orbital gyri.l",
+      "Orbital part of  inferior frontal gyrus.l",
+      "Orbital sulci (H-shaped orbital sulci*).l",
+      "Orbital sulci (Lateral Orbital sulcus*).l",
+      "Paracentral gyrus and sulcus*.l",
+      "Paracentral sulcus.l",
+      "Parieto-occipital sulcus.l",
+      "Postcentral gyrus.l",
+      "Postcentral sulcus.l",
+      "Precentral gyrus.l",
+      "Precentral sulcus (Superior part)*.l",
+      "Precentral sulcus (inferior part)*.l",
+      "Precuneus.l",
+      "Straight gyrus (Gyrus rectus).l",
+      "Subparietal sulcus.l",
+      "Superior frontal gyrus.l",
+      "Superior frontal sulcus.l",
+      "Superior occipital gyri.l",
+      "Superior temporal gyrus (Lateral part).l",
+      "Superior temporal sulcus.l",
+      "Supramarginal gyrus.l",
+      "Temporal plane.l",
+      "Transverse frontopolar gyrus and sulcus*.l",
+      "Transverse occipital sulcus.l",
+      "Transverse temporal gyri.l",
+      "Triangular part of inferior frontal gyrus.l"
+     ]
+    },
+    {
+     "mesh": "cerebrum__R",
+     "organ": "cerebrum",
+     "part": "R",
+     "tris": 4666,
+     "sourceTris": 51032,
+     "sources": [
+      " Posterior transverse collateral sulcus.r",
+      "Angular gyrus.r",
+      "Anterior occipital sulcus*.r",
+      "Calcarine sulcus.r",
+      "Central sulcus.r",
+      "Cingulate gyrus (Posteroventral part*).r",
+      "Cingulate gyrus and sulcus (Middle anterior part).r",
+      "Cingulate gyrus and sulcus (Middle posterior part).r",
+      "Cingulate gyrus and sulcus (Posterior dorsal part).r",
+      "Cingulate sulcus (Marginal part*).r",
+      "Circular sulcus of insula.r",
+      "Collateral sulcus.r",
+      "Cuneus.r",
+      "Inferior frontal sulcus.r",
+      "Inferior occipital gyrus and sulcus*.r",
+      "Inferior temporal gyrus.r",
+      "Inferior temporal sulcus.r",
+      "Insula (Subcentral gyrus and ant. and post. sulci*).r",
+      "Intraparietal sulcus.r",
+      "Lateral occipital gyrus (Middle occipital gyrus*).r",
+      "Lateral occipitotemporal gyrus.r",
+      "Lingual gyrus.r",
+      "Lunate sulcus.r",
+      "Medial occipitotemporal gyrus (Parahippocampal*).r",
+      "Middle frontal gyrus.r",
+      "Middle temporal gyrus.r",
+      "Occipitotemporal sulcus (Lateral part*).r",
+      "Olfactory sulcus.r",
+      "Opercular part of inferior frontal gyrus.r",
+      "Orbital gyri (Frontomarginal gyrus and sulcus*).r",
+      "Orbital gyri.r",
+      "Orbital part of  inferior frontal gyrus.r",
+      "Orbital sulci (H-shaped orbital sulci*).r",
+      "Orbital sulci (Lateral Orbital sulcus*).r",
+      "Paracentral gyrus and sulcus*.r",
+      "Paracentral sulcus.r",
+      "Parieto-occipital sulcus.r",
+      "Postcentral gyrus.r",
+      "Postcentral sulcus.r",
+      "Precentral gyrus.r",
+      "Precentral sulcus (Superior part)*.r",
+      "Precentral sulcus (inferior part)*.r",
+      "Precuneus.r",
+      "Straight gyrus (Gyrus rectus).r",
+      "Subparietal sulcus.r",
+      "Superior frontal gyrus.r",
+      "Superior frontal sulcus.r",
+      "Superior occipital gyri.r",
+      "Superior temporal gyrus (Lateral part).r",
+      "Superior temporal sulcus.r",
+      "Supramarginal gyrus.r",
+      "Temporal plane.r",
+      "Transverse frontopolar gyrus and sulcus*.r",
+      "Transverse occipital sulcus.r",
+      "Transverse temporal gyri.r",
+      "Triangular part of inferior frontal gyrus.r"
+     ]
+    },
+    {
+     "mesh": "cranial_nerves__L",
+     "organ": "cranial_nerves",
+     "part": "L",
+     "tris": 3596,
+     "sourceTris": 30318,
+     "sources": [
+      "Abducens nerve (VI).l",
+      "Accessory nerve (XI).l",
+      "Chorda tympani.l",
+      "Cochlear nerve.l",
+      "Facial nerve (VII).l",
+      "Glossopharyngeal nerve (IX).l",
+      "Hypoglossal nerve (XII).l",
+      "Motor root of trigeminal nerve.l",
+      "Oculomotor nerve (III).l",
+      "Olfactory nerve (I).l",
+      "Optic chiasm.l",
+      "Optic tract.l",
+      "Sensory root of trigeminal nerve.l",
+      "Trigeminal nerve (V).l",
+      "Trochlear nerve (IV).l",
+      "Vagus nerve (X).l",
+      "Vestibulocochlear nerve (VIII).l"
+     ]
+    },
+    {
+     "mesh": "cranial_nerves__R",
+     "organ": "cranial_nerves",
+     "part": "R",
+     "tris": 3986,
+     "sourceTris": 37220,
+     "sources": [
+      "Abducens nerve (VI).r",
+      "Accessory nerve (XI).r",
+      "Chorda tympani.r",
+      "Cochlear nerve",
+      "Facial nerve (VII).r",
+      "Glossopharyngeal nerve (IX).r",
+      "Hypoglossal nerve (XII).r",
+      "Motor root of trigeminal nerve.r",
+      "Oculomotor nerve (III).r",
+      "Olfactory nerve (I).r",
+      "Optic chiasm.r",
+      "Optic tract.r",
+      "Sensory root of trigeminal nerve.r",
+      "Trigeminal nerve (V).r",
+      "Trochlear nerve (IV).r",
+      "Vagus nerve (X).r",
+      "Vestibulocochlear nerve (VIII).r"
+     ]
+    },
+    {
+     "mesh": "deep_brain__C",
+     "organ": "deep_brain",
+     "part": "C",
+     "tris": 1876,
+     "sourceTris": 8254,
+     "sources": [
+      "Corpus callosum",
+      "Hypothalamus"
+     ]
+    },
+    {
+     "mesh": "deep_brain__L",
+     "organ": "deep_brain",
+     "part": "L",
+     "tris": 2652,
+     "sourceTris": 16482,
+     "sources": [
+      "Amygdaloid body.l",
+      "Caudate nucleus.l",
+      "Fornix.l",
+      "Globus pallidus.l",
+      "Hippocampus.l",
+      "Lateral geniculate body.l",
+      "Lentiform nucleus.l",
+      "Mamillary body.l",
+      "Medial geniculate body.l",
+      "Putamen.l",
+      "Thalamus.l"
+     ]
+    },
+    {
+     "mesh": "deep_brain__R",
+     "organ": "deep_brain",
+     "part": "R",
+     "tris": 2652,
+     "sourceTris": 16482,
+     "sources": [
+      "Amygdaloid body.r",
+      "Caudate nucleus.r",
+      "Fornix.r",
+      "Globus pallidus.r",
+      "Hippocampus.r",
+      "Lateral geniculate body.r",
+      "Lentiform nucleus.r",
+      "Mamillary body.r",
+      "Medial geniculate body.r",
+      "Putamen.r",
+      "Thalamus.r"
+     ]
+    },
+    {
+     "mesh": "nerves_head__L",
+     "organ": "nerves_head",
+     "part": "L",
+     "tris": 2768,
+     "sourceTris": 17960,
+     "sources": [
+      "Anterior division of mandibular nerve.l",
+      "Buccal nerve.l",
+      "Cochlea.l",
+      "Interpeduncular fossa.l",
+      "Lateral ventricle.l",
+      "Lingual nerve.l",
+      "Maxillary nerve.l",
+      "Meningeal branch of maxillary nerve.l",
+      "Occipital pole.l",
+      "Ophthalmic nerve.l",
+      "Posterior division of mandibular nerve.l",
+      "Superior parietal lobule.l",
+      "Temporal pole.l",
+      "Vestibular nerve.l",
+      "Zonular fibres.l"
+     ]
+    },
+    {
+     "mesh": "nerves_head__R",
+     "organ": "nerves_head",
+     "part": "R",
+     "tris": 6042,
+     "sourceTris": 85544,
+     "sources": [
+      "Anterior division of mandibular nerve.r",
+      "Buccal nerve.r",
+      "Cochlea.r",
+      "Interpeduncular fossa.r",
+      "Lateral ventricle.r",
+      "Lingual nerve.r",
+      "Maxillary nerve.r",
+      "Meningeal branch of maxillary nerve.r",
+      "Occipital pole.r",
+      "Ophthalmic nerve.r",
+      "Posterior division of mandibular nerve.r",
+      "Superior parietal lobule.r",
+      "Temporal pole.r",
+      "Vestibular nerve.r",
+      "Zonular fibres.r"
+     ]
+    },
+    {
+     "mesh": "nerves_lower_limb__L",
+     "organ": "nerves_lower_limb",
+     "part": "L",
+     "tris": 2240,
+     "sourceTris": 11760,
+     "sources": [
+      "Anterior branch of obturator nerve.l",
+      "Anterior cutaneous branches of femoral nerve.l",
+      "Common plantar digital branches of lateral plantar nerve.l",
+      "Common plantar digital branches of medial plantar nerve.l",
+      "Deep fibular nerve.l",
+      "Dorsal digital branches of deep fibular nerve.l",
+      "Dorsal digital branches of superficial fibular nerve.l",
+      "Infrapatellar branch of saphenous nerve.l",
+      "Intermediate dorsal cutaneous nerve of foot.l",
+      "Lateral femoral cutaneous nerve.l",
+      "Lateral plantar nerve.l",
+      "Medial crural cutaneous branches of saphenous nerve.l",
+      "Medial dorsal cutaneous nerve of foot.l",
+      "Medial plantar nerve.l",
+      "Medial sural cutaneous nerve.l",
+      "Muscular branches of deep fibular nerve.l",
+      "Posterior branch of obturator nerve.l",
+      "Posterior femoral cutaneous nerve.l",
+      "Proper plantar digital branches of lateral plantar nerve.l",
+      "Proper plantar digital branches of medial plantar nerve.l",
+      "Saphenous nerve.l",
+      "Superficial fibular nerve.l",
+      "Sural communicating branch of common fibular nerve.l",
+      "Sural nerve.l"
+     ]
+    },
+    {
+     "mesh": "nerves_lower_limb__R",
+     "organ": "nerves_lower_limb",
+     "part": "R",
+     "tris": 2240,
+     "sourceTris": 11760,
+     "sources": [
+      "Anterior branch of obturator nerve.r",
+      "Anterior cutaneous branches of femoral nerve.r",
+      "Common plantar digital branches of lateral plantar nerve.r",
+      "Common plantar digital branches of medial plantar nerve",
+      "Deep fibular nerve.r",
+      "Dorsal digital branches of deep fibular nerve.r",
+      "Dorsal digital branches of superficial fibular nerve.r",
+      "Infrapatellar branch of saphenous nerve.r",
+      "Intermediate dorsal cutaneous nerve of foot.r",
+      "Lateral femoral cutaneous nerve.r",
+      "Lateral plantar nerve.r",
+      "Medial crural cutaneous branches of saphenous nerve.r",
+      "Medial dorsal cutaneous nerve of foot.r",
+      "Medial plantar nerve.r",
+      "Medial sural cutaneous nerve.r",
+      "Muscular branches of deep fibular nerve.r",
+      "Posterior branch of obturator nerve.r",
+      "Posterior femoral cutaneous nerve.r",
+      "Proper plantar digital branches of lateral plantar nerve.r",
+      "Proper plantar digital branches of medial plantar nerve.r",
+      "Saphenous nerve.r",
+      "Superficial fibular nerve.r",
+      "Sural communicating branch of common fibular nerve.r",
+      "Sural nerve.r"
+     ]
+    },
+    {
+     "mesh": "nerves_neck__L",
+     "organ": "nerves_neck",
+     "part": "L",
+     "tris": 1292,
+     "sourceTris": 3920,
+     "sources": [
+      "Inferior alveolar nerve.l",
+      "Mental nerve.l",
+      "Nerve to mylohyoid muscle.l"
+     ]
+    },
+    {
+     "mesh": "nerves_neck__R",
+     "organ": "nerves_neck",
+     "part": "R",
+     "tris": 1292,
+     "sourceTris": 3920,
+     "sources": [
+      "Inferior alveolar nerve.r",
+      "Mental nerve.r",
+      "Nerve to mylohyoid muscle.r"
+     ]
+    },
+    {
+     "mesh": "nerves_trunk__C",
+     "organ": "nerves_trunk",
+     "part": "C",
+     "tris": 2575,
+     "sourceTris": 15552,
+     "sources": [
+      "White matter of spinal cord"
+     ]
+    },
+    {
+     "mesh": "nerves_trunk__L",
+     "organ": "nerves_trunk",
+     "part": "L",
+     "tris": 2947,
+     "sourceTris": 20352,
+     "sources": [
+      "Anterior root of posterior femoral cutaneous nerve.l",
+      "Axillary nerve.l",
+      "Dorsal scapular nerve.l",
+      "Femoral branch of genitofemoral nerve.l",
+      "Femoral nerve.l",
+      "Genital branch of genitofemoral nerve.l",
+      "Genitofemoral nerve.l",
+      "Ilio-inguinal nerve.l",
+      "Iliohypogastric nerve.l",
+      "Inferior subscapular nerve.l",
+      "Intercostal nerves.l",
+      "Lateral pectoral nerve.l",
+      "Long thoracic nerve.l",
+      "Medial antebrachial cutaneous nerve.l",
+      "Medial brachial cutaneous nerve.l",
+      "Medial pectoral nerve.l",
+      "Nerve to piriformis muscle.l",
+      "Nerve to quadratus femoris muscle.l",
+      "Obturator nerve.l",
+      "Posterior root of posterior femoral cutaneous nerve.l",
+      "Pudendal nerve.l",
+      "Subclavian nerve.l",
+      "Superior gluteal nerve.l",
+      "Superior subscapular nerve.l",
+      "Suprascapular nerve.l",
+      "Thoracodorsal nerve.l"
+     ]
+    },
+    {
+     "mesh": "nerves_trunk__R",
+     "organ": "nerves_trunk",
+     "part": "R",
+     "tris": 2947,
+     "sourceTris": 20352,
+     "sources": [
+      "Anterior root of posterior femoral cutaneous nerve.r",
+      "Axillary nerve.r",
+      "Dorsal scapular nerve.r",
+      "Femoral branch of genitofemoral nerve.r",
+      "Femoral nerve.r",
+      "Genital branch of genitofemoral nerve.r",
+      "Genitofemoral nerve.r",
+      "Ilio-inguinal nerve.r",
+      "Iliohypogastric nerve.r",
+      "Inferior subscapular nerve.r",
+      "Intercostal nerves.r",
+      "Lateral pectoral nerve.r",
+      "Long thoracic nerve.r",
+      "Medial antebrachial cutaneous nerve.r",
+      "Medial brachial cutaneous nerve.r",
+      "Medial pectoral nerve.r",
+      "Nerve to piriformis muscle.r",
+      "Nerve to quadratus femoris muscle.r",
+      "Obturator nerve.r",
+      "Posterior root of posterior femoral cutaneous nerve.r",
+      "Pudendal nerve.r",
+      "Subclavian nerve.r",
+      "Superior gluteal nerve.r",
+      "Superior subscapular nerve.r",
+      "Suprascapular nerve.r",
+      "Thoracodorsal nerve.r"
+     ]
+    },
+    {
+     "mesh": "nerves_upper_limb__L",
+     "organ": "nerves_upper_limb",
+     "part": "L",
+     "tris": 2428,
+     "sourceTris": 13824,
+     "sources": [
+      "(Communicating branch of median nerve with ulnar nerve).l",
+      "Anterior branch of medial antebrachial cutaneous nerve.l",
+      "Anterior interosseous nerve of forearm.l",
+      "Common palmar digital branches of median nerve.l",
+      "Common palmar digital branches of ulnar nerve.l",
+      "Deep branch of radial nerve.l",
+      "Deep branch of ulnar nerve.l",
+      "Dorsal branch of ulnar nerve.l",
+      "Dorsal digital branches of radial nerve.l",
+      "Dorsal digital branches of ulnar nerve.l",
+      "Inferior lateral brachial cutaneous nerve.l",
+      "Lateral antebrachial cutaneous nerve.l",
+      "Median nerve.l",
+      "Muscular branches of axillary nerve.l",
+      "Muscular branches of median nerve.l",
+      "Muscular branches of radial nerve.l",
+      "Muscular branches of ulnar nerve.l",
+      "Musculocutaneous nerve.l",
+      "Palmar branch of median nerve.l",
+      "Palmar branch of ulnar nerve.l",
+      "Posterior antebrachial cutaneous nerve.l",
+      "Posterior branch of medial antebrachial cutaneous nerve.l",
+      "Posterior interosseous nerve of forearm.l",
+      "Proper palmar digital branches of median nerve.l",
+      "Proper palmar digital branches of ulnar nerve.l",
+      "Radial nerve.l",
+      "Superficial branch of radial nerve.l",
+      "Superficial branch of ulnar nerve.l",
+      "Superior lateral brachial cutaneous nerve.l",
+      "Ulnar nerve.l"
+     ]
+    },
+    {
+     "mesh": "nerves_upper_limb__R",
+     "organ": "nerves_upper_limb",
+     "part": "R",
+     "tris": 2428,
+     "sourceTris": 13824,
+     "sources": [
+      "(Communicating branch of median nerve with ulnar nerve).r",
+      "Anterior branch of medial antebrachial cutaneous nerve.r",
+      "Anterior interosseous nerve of forearm.r",
+      "Common palmar digital branches of median nerve.r",
+      "Common palmar digital branches of ulnar nerve.r",
+      "Deep branch of radial nerve.r",
+      "Deep branch of ulnar nerve.r",
+      "Dorsal branch of ulnar nerve.r",
+      "Dorsal digital branches of radial nerve.r",
+      "Dorsal digital branches of ulnar nerve.r",
+      "Inferior lateral brachial cutaneous nerve.r",
+      "Lateral antebrachial cutaneous nerve.r",
+      "Median nerve.r",
+      "Muscular branches of axillary nerve.r",
+      "Muscular branches of median nerve.r",
+      "Muscular branches of radial nerve.r",
+      "Muscular branches of ulnar nerve.r",
+      "Musculocutaneous nerve.r",
+      "Palmar branch of median nerve.r",
+      "Palmar branch of ulnar nerve.r",
+      "Posterior antebrachial cutaneous nerve.r",
+      "Posterior branch of medial antebrachial cutaneous nerve.r",
+      "Posterior interosseous nerve of forearm.r",
+      "Proper palmar digital branches of median nerve.r",
+      "Proper palmar digital branches of ulnar nerve.r",
+      "Radial nerve.r",
+      "Superficial branch of radial nerve.r",
+      "Superficial branch of ulnar nerve.r",
+      "Superior lateral brachial cutaneous nerve.r",
+      "Ulnar nerve.r"
+     ]
+    },
+    {
+     "mesh": "sciatic_nerve__L",
+     "organ": "sciatic_nerve",
+     "part": "L",
+     "tris": 821,
+     "sourceTris": 1584,
+     "sources": [
+      "Common fibular nerve.l",
+      "Sciatic nerve.l",
+      "Tibial nerve.l"
+     ]
+    },
+    {
+     "mesh": "sciatic_nerve__R",
+     "organ": "sciatic_nerve",
+     "part": "R",
+     "tris": 821,
+     "sourceTris": 1584,
+     "sources": [
+      "Common fibular nerve.r",
+      "Sciatic nerve.r",
+      "Tibial nerve.r"
+     ]
+    },
+    {
+     "mesh": "spinal_cord__C",
+     "organ": "spinal_cord",
+     "part": "C",
+     "tris": 3408,
+     "sourceTris": 27206,
+     "sources": [
+      "Cauda equina",
+      "Spinal dura"
+     ]
+    },
+    {
+     "mesh": "spinal_cord__L",
+     "organ": "spinal_cord",
+     "part": "L",
+     "tris": 1271,
+     "sourceTris": 3792,
+     "sources": [
+      "Anterior root of spinal nerve.l",
+      "Posterior root of spinal nerve.l",
+      "Spinal ganglion.l"
+     ]
+    },
+    {
+     "mesh": "spinal_cord__R",
+     "organ": "spinal_cord",
+     "part": "R",
+     "tris": 1271,
+     "sourceTris": 3792,
+     "sources": [
+      "Anterior root of spinal nerve.r",
+      "Posterior root of spinal nerve.r",
+      "Spinal ganglion.r"
+     ]
+    },
+    {
+     "mesh": "sympathetic_trunk__L",
+     "organ": "sympathetic_trunk",
+     "part": "L",
+     "tris": 3790,
+     "sourceTris": 33648,
+     "sources": [
+      "Ganglia of sympathetic trunk.l",
+      "Sympathetic nerves.l",
+      "Sympathetic trunk.l"
+     ]
+    },
+    {
+     "mesh": "sympathetic_trunk__R",
+     "organ": "sympathetic_trunk",
+     "part": "R",
+     "tris": 3790,
+     "sourceTris": 33648,
+     "sources": [
+      "Ganglia of sympathetic trunk.r",
+      "Sympathetic nerves.r",
+      "Sympathetic trunk.r"
+     ]
+    }
+   ],
+   "tris": 89963,
+   "sourceTris": 738505
+  },
+  "reproductive": {
+   "file": "Atlas_Reproductive.fbx",
+   "meshes": [
+    {
+     "mesh": "genital_ducts__L",
+     "organ": "genital_ducts",
+     "part": "L",
+     "tris": 1320,
+     "sourceTris": 1320,
+     "sources": [
+      "Ductus deferens.l",
+      "Ejaculatory duct.l",
+      "Seminal gland.l"
+     ]
+    },
+    {
+     "mesh": "genital_ducts__R",
+     "organ": "genital_ducts",
+     "part": "R",
+     "tris": 1320,
+     "sourceTris": 1320,
+     "sources": [
+      "Ductus deferens.r",
+      "Ejaculatory duct.r",
+      "Seminal gland.r"
+     ]
+    },
+    {
+     "mesh": "prostate__C",
+     "organ": "prostate",
+     "part": "C",
+     "tris": 468,
+     "sourceTris": 468,
+     "sources": [
+      "Prostate"
+     ]
+    }
+   ],
+   "tris": 3108,
+   "sourceTris": 3108
+  },
+  "respiratory": {
+   "file": "Atlas_Respiratory.fbx",
+   "meshes": [
+    {
+     "mesh": "bronchi__C",
+     "organ": "bronchi",
+     "part": "C",
+     "tris": 4359,
+     "sourceTris": 13824,
+     "sources": [
+      "(Anteromedial basal segmental bronchus of left lung)",
+      "Anterior basal segmental bronchus of left lung (BVIII)",
+      "Anterior basal segmental bronchus of right lung (BVIII)",
+      "Anterior segmental bronchus of left lung (BIII)",
+      "Anterior segmental bronchus of right lung (BIII)",
+      "Apical segmental bronchus of right lung (BI)",
+      "Apicoposterior segmental bronchus of left lung (BI+BII)",
+      "Inferior lingular segmental bronchus of left lung (BV)",
+      "Intermediate bronchus.r",
+      "Lateral basal segmental bronchus of left lung (BIX)",
+      "Lateral basal segmental bronchus of right lung (BIX)",
+      "Lateral segmental bronchus of right lung (BIV)",
+      "Left inferior lobar bronchus",
+      "Left main bronchus",
+      "Left superior lobar bronchus",
+      "Medial basal segmental bronchus of left lung (BVII)",
+      "Medial basal segmental bronchus of right lung (BVII)",
+      "Medial segmental bronchus of right lung (BV)",
+      "Middle lobar bronchus.r",
+      "Posterior basal segmental bronchus of left lung (BX)",
+      "Posterior basal segmental bronchus of right lung (BX)",
+      "Posterior segmental bronchus of right lung (BII)",
+      "Right inferior lobar bronchus",
+      "Right main bronchus",
+      "Right superior lobar bronchus",
+      "Superior lingular segmental bronchus of left lung (BIV)",
+      "Superior segmental bronchus of left lung (BVI)",
+      "Superior segmental bronchus of right lung (BVI)"
+     ]
+    },
+    {
+     "mesh": "diaphragm__C",
+     "organ": "diaphragm",
+     "part": "C",
+     "tris": 7310,
+     "sourceTris": 38868,
+     "sources": [
+      "Diaphragm"
+     ]
+    },
+    {
+     "mesh": "larynx__C",
+     "organ": "larynx",
+     "part": "C",
+     "tris": 3660,
+     "sourceTris": 9744,
+     "sources": [
+      "Cricoid cartilage",
+      "Epiglottis",
+      "Thyroid cartilage"
+     ]
+    },
+    {
+     "mesh": "larynx__L",
+     "organ": "larynx",
+     "part": "L",
+     "tris": 2320,
+     "sourceTris": 3916,
+     "sources": [
+      "Arytenoid cartilage.l",
+      "Corniculate cartilage.l"
+     ]
+    },
+    {
+     "mesh": "larynx__R",
+     "organ": "larynx",
+     "part": "R",
+     "tris": 2320,
+     "sourceTris": 3916,
+     "sources": [
+      "Arytenoid cartilage.r",
+      "Corniculate cartilage.r"
+     ]
+    },
+    {
+     "mesh": "lung_left__inferior",
+     "organ": "lung_left",
+     "part": "inferior",
+     "tris": 3568,
+     "sourceTris": 9258,
+     "sources": [
+      "Inferior lobe of left lung"
+     ]
+    },
+    {
+     "mesh": "lung_left__superior",
+     "organ": "lung_left",
+     "part": "superior",
+     "tris": 3574,
+     "sourceTris": 9290,
+     "sources": [
+      "Superior lobe of left lung"
+     ]
+    },
+    {
+     "mesh": "lung_right__inferior",
+     "organ": "lung_right",
+     "part": "inferior",
+     "tris": 3408,
+     "sourceTris": 8452,
+     "sources": [
+      "Inferior lobe of right lung"
+     ]
+    },
+    {
+     "mesh": "lung_right__middle",
+     "organ": "lung_right",
+     "part": "middle",
+     "tris": 3188,
+     "sourceTris": 7396,
+     "sources": [
+      "Middle lobe of right lung"
+     ]
+    },
+    {
+     "mesh": "lung_right__superior",
+     "organ": "lung_right",
+     "part": "superior",
+     "tris": 3264,
+     "sourceTris": 7748,
+     "sources": [
+      "Superior lobe of right lung"
+     ]
+    },
+    {
+     "mesh": "nasal_cavity__C",
+     "organ": "nasal_cavity",
+     "part": "C",
+     "tris": 4080,
+     "sourceTris": 12120,
+     "sources": [
+      "Mucosa of nasal cavity",
+      "Nasal septal cartilage",
+      "Nasopharynx"
+     ]
+    },
+    {
+     "mesh": "nasal_cavity__L",
+     "organ": "nasal_cavity",
+     "part": "L",
+     "tris": 691,
+     "sourceTris": 691,
+     "sources": [
+      "Lateral process of nasal septal cartilage.l",
+      "Major alar cartilage.l"
+     ]
+    },
+    {
+     "mesh": "nasal_cavity__R",
+     "organ": "nasal_cavity",
+     "part": "R",
+     "tris": 691,
+     "sourceTris": 691,
+     "sources": [
+      "Lateral process of nasal septal cartilage.r",
+      "Major alar cartilage.r"
+     ]
+    },
+    {
+     "mesh": "trachea__C",
+     "organ": "trachea",
+     "part": "C",
+     "tris": 2557,
+     "sourceTris": 4756,
+     "sources": [
+      "Trachea"
+     ]
+    }
+   ],
+   "tris": 44990,
+   "sourceTris": 130670
+  },
+  "sensory": {
+   "file": "Atlas_Sensory.fbx",
+   "meshes": [
+    {
+     "mesh": "external_ear__L",
+     "organ": "external_ear",
+     "part": "L",
+     "tris": 1371,
+     "sourceTris": 2416,
+     "sources": [
+      "Anterior notch of auricle.l",
+      "Antihelix.l",
+      "Antitragus.l",
+      "Apex of auricle.l",
+      "Auricular region.l",
+      "Auricular tubercle.l",
+      "Cavity of concha.l",
+      "Concha of auricle.l",
+      "Crura of antihelix.l",
+      "Cymba conchae.l",
+      "Eminentia conchae.l",
+      "Eminentia fossae triangularis.l",
+      "Eminentia scaphae.l",
+      "Fossa antihelica.l",
+      "Helix.l",
+      "Intertragic incisure.l",
+      "Lobule of auricle.l",
+      "Posterior auricular groove.l",
+      "Scapha.l",
+      "Tragus.l",
+      "Triangular fossa.l"
+     ]
+    },
+    {
+     "mesh": "external_ear__R",
+     "organ": "external_ear",
+     "part": "R",
+     "tris": 1371,
+     "sourceTris": 2416,
+     "sources": [
+      "Anterior notch of auricle.r",
+      "Antihelix.r",
+      "Antitragus.r",
+      "Apex of auricle.r",
+      "Auricular region.r",
+      "Auricular tubercle.r",
+      "Cavity of concha.r",
+      "Concha of auricle.r",
+      "Crura of antihelix.r",
+      "Cymba conchae.r",
+      "Eminentia conchae.r",
+      "Eminentia fossae triangularis.r",
+      "Eminentia scaphae.r",
+      "Fossa antihelica.r",
+      "Helix.r",
+      "Intertragic incisure.r",
+      "Lobule of auricle.r",
+      "Posterior auricular groove.r",
+      "Scapha.r",
+      "Tragus.r",
+      "Triangular fossa.r"
+     ]
+    },
+    {
+     "mesh": "eyes__L",
+     "organ": "eyes",
+     "part": "L",
+     "tris": 5985,
+     "sourceTris": 45936,
+     "sources": [
+      "Anterior chamber of eyeball.l",
+      "Anterior segment of eyeball.l",
+      "Ciliary body-curve.l",
+      "Cornea.l",
+      "Iris.l",
+      "Lens.l",
+      "Optic nerve (II).l",
+      "Posterior segment of eyeball.l",
+      "Retina.l",
+      "Sclera.l",
+      "Suspensory ligament of eyeball.l",
+      "Vitreous body.l"
+     ]
+    },
+    {
+     "mesh": "eyes__R",
+     "organ": "eyes",
+     "part": "R",
+     "tris": 6129,
+     "sourceTris": 48176,
+     "sources": [
+      "Anterior chamber of eyeball.r",
+      "Anterior segment of eyeball.r",
+      "Ciliary body-curve.r",
+      "Cornea.r",
+      "Iris.r",
+      "Lens.r",
+      "Optic nerve (II).r",
+      "Posterior segment of eyeball.r",
+      "Retina.r",
+      "Sclera.r",
+      "Suspensory ligament of eyeball.r",
+      "Vitreous body.r"
+     ]
+    },
+    {
+     "mesh": "inner_ear__L",
+     "organ": "inner_ear",
+     "part": "L",
+     "tris": 3057,
+     "sourceTris": 11992,
+     "sources": [
+      "Auditory tube.l",
+      "Tympanic membrane.l",
+      "Vestibule.l"
+     ]
+    },
+    {
+     "mesh": "inner_ear__R",
+     "organ": "inner_ear",
+     "part": "R",
+     "tris": 3058,
+     "sourceTris": 11992,
+     "sources": [
+      "Auditory tube.r",
+      "Tympanic membrane.r",
+      "Vestibule.r"
+     ]
+    },
+    {
+     "mesh": "lacrimal_apparatus__L",
+     "organ": "lacrimal_apparatus",
+     "part": "L",
+     "tris": 1601,
+     "sourceTris": 3293,
+     "sources": [
+      "Ampulla of lacrimal canaliculus.l",
+      "Lacrimal canaliculus.l",
+      "Lacrimal gland.l",
+      "Lacrimal sac.l",
+      "Nasolacrimal duct.l"
+     ]
+    },
+    {
+     "mesh": "lacrimal_apparatus__R",
+     "organ": "lacrimal_apparatus",
+     "part": "R",
+     "tris": 1601,
+     "sourceTris": 3293,
+     "sources": [
+      "Ampulla of lacrimal canaliculus.r",
+      "Lacrimal canaliculus.r",
+      "Lacrimal gland.r",
+      "Lacrimal sac.r",
+      "Nasolacrimal duct.r"
+     ]
+    },
+    {
+     "mesh": "ossicles__L",
+     "organ": "ossicles",
+     "part": "L",
+     "tris": 2908,
+     "sourceTris": 10856,
+     "sources": [
+      "Incus.l",
+      "Malleus.l",
+      "Stapes.l"
+     ]
+    },
+    {
+     "mesh": "ossicles__R",
+     "organ": "ossicles",
+     "part": "R",
+     "tris": 2908,
+     "sourceTris": 10856,
+     "sources": [
+      "Incus.r",
+      "Malleus.r",
+      "Stapes.r"
+     ]
+    }
+   ],
+   "tris": 29989,
+   "sourceTris": 151226
+  },
+  "skeletal": {
+   "file": "Atlas_Skeletal.fbx",
+   "meshes": [
+    {
+     "mesh": "clavicle__L",
+     "organ": "clavicle",
+     "part": "L",
+     "tris": 818,
+     "sourceTris": 1550,
+     "sources": [
+      "Clavicle.l"
+     ]
+    },
+    {
+     "mesh": "clavicle__R",
+     "organ": "clavicle",
+     "part": "R",
+     "tris": 818,
+     "sourceTris": 1550,
+     "sources": [
+      "Clavicle.r"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__L01",
+     "organ": "costal_cartilage",
+     "part": "L01",
+     "tris": 1094,
+     "sourceTris": 2772,
+     "sources": [
+      "Costal cartilage of first rib.l"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__L02",
+     "organ": "costal_cartilage",
+     "part": "L02",
+     "tris": 1214,
+     "sourceTris": 3408,
+     "sources": [
+      "Costal cartilage of second rib.l"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__L03",
+     "organ": "costal_cartilage",
+     "part": "L03",
+     "tris": 1248,
+     "sourceTris": 3600,
+     "sources": [
+      "Costal cartilage of third rib.l"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__L04",
+     "organ": "costal_cartilage",
+     "part": "L04",
+     "tris": 1390,
+     "sourceTris": 4472,
+     "sources": [
+      "Costal cartilage of fourth rib.l"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__L05",
+     "organ": "costal_cartilage",
+     "part": "L05",
+     "tris": 1676,
+     "sourceTris": 6492,
+     "sources": [
+      "Costal cartilage of fifth rib.l"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__L06",
+     "organ": "costal_cartilage",
+     "part": "L06",
+     "tris": 1874,
+     "sourceTris": 8120,
+     "sources": [
+      "Costal cartilage of sixth rib.l"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__L07",
+     "organ": "costal_cartilage",
+     "part": "L07",
+     "tris": 2440,
+     "sourceTris": 13764,
+     "sources": [
+      "Costal cartilage of seventh rib.l"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__L08",
+     "organ": "costal_cartilage",
+     "part": "L08",
+     "tris": 1064,
+     "sourceTris": 2624,
+     "sources": [
+      "Costal cartilage of eighth rib.l"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__L09",
+     "organ": "costal_cartilage",
+     "part": "L09",
+     "tris": 922,
+     "sourceTris": 1964,
+     "sources": [
+      "Costal cartilage of ninth rib.l"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__L10",
+     "organ": "costal_cartilage",
+     "part": "L10",
+     "tris": 812,
+     "sourceTris": 1524,
+     "sources": [
+      "Costal cartilage of tenth rib.l"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__R01",
+     "organ": "costal_cartilage",
+     "part": "R01",
+     "tris": 1094,
+     "sourceTris": 2772,
+     "sources": [
+      "Costal cartilage of first rib.r"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__R02",
+     "organ": "costal_cartilage",
+     "part": "R02",
+     "tris": 1214,
+     "sourceTris": 3408,
+     "sources": [
+      "Costal cartilage of second rib.r"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__R03",
+     "organ": "costal_cartilage",
+     "part": "R03",
+     "tris": 1248,
+     "sourceTris": 3600,
+     "sources": [
+      "Costal cartilage of third rib.r"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__R04",
+     "organ": "costal_cartilage",
+     "part": "R04",
+     "tris": 1390,
+     "sourceTris": 4472,
+     "sources": [
+      "Costal cartilage of fourth rib.r"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__R05",
+     "organ": "costal_cartilage",
+     "part": "R05",
+     "tris": 1676,
+     "sourceTris": 6492,
+     "sources": [
+      "Costal cartilage of fifth rib.r"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__R06",
+     "organ": "costal_cartilage",
+     "part": "R06",
+     "tris": 1874,
+     "sourceTris": 8120,
+     "sources": [
+      "Costal cartilage of sixth rib.r"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__R07",
+     "organ": "costal_cartilage",
+     "part": "R07",
+     "tris": 2440,
+     "sourceTris": 13764,
+     "sources": [
+      "Costal cartilage of seventh rib.r"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__R08",
+     "organ": "costal_cartilage",
+     "part": "R08",
+     "tris": 1064,
+     "sourceTris": 2624,
+     "sources": [
+      "Costal cartilage of eighth rib.r"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__R09",
+     "organ": "costal_cartilage",
+     "part": "R09",
+     "tris": 922,
+     "sourceTris": 1964,
+     "sources": [
+      "Costal cartilage of ninth rib.r"
+     ]
+    },
+    {
+     "mesh": "costal_cartilage__R10",
+     "organ": "costal_cartilage",
+     "part": "R10",
+     "tris": 812,
+     "sourceTris": 1524,
+     "sources": [
+      "Costal cartilage of tenth rib.r"
+     ]
+    },
+    {
+     "mesh": "femur__L",
+     "organ": "femur",
+     "part": "L",
+     "tris": 1280,
+     "sourceTris": 3794,
+     "sources": [
+      "Femur.l"
+     ]
+    },
+    {
+     "mesh": "femur__R",
+     "organ": "femur",
+     "part": "R",
+     "tris": 1280,
+     "sourceTris": 3794,
+     "sources": [
+      "Femur.r"
+     ]
+    },
+    {
+     "mesh": "fibula__L",
+     "organ": "fibula",
+     "part": "L",
+     "tris": 738,
+     "sourceTris": 1264,
+     "sources": [
+      "Fibula.l"
+     ]
+    },
+    {
+     "mesh": "fibula__R",
+     "organ": "fibula",
+     "part": "R",
+     "tris": 738,
+     "sourceTris": 1264,
+     "sources": [
+      "Fibula.r"
+     ]
+    },
+    {
+     "mesh": "foot_bones__L",
+     "organ": "foot_bones",
+     "part": "L",
+     "tris": 2680,
+     "sourceTris": 16586,
+     "sources": [
+      "Calcaneus.l",
+      "Cuboid bone.l",
+      "Distal phalanx of fifth finger of foot.l",
+      "Distal phalanx of first finger of foot.l",
+      "Distal phalanx of fourth finger of foot.l",
+      "Distal phalanx of second finger of foot.l",
+      "Distal phalanx of third finger of foot.l",
+      "Fifth metatarsal bone.l",
+      "First metatarsal bone.l",
+      "Fourth metatarsal bone.l",
+      "Intermediate cuneiform bone.l",
+      "Lateral cuneiform bone.l",
+      "Medial cuneiform bone.l",
+      "Middle phalanx of fifth finger of foot.l",
+      "Middle phalanx of fourth finger of foot.l",
+      "Middle phalanx of second finger of foot.l",
+      "Middle phalanx of third finger of foot.l",
+      "Navicular bone.l",
+      "Proximal phalanx of fifth finger of foot.l",
+      "Proximal phalanx of first finger of foot.l",
+      "Proximal phalanx of fourth finger of foot.l",
+      "Proximal phalanx of second finger of foot.l",
+      "Proximal phalanx of third finger of foot.l",
+      "Second metatarsal bone.l",
+      "Sesamoid bones of foot.l",
+      "Talus.l",
+      "Third metatarsal bone.l"
+     ]
+    },
+    {
+     "mesh": "foot_bones__R",
+     "organ": "foot_bones",
+     "part": "R",
+     "tris": 2680,
+     "sourceTris": 16586,
+     "sources": [
+      "Calcaneus.r",
+      "Cuboid bone.r",
+      "Distal phalanx of fifth finger of foot.r",
+      "Distal phalanx of first finger of foot.r",
+      "Distal phalanx of fourth finger of foot.r",
+      "Distal phalanx of second finger of foot.r",
+      "Distal phalanx of third finger of foot.r",
+      "Fifth metatarsal bone.r",
+      "First metatarsal bone.r",
+      "Fourth metatarsal bone.r",
+      "Intermediate cuneiform bone.r",
+      "Lateral cuneiform bone.r",
+      "Medial cuneiform bone.r",
+      "Middle phalanx of fifth finger of foot.r",
+      "Middle phalanx of fourth finger of foot.r",
+      "Middle phalanx of second finger of foot.r",
+      "Middle phalanx of third finger of foot.r",
+      "Navicular bone.r",
+      "Proximal phalanx of fifth finger of foot.r",
+      "Proximal phalanx of first finger of foot.r",
+      "Proximal phalanx of fourth finger of foot.r",
+      "Proximal phalanx of second finger of foot.r",
+      "Proximal phalanx of third finger of foot.r",
+      "Second metatarsal bone.r",
+      "Sesamoid bones of foot.r",
+      "Talus.r",
+      "Third metatarsal bone.r"
+     ]
+    },
+    {
+     "mesh": "hand_bones__L",
+     "organ": "hand_bones",
+     "part": "L",
+     "tris": 2462,
+     "sourceTris": 14014,
+     "sources": [
+      "Capitate bone.l",
+      "Distal phalanx of fifth finger of hand.l",
+      "Distal phalanx of first finger of hand.l",
+      "Distal phalanx of fourth finger of hand.l",
+      "Distal phalanx of second finger of hand.l",
+      "Distal phalanx of third finger of hand.l",
+      "Fifth metacarpal bone.l",
+      "First metacarpal bone.l",
+      "Fourth metacarpal bone.l",
+      "Hamate bone.l",
+      "Lunate bone.l",
+      "Middle phalanx of fifth finger of hand.l",
+      "Middle phalanx of fourth finger of hand.l",
+      "Middle phalanx of second finger of hand.l",
+      "Middle phalanx of third finger of hand.l",
+      "Pisiform bone.l",
+      "Proximal phalanx of fifth finger of hand.l",
+      "Proximal phalanx of first finger of hand.l",
+      "Proximal phalanx of fourth finger of hand.l",
+      "Proximal phalanx of second finger of hand.l",
+      "Proximal phalanx of third finger of hand.l",
+      "Scaphoid bone.l",
+      "Second metacarpal bone.l",
+      "Third metacarpal bone.l",
+      "Trapezium bone.l",
+      "Trapezoid bone.l",
+      "Triquetrum bone.l"
+     ]
+    },
+    {
+     "mesh": "hand_bones__R",
+     "organ": "hand_bones",
+     "part": "R",
+     "tris": 2462,
+     "sourceTris": 14014,
+     "sources": [
+      "Capitate bone.r",
+      "Distal phalanx of fifth finger of hand.r",
+      "Distal phalanx of first finger of hand.r",
+      "Distal phalanx of fourth finger of hand.r",
+      "Distal phalanx of second finger of hand.r",
+      "Distal phalanx of third finger of hand.r",
+      "Fifth metacarpal bone.r",
+      "First metacarpal bone.r",
+      "Fourth metacarpal bone.r",
+      "Hamate bone.r",
+      "Lunate bone.r",
+      "Middle phalanx of fifth finger of hand.r",
+      "Middle phalanx of fourth finger of hand.r",
+      "Middle phalanx of second finger of hand.r",
+      "Middle phalanx of third finger of hand.r",
+      "Pisiform bone.r",
+      "Proximal phalanx of fifth finger of hand.r",
+      "Proximal phalanx of first finger of hand.r",
+      "Proximal phalanx of fourth finger of hand.r",
+      "Proximal phalanx of second finger of hand.r",
+      "Proximal phalanx of third finger of hand.r",
+      "Scaphoid bone.r",
+      "Second metacarpal bone.r",
+      "Third metacarpal bone.r",
+      "Trapezium bone.r",
+      "Trapezoid bone.r",
+      "Triquetrum bone.r"
+     ]
+    },
+    {
+     "mesh": "humerus__L",
+     "organ": "humerus",
+     "part": "L",
+     "tris": 1360,
+     "sourceTris": 4280,
+     "sources": [
+      "Humerus.l"
+     ]
+    },
+    {
+     "mesh": "humerus__R",
+     "organ": "humerus",
+     "part": "R",
+     "tris": 1360,
+     "sourceTris": 4280,
+     "sources": [
+      "Humerus.r"
+     ]
+    },
+    {
+     "mesh": "hyoid__C",
+     "organ": "hyoid",
+     "part": "C",
+     "tris": 756,
+     "sourceTris": 1324,
+     "sources": [
+      "Hyoid bone"
+     ]
+    },
+    {
+     "mesh": "joints__C",
+     "organ": "joints",
+     "part": "C",
+     "tris": 5628,
+     "sourceTris": 73185,
+     "sources": [
+      "Anterior longitudinal ligament",
+      "Inferior pubic ligament",
+      "Interpubic disc",
+      "Interspinous ligaments",
+      "Intervertebral disc C2-C3",
+      "Intervertebral disc C3-C4",
+      "Intervertebral disc C4-C5",
+      "Intervertebral disc C5-C6",
+      "Intervertebral disc C6-C7",
+      "Intervertebral disc C7-T1",
+      "Intervertebral disc L1-L2",
+      "Intervertebral disc L2-L3",
+      "Intervertebral disc L3-L4",
+      "Intervertebral disc L4-L5",
+      "Intervertebral disc L5-S1",
+      "Intervertebral disc T1-T2",
+      "Intervertebral disc T10-T11",
+      "Intervertebral disc T11-T12",
+      "Intervertebral disc T12-L1",
+      "Intervertebral disc T2-T3",
+      "Intervertebral disc T3-T4",
+      "Intervertebral disc T4-T5",
+      "Intervertebral disc T5-T6",
+      "Intervertebral disc T6-T7",
+      "Intervertebral disc T7-T8",
+      "Intervertebral disc T8-T9",
+      "Intervertebral disc T9-T10",
+      "Ligamenta flava",
+      "Median cricothyroid ligament",
+      "Median thyrohyoid ligament",
+      "Nuchal ligament",
+      "Posterior longitudinal ligament",
+      "Pubic symphysis",
+      "Sacrococcygeal symphysis",
+      "Superior pubic ligament",
+      "Supraspinous ligament"
+     ]
+    },
+    {
+     "mesh": "joints__L",
+     "organ": "joints",
+     "part": "L",
+     "tris": 7498,
+     "sourceTris": 129831,
+     "sources": [
+      "Acetabular labrum.l",
+      "Acromioclavicular ligament.l",
+      "Annular ligament of radius.l",
+      "Anterior cruciate ligament.l",
+      "Anterior ligament of fibular head.l",
+      "Anterior meniscotibial ligament (Lateral meniscus).l",
+      "Anterior meniscotibial ligament (Medial meniscus).l",
+      "Anterior sacro-iliac ligament.l",
+      "Anterior sternoclavicular ligament.l",
+      "Anterior talocalcaneal ligament.l",
+      "Anterior tibiofibular ligament.l",
+      "Arcuate popliteal ligament.l",
+      "Articular capsule of acromioclavicular joint.l",
+      "Articular capsule of elbow joint.l",
+      "Articular capsule of glenohumeral joint.l",
+      "Articular capsule of hip joint.l",
+      "Articular capsule of interphalangeal joint of great toe.l",
+      "Articular capsule of knee joint.l",
+      "Articular capsule of radiocarpal joint.l",
+      "Articular capsule of sternoclavicular joint.l",
+      "Articular capsule of superior tibiofibular joint.l",
+      "Articular capsule of temporomandibular joint.l",
+      "Articular capsules of distal interphalangeal joints of foot.l",
+      "Articular capsules of distal interphalangeal joints.l",
+      "Articular capsules of metacarpophalangeal joints.l",
+      "Articular capsules of metatarsophalangeal joints.l",
+      "Articular capsules of proximal interphalangeal joints of foot.l",
+      "Articular capsules of proximal interphalangeal joints.l",
+      "Articular disc of acromioclavicular joint.l",
+      "Articular disc of distal radio-ulnar joint.l",
+      "Articular disc of sternoclavicular joint.l",
+      "Articular disc of temporomandibular joint.l",
+      "Calcaneocuboid ligament.l",
+      "Calcaneonavicular ligament.l",
+      "Collateral interphalangeal ligaments of foot.l",
+      "Collateral interphalangeal ligaments of hand.l",
+      "Collateral metacarpophalangeal ligaments.l",
+      "Collateral metatarsophalangeal ligaments.l",
+      "Conoid ligament.l",
+      "Coracohumeral ligament.l",
+      "Costotransverse ligament.l",
+      "Cricopharyngeal ligament.l",
+      "Cuneocuboid interosseous ligament.l",
+      "Cuneometatarsal interosseous ligaments.l",
+      "Deep part of tibial collateral ligament.l",
+      "Deep transverse metacarpal ligament.l",
+      "Deep transverse metatarsal ligament.l",
+      "Descending part of iliofemoral ligament.l",
+      "Dorsal carpometacarpal ligaments.l",
+      "Dorsal cuneonavicular ligaments.l",
+      "Dorsal intercarpal ligaments.l",
+      "Dorsal intercuneiform ligaments.l",
+      "Dorsal metacarpal ligaments.l",
+      "Dorsal metatarsal ligaments.l",
+      "Dorsal radiocarpal ligament.l",
+      "Dorsal scaphotriquetral ligament.l",
+      "Dorsal tarsometatarsal ligaments.l",
+      "Dorsal ulnocarpal ligament.l",
+      "External intercostal membrane.l",
+      "Fibular collateral ligament.l",
+      "Frenula capsulae.l",
+      "Glenoid labrum.l",
+      "Iliolumbar ligament.l",
+      "Inferior glenohumeral ligament.l",
+      "Infrapatellar fat pad.l",
+      "Interclavicular ligament.l",
+      "Intercornual ligament.l",
+      "Intercuneiform interosseous ligaments.l",
+      "Internal intercostal membrane.l",
+      "Interosseous membrane of forearm.l",
+      "Interosseous membrane of leg.l",
+      "Interosseous metacarpal ligaments.l",
+      "Interosseous sacro-iliac ligament.l",
+      "Intersesamoid ligament.l",
+      "Intertransverse ligaments.l",
+      "Intra-articular ligament of head of rib",
+      "Ischiofemoral ligament.l",
+      "Lateral meniscus.l",
+      "Lateral talocalcaneal ligament.l",
+      "Lateral temporomandibular ligament.l",
+      "Lateral thyrohyoid ligament.l",
+      "Ligament of head of femur.l",
+      "Long plantar ligament.l",
+      "Medial meniscus.l",
+      "Medial talocalcaneal ligament.l",
+      "Meniscopatellar ligament.l",
+      "Metatarsal interosseous ligaments.l",
+      "Middle glenohumeral ligament.l",
+      "Oblique popliteal ligament.l",
+      "Obturator membrane.l",
+      "Palmar carpometacarpal ligaments.l",
+      "Palmar interphalangeal ligaments.l",
+      "Palmar metacarpal ligaments.l",
+      "Palmar radio-ulnar ligament.l",
+      "Palmar scaphotriquetral ligament.l",
+      "Pisotriquetral ligament.l",
+      "Plantar calcaneocuboid ligament.l",
+      "Plantar cuneocuboid ligament.l",
+      "Plantar cuneonavicular ligaments.l",
+      "Plantar intercuneiform ligaments.l",
+      "Plantar interphalangeal ligaments.l",
+      "Plantar metatarsal ligaments.l",
+      "Plantar metatarsophalangeal ligaments.l",
+      "Plantar tarsometatarsal ligaments.l",
+      "Popliteofibular ligament.l",
+      "Posterior cruciate ligament.l",
+      "Posterior ligament of fibular head.l",
+      "Posterior meniscotibial ligament (Lateral meniscus).l",
+      "Posterior meniscotibial ligament (Medial meniscus).l",
+      "Posterior sacro-iliac ligament.l",
+      "Posterior sternoclavicular ligament.l",
+      "Posterior talocalcaneal ligament.l",
+      "Posterior tibiofibular ligament.l",
+      "Posterior tibiotalar ligament.l",
+      "Pubofemoral ligament.l",
+      "Quadrangular membrane.l",
+      "Radial collateral ligament of wrist joint.l",
+      "Radial collateral ligament.l",
+      "Radiate carpal ligament.l",
+      "Radiate ligament of head of rib.l",
+      "Radioscaphocapitate ligament.l",
+      "Sacrospinous ligament.l",
+      "Sacrotuberous ligament.l",
+      "Scaphotrapeziotrapezoidal ligament.l",
+      "Sphenomandibular ligament.l",
+      "Stylohyoid ligament.l",
+      "Stylomandibular ligament.l",
+      "Superficial part of tibial collateral ligament.l",
+      "Superior glenohumeral ligament.l",
+      "Talocalcaneal interosseous ligament.l",
+      "Talonavicular ligament.l",
+      "Tibiocalcaneal ligament.l",
+      "Tibionavicular ligament.l",
+      "Transverse acetabular ligament.l",
+      "Transverse humeral ligament.l",
+      "Transverse ligament of knee.l",
+      "Transverse part of iliofemoral ligament.l",
+      "Transverse tibiofibular ligament.l",
+      "Trapezoid ligament.l",
+      "Triquetrocapitate ligament.l",
+      "Triradiate cartilage.l",
+      "Ulnar collateral ligament of wrist joint.l",
+      "Ulnar collateral ligament.l",
+      "Ulnocapitate ligament.l",
+      "Ulnolunate ligament.l",
+      "Ulnotriquetral ligament.l",
+      "Zona orbicularis.l"
+     ]
+    },
+    {
+     "mesh": "joints__R",
+     "organ": "joints",
+     "part": "R",
+     "tris": 7516,
+     "sourceTris": 130503,
+     "sources": [
+      "Acetabular labrum.r",
+      "Acromioclavicular ligament.r",
+      "Annular ligament of radius.r",
+      "Anterior cruciate ligament.r",
+      "Anterior ligament of fibular head.r",
+      "Anterior meniscotibial ligament (Lateral meniscus).r",
+      "Anterior meniscotibial ligament (Medial meniscus).r",
+      "Anterior sacro-iliac ligament.r",
+      "Anterior sternoclavicular ligament.r",
+      "Anterior talocalcaneal ligament.r",
+      "Anterior tibiofibular ligament.r",
+      "Arcuate popliteal ligament.r",
+      "Articular capsule of acromioclavicular joint.r",
+      "Articular capsule of elbow joint.r",
+      "Articular capsule of glenohumeral joint.r",
+      "Articular capsule of hip joint.r",
+      "Articular capsule of interphalangeal joint of great toe.r",
+      "Articular capsule of knee joint.r",
+      "Articular capsule of radiocarpal joint.r",
+      "Articular capsule of sternoclavicular joint.r",
+      "Articular capsule of superior tibiofibular joint.r",
+      "Articular capsule of temporomandibular joint.r",
+      "Articular capsules of distal interphalangeal joints of foot.r",
+      "Articular capsules of distal interphalangeal joints.r",
+      "Articular capsules of metacarpophalangeal joints.r",
+      "Articular capsules of metatarsophalangeal joints.r",
+      "Articular capsules of proximal interphalangeal joints of foot.r",
+      "Articular capsules of proximal interphalangeal joints.r",
+      "Articular disc of acromioclavicular joint.r",
+      "Articular disc of distal radio-ulnar joint.r",
+      "Articular disc of sternoclavicular joint.r",
+      "Articular disc of temporomandibular joint.r",
+      "Calcaneocuboid ligament.r",
+      "Calcaneonavicular ligament.r",
+      "Collateral interphalangeal ligaments of foot.r",
+      "Collateral interphalangeal ligaments of hand.r",
+      "Collateral metacarpophalangeal ligaments.r",
+      "Collateral metatarsophalangeal ligaments.r",
+      "Conoid ligament.r",
+      "Coracohumeral ligament.r",
+      "Costotransverse ligament.r",
+      "Cricopharyngeal ligament.r",
+      "Cuneocuboid interosseous ligament.r",
+      "Cuneometatarsal interosseous ligaments.r",
+      "Deep part of tibial collateral ligament.r",
+      "Deep transverse metacarpal ligament.r",
+      "Deep transverse metatarsal ligament.r",
+      "Descending part of iliofemoral ligament.r",
+      "Dorsal carpometacarpal ligaments.r",
+      "Dorsal cuneonavicular ligaments.r",
+      "Dorsal intercarpal ligaments.r",
+      "Dorsal intercuneiform ligaments.r",
+      "Dorsal metacarpal ligaments.r",
+      "Dorsal metatarsal ligaments.r",
+      "Dorsal radiocarpal ligament.r",
+      "Dorsal scaphotriquetral ligament.r",
+      "Dorsal tarsometatarsal ligaments.r",
+      "Dorsal ulnocarpal ligament.r",
+      "External intercostal membrane.r",
+      "Fibular collateral ligament.r",
+      "Frenula capsulae.r",
+      "Glenoid labrum.r",
+      "Iliolumbar ligament.r",
+      "Inferior glenohumeral ligament.r",
+      "Infrapatellar fat pad.r",
+      "Interclavicular ligament.r",
+      "Intercornual ligament.r",
+      "Intercuneiform interosseous ligaments.r",
+      "Internal intercostal membrane.r",
+      "Interosseous membrane of forearm.r",
+      "Interosseous membrane of leg.r",
+      "Interosseous metacarpal ligaments.r",
+      "Interosseous sacro-iliac ligament.r",
+      "Intersesamoid ligament.r",
+      "Intertransverse ligaments.r",
+      "Intra-articular ligament of head of rib.r",
+      "Ischiofemoral ligament.r",
+      "Lateral meniscus.r",
+      "Lateral talocalcaneal ligament.r",
+      "Lateral temporomandibular ligament.r",
+      "Lateral thyrohyoid ligament.r",
+      "Ligament of head of femur.r",
+      "Long plantar ligament.r",
+      "Medial meniscus.r",
+      "Medial talocalcaneal ligament.r",
+      "Meniscopatellar ligament.r",
+      "Metatarsal interosseous ligaments.r",
+      "Middle glenohumeral ligament.r",
+      "Oblique popliteal ligament.r",
+      "Obturator membrane.r",
+      "Palmar carpometacarpal ligaments.r",
+      "Palmar interphalangeal ligaments.r",
+      "Palmar metacarpal ligaments.r",
+      "Palmar radio-ulnar ligament.r",
+      "Palmar scaphotriquetral ligament.r",
+      "Pisotriquetral ligament.r",
+      "Plantar calcaneocuboid ligament.r",
+      "Plantar cuneocuboid ligament.r",
+      "Plantar cuneonavicular ligaments.r",
+      "Plantar intercuneiform ligaments.r",
+      "Plantar interphalangeal ligaments.r",
+      "Plantar metatarsal ligaments.r",
+      "Plantar metatarsophalangeal ligaments.r",
+      "Plantar tarsometatarsal ligaments.r",
+      "Popliteofibular ligament.r",
+      "Posterior cruciate ligament.r",
+      "Posterior ligament of fibular head.r",
+      "Posterior meniscotibial ligament (Lateral meniscus).r",
+      "Posterior meniscotibial ligament (Medial meniscus).r",
+      "Posterior sacro-iliac ligament.r",
+      "Posterior sternoclavicular ligament.r",
+      "Posterior talocalcaneal ligament.r",
+      "Posterior tibiofibular ligament.r",
+      "Posterior tibiotalar ligament.r",
+      "Pubofemoral ligament.r",
+      "Quadrangular membrane.r",
+      "Radial collateral ligament of wrist joint.r",
+      "Radial collateral ligament.r",
+      "Radiate carpal ligament.r",
+      "Radiate ligament of head of rib.r",
+      "Radioscaphocapitate ligament.r",
+      "Sacrospinous ligament.r",
+      "Sacrotuberous ligament.r",
+      "Scaphotrapeziotrapezoidal ligament.r",
+      "Sphenomandibular ligament.r",
+      "Stylohyoid ligament.r",
+      "Stylomandibular ligament.r",
+      "Superficial part of tibial collateral ligament.r",
+      "Superior glenohumeral ligament.r",
+      "Talocalcaneal interosseous ligament.r",
+      "Talonavicular ligament.r",
+      "Tibiocalcaneal ligament.r",
+      "Tibionavicular ligament.r",
+      "Transverse acetabular ligament.r",
+      "Transverse humeral ligament.r",
+      "Transverse ligament of knee.r",
+      "Transverse part of iliofemoral ligament.r",
+      "Transverse tibiofibular ligament.r",
+      "Trapezoid ligament.r",
+      "Triquetrocapitate ligament.r",
+      "Triradiate cartilage.r",
+      "Ulnar collateral ligament of wrist joint.r",
+      "Ulnar collateral ligament.r",
+      "Ulnocapitate ligament.r",
+      "Ulnolunate ligament.r",
+      "Ulnotriquetral ligament.r",
+      "Zona orbicularis.r"
+     ]
+    },
+    {
+     "mesh": "mandible__C",
+     "organ": "mandible",
+     "part": "C",
+     "tris": 2856,
+     "sourceTris": 18838,
+     "sources": [
+      "Mandible"
+     ]
+    },
+    {
+     "mesh": "patella__L",
+     "organ": "patella",
+     "part": "L",
+     "tris": 276,
+     "sourceTris": 276,
+     "sources": [
+      "Patella.l"
+     ]
+    },
+    {
+     "mesh": "patella__R",
+     "organ": "patella",
+     "part": "R",
+     "tris": 276,
+     "sourceTris": 276,
+     "sources": [
+      "Patella.r"
+     ]
+    },
+    {
+     "mesh": "pelvis__C",
+     "organ": "pelvis",
+     "part": "C",
+     "tris": 2357,
+     "sourceTris": 12842,
+     "sources": [
+      "Coccyx",
+      "Sacrum"
+     ]
+    },
+    {
+     "mesh": "pelvis__L",
+     "organ": "pelvis",
+     "part": "L",
+     "tris": 1280,
+     "sourceTris": 3788,
+     "sources": [
+      "Hip bone.l"
+     ]
+    },
+    {
+     "mesh": "pelvis__R",
+     "organ": "pelvis",
+     "part": "R",
+     "tris": 1280,
+     "sourceTris": 3788,
+     "sources": [
+      "Hip bone.r"
+     ]
+    },
+    {
+     "mesh": "radius__L",
+     "organ": "radius",
+     "part": "L",
+     "tris": 582,
+     "sourceTris": 784,
+     "sources": [
+      "Radius.l"
+     ]
+    },
+    {
+     "mesh": "radius__R",
+     "organ": "radius",
+     "part": "R",
+     "tris": 582,
+     "sourceTris": 784,
+     "sources": [
+      "Radius.r"
+     ]
+    },
+    {
+     "mesh": "ribs__L01",
+     "organ": "ribs",
+     "part": "L01",
+     "tris": 1178,
+     "sourceTris": 3210,
+     "sources": [
+      "First rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L02",
+     "organ": "ribs",
+     "part": "L02",
+     "tris": 1524,
+     "sourceTris": 5364,
+     "sources": [
+      "Second rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L03",
+     "organ": "ribs",
+     "part": "L03",
+     "tris": 1738,
+     "sourceTris": 6980,
+     "sources": [
+      "Third rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L04",
+     "organ": "ribs",
+     "part": "L04",
+     "tris": 1934,
+     "sourceTris": 8646,
+     "sources": [
+      "Fourth rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L05",
+     "organ": "ribs",
+     "part": "L05",
+     "tris": 2014,
+     "sourceTris": 9376,
+     "sources": [
+      "Fifth rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L06",
+     "organ": "ribs",
+     "part": "L06",
+     "tris": 2094,
+     "sourceTris": 10132,
+     "sources": [
+      "Sixth rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L07",
+     "organ": "ribs",
+     "part": "L07",
+     "tris": 2056,
+     "sourceTris": 9776,
+     "sources": [
+      "Seventh rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L08",
+     "organ": "ribs",
+     "part": "L08",
+     "tris": 1892,
+     "sourceTris": 8270,
+     "sources": [
+      "Eighth rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L09",
+     "organ": "ribs",
+     "part": "L09",
+     "tris": 1834,
+     "sourceTris": 7778,
+     "sources": [
+      "Ninth rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L10",
+     "organ": "ribs",
+     "part": "L10",
+     "tris": 1744,
+     "sourceTris": 7026,
+     "sources": [
+      "Tenth rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L11",
+     "organ": "ribs",
+     "part": "L11",
+     "tris": 1474,
+     "sourceTris": 5034,
+     "sources": [
+      "Eleventh rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__L12",
+     "organ": "ribs",
+     "part": "L12",
+     "tris": 1140,
+     "sourceTris": 3002,
+     "sources": [
+      "Twelfth rib.l"
+     ]
+    },
+    {
+     "mesh": "ribs__R01",
+     "organ": "ribs",
+     "part": "R01",
+     "tris": 1178,
+     "sourceTris": 3210,
+     "sources": [
+      "First rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R02",
+     "organ": "ribs",
+     "part": "R02",
+     "tris": 1524,
+     "sourceTris": 5364,
+     "sources": [
+      "Second rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R03",
+     "organ": "ribs",
+     "part": "R03",
+     "tris": 1738,
+     "sourceTris": 6980,
+     "sources": [
+      "Third rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R04",
+     "organ": "ribs",
+     "part": "R04",
+     "tris": 1934,
+     "sourceTris": 8646,
+     "sources": [
+      "Fourth rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R05",
+     "organ": "ribs",
+     "part": "R05",
+     "tris": 2014,
+     "sourceTris": 9376,
+     "sources": [
+      "Fifth rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R06",
+     "organ": "ribs",
+     "part": "R06",
+     "tris": 2094,
+     "sourceTris": 10132,
+     "sources": [
+      "Sixth rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R07",
+     "organ": "ribs",
+     "part": "R07",
+     "tris": 2056,
+     "sourceTris": 9776,
+     "sources": [
+      "Seventh rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R08",
+     "organ": "ribs",
+     "part": "R08",
+     "tris": 1892,
+     "sourceTris": 8270,
+     "sources": [
+      "Eighth rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R09",
+     "organ": "ribs",
+     "part": "R09",
+     "tris": 1834,
+     "sourceTris": 7778,
+     "sources": [
+      "Ninth rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R10",
+     "organ": "ribs",
+     "part": "R10",
+     "tris": 1744,
+     "sourceTris": 7026,
+     "sources": [
+      "Tenth rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R11",
+     "organ": "ribs",
+     "part": "R11",
+     "tris": 1474,
+     "sourceTris": 5034,
+     "sources": [
+      "Eleventh rib.r"
+     ]
+    },
+    {
+     "mesh": "ribs__R12",
+     "organ": "ribs",
+     "part": "R12",
+     "tris": 1140,
+     "sourceTris": 3002,
+     "sources": [
+      "Twelfth rib.r"
+     ]
+    },
+    {
+     "mesh": "scapula__L",
+     "organ": "scapula",
+     "part": "L",
+     "tris": 3310,
+     "sourceTris": 25320,
+     "sources": [
+      "Scapula.l"
+     ]
+    },
+    {
+     "mesh": "scapula__R",
+     "organ": "scapula",
+     "part": "R",
+     "tris": 3310,
+     "sourceTris": 25320,
+     "sources": [
+      "Scapula.r"
+     ]
+    },
+    {
+     "mesh": "skull__C",
+     "organ": "skull",
+     "part": "C",
+     "tris": 3925,
+     "sourceTris": 35576,
+     "sources": [
+      "Ethmoid bone",
+      "Frontal bone",
+      "Occipital bone",
+      "Sinus of frontal bone",
+      "Sinus of sphenoid bone",
+      "Sphenoid bone",
+      "Vomer"
+     ]
+    },
+    {
+     "mesh": "skull__L",
+     "organ": "skull",
+     "part": "L",
+     "tris": 3770,
+     "sourceTris": 32834,
+     "sources": [
+      "Anterior cells of ethmoid bone.l",
+      "Inferior nasal concha bone.l",
+      "Lacrimal bone.l",
+      "Maxilla.l",
+      "Middle cells of ethmoid bone.l",
+      "Nasal bone.l",
+      "Palatine bone.l",
+      "Parietal bone.l",
+      "Posterior cells of ethmoid bone.l",
+      "Temporal bone.l",
+      "Zygomatic bone.l"
+     ]
+    },
+    {
+     "mesh": "skull__R",
+     "organ": "skull",
+     "part": "R",
+     "tris": 3764,
+     "sourceTris": 32728,
+     "sources": [
+      "Anterior cells of ethmoid bone.r",
+      "Inferior nasal concha bone.r",
+      "Lacrimal bone.r",
+      "Maxilla.r",
+      "Middle cells of ethmoid bone.r",
+      "Nasal bone.r",
+      "Palatine bone.r",
+      "Parietal bone.r",
+      "Posterior cells of ethmoid bone.r",
+      "Temporal bone.r",
+      "Zygomatic bone.r"
+     ]
+    },
+    {
+     "mesh": "spine__cervical",
+     "organ": "spine",
+     "part": "cervical",
+     "tris": 2608,
+     "sourceTris": 15712,
+     "sources": [
+      "Atlas (C1)",
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7"
+     ]
+    },
+    {
+     "mesh": "spine__lumbar",
+     "organ": "spine",
+     "part": "lumbar",
+     "tris": 2700,
+     "sourceTris": 16846,
+     "sources": [
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5"
+     ]
+    },
+    {
+     "mesh": "spine__thoracic",
+     "organ": "spine",
+     "part": "thoracic",
+     "tris": 3447,
+     "sourceTris": 27443,
+     "sources": [
+      "Vertebra T1",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9"
+     ]
+    },
+    {
+     "mesh": "sternum__C",
+     "organ": "sternum",
+     "part": "C",
+     "tris": 1866,
+     "sourceTris": 8041,
+     "sources": [
+      "Body of sternum",
+      "Manubrium of sternum",
+      "Xiphoid process"
+     ]
+    },
+    {
+     "mesh": "tibia__L",
+     "organ": "tibia",
+     "part": "L",
+     "tris": 850,
+     "sourceTris": 1670,
+     "sources": [
+      "Tibia.l"
+     ]
+    },
+    {
+     "mesh": "tibia__R",
+     "organ": "tibia",
+     "part": "R",
+     "tris": 850,
+     "sourceTris": 1670,
+     "sources": [
+      "Tibia.r"
+     ]
+    },
+    {
+     "mesh": "ulna__L",
+     "organ": "ulna",
+     "part": "L",
+     "tris": 624,
+     "sourceTris": 904,
+     "sources": [
+      "Ulna.l"
+     ]
+    },
+    {
+     "mesh": "ulna__R",
+     "organ": "ulna",
+     "part": "R",
+     "tris": 624,
+     "sourceTris": 904,
+     "sources": [
+      "Ulna.r"
+     ]
+    }
+   ],
+   "tris": 149923,
+   "sourceTris": 950831
+  },
+  "urinary": {
+   "file": "Atlas_Urinary.fbx",
+   "meshes": [
+    {
+     "mesh": "bladder__C",
+     "organ": "bladder",
+     "part": "C",
+     "tris": 3036,
+     "sourceTris": 3036,
+     "sources": [
+      "Urinary bladder"
+     ]
+    },
+    {
+     "mesh": "kidneys__L",
+     "organ": "kidneys",
+     "part": "L",
+     "tris": 4432,
+     "sourceTris": 4432,
+     "sources": [
+      "Kidney.l",
+      "Renal pelvis.l"
+     ]
+    },
+    {
+     "mesh": "kidneys__R",
+     "organ": "kidneys",
+     "part": "R",
+     "tris": 3584,
+     "sourceTris": 3584,
+     "sources": [
+      "Kidney.r",
+      "Renal pelvis.r"
+     ]
+    },
+    {
+     "mesh": "ureters__L",
+     "organ": "ureters",
+     "part": "L",
+     "tris": 480,
+     "sourceTris": 480,
+     "sources": [
+      "Ureter.l"
+     ]
+    },
+    {
+     "mesh": "ureters__R",
+     "organ": "ureters",
+     "part": "R",
+     "tris": 528,
+     "sourceTris": 528,
+     "sources": [
+      "Ureter.r"
+     ]
+    }
+   ],
+   "tris": 12060,
+   "sourceTris": 12060
+  }
+ }
+}

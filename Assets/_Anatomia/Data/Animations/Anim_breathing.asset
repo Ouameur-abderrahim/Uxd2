@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1168803207dac4de495d83de4f8abb42, type: 3}
+  m_Name: Anim_breathing
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Simulation.AnimationModuleData
+  id: breathing
+  title:
+    fr: Respiration
+    en: Breathing
+  description:
+    fr: "Le diaphragme descend et les c\xF4tes se soul\xE8vent : les poumons se remplissent
+      d'air."
+    en: 'The diaphragm moves down and the ribs lift: the lungs fill with air.'
+  icon: lungs
+  cycleSeconds: 4.3
+  systems: 0200000000000000
+  showOrgans: []
+  focusOrgan: lung_right
+  tracks:
+  - effect: 5
+    targets: []
+    phase: 0
+    duty: 1
+    amount: 0.6
+    count: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  steps:
+  - time: 0
+    title:
+      fr: Inspiration
+      en: Breathing in
+    text:
+      fr: "Le diaphragme se contracte et descend ; les muscles intercostaux soul\xE8vent
+        les c\xF4tes. Le thorax s'agrandit et l'air entre."
+      en: The diaphragm contracts and moves down; the intercostal muscles lift the
+        ribs. The chest grows and air flows in.
+  - time: 0.4
+    title:
+      fr: Expiration
+      en: Breathing out
+    text:
+      fr: "Les muscles se rel\xE2chent, le thorax reprend sa taille et l'air ressort."
+      en: The muscles relax, the chest returns to its size and air flows out.
+  narration: {fileID: 0}

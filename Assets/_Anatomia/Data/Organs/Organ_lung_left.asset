@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_lung_left
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: lung_left
+  displayName:
+    fr: Poumon gauche
+    en: Left lung
+  latinName: Pulmo sinister
+  system: 2
+  layer: 3
+  color: {r: 0.91, g: 0.47, b: 0.55, a: 1}
+  description:
+    fr: "Le poumon gauche n'a que deux lobes, sup\xE9rieur et inf\xE9rieur. Il est
+      plus petit pour laisser de la place au c\u0153ur : on y voit une encoche, l'incisure
+      cardiaque."
+    en: 'The left lung has only two lobes, superior and inferior. It is smaller to
+      make room for the heart: you can see a notch called the cardiac notch.'
+  function:
+    fr: "Comme le poumon droit, il apporte l'oxyg\xE8ne au sang et rejette le dioxyde
+      de carbone. Une fine enveloppe, la pl\xE8vre, l'aide \xE0 glisser \xE0 chaque
+      respiration."
+    en: Like the right lung, it brings oxygen to the blood and gets rid of carbon
+      dioxide. A thin covering, the pleura, helps it glide with every breath.
+  funFact:
+    fr: "Gr\xE2ce \xE0 l'air qu'ils contiennent, les poumons sont les seuls organes
+      capables de flotter sur l'eau."
+    en: Because of the air inside them, the lungs are the only organs that can float
+      on water.
+  breathingRole:
+    fr: "Il se gonfle \xE0 l'inspiration et se vide \xE0 l'expiration."
+    en: It inflates when you breathe in and empties when you breathe out.

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_arteries
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: arteries
+  displayName:
+    fr: "Autres art\xE8res"
+    en: Other arteries
+  latinName: Arteriae
+  system: 3
+  layer: 5
+  color: {r: 0.8784314, g: 0.2901961, b: 0.33333334, a: 1}
+  description:
+    fr: "Le r\xE9seau des art\xE8res qui se ramifient jusqu'aux organes et aux membres."
+    en: The network of arteries branching out to the organs and limbs.
+  function:
+    fr: "Elles transportent le sang du c\u0153ur vers les organes, sous pression."
+    en: They carry blood from the heart to the organs, under pressure.
+  funFact:
+    fr: "Mis bout \xE0 bout, tous tes vaisseaux sanguins feraient plus de deux fois
+      le tour de la Terre."
+    en: Laid end to end, all your blood vessels would go round the Earth more than
+      twice.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: artere sang rouge oxygene

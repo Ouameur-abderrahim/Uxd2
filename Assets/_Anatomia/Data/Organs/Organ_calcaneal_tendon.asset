@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_calcaneal_tendon
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: calcaneal_tendon
+  displayName:
+    fr: "Tendon calcan\xE9en (d'Achille)"
+    en: Calcaneal (Achilles) tendon
+  latinName: Tendo calcaneus
+  system: 1
+  layer: 1
+  color: {r: 0.90588236, g: 0.8509804, b: 0.76862746, a: 1}
+  description:
+    fr: "Le tendon qui relie les muscles du mollet \xE0 l'os du talon."
+    en: The tendon linking the calf muscles to the heel bone.
+  function:
+    fr: Il transmet la force du mollet au pied.
+    en: It transmits the calf's force to the foot.
+  funFact:
+    fr: "C'est le tendon le plus \xE9pais et le plus solide du corps."
+    en: It is the thickest and strongest tendon in the body.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: achille talon tendon

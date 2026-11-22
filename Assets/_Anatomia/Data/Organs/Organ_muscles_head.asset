@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_muscles_head
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: muscles_head
+  displayName:
+    fr: "Autres muscles de la t\xEAte"
+    en: Other muscles of the head
+  latinName: Musculi capitis
+  system: 1
+  layer: 1
+  color: {r: 0.7607843, g: 0.3764706, b: 0.3529412, a: 1}
+  description:
+    fr: "Muscles de la t\xEAte non d\xE9taill\xE9s s\xE9par\xE9ment : mastication,
+      langue, muscles de l'\u0153il\u2026"
+    en: "Head muscles not shown separately: chewing, tongue, eye muscles\u2026"
+  function:
+    fr: "Ils permettent de m\xE2cher, d'avaler, de parler et de bouger les yeux."
+    en: They let us chew, swallow, speak and move our eyes.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: langue oeil mastication

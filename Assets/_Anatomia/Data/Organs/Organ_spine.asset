@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_spine
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: spine
+  displayName:
+    fr: "Vert\xE8bres thoraciques"
+    en: Thoracic vertebrae
+  latinName: Vertebrae thoracicae
+  system: 0
+  layer: 0
+  color: {r: 0.86, g: 0.84, b: 0.74, a: 1}
+  description:
+    fr: "Les 12 vert\xE8bres thoraciques (T1 \xE0 T12) forment la partie de la colonne
+      vert\xE9brale situ\xE9e derri\xE8re le thorax. Chacune s'articule avec une
+      paire de c\xF4tes."
+    en: The 12 thoracic vertebrae (T1 to T12) form the part of the spine behind the
+      chest. Each one connects with a pair of ribs.
+  function:
+    fr: "Elles soutiennent le corps, prot\xE8gent la moelle \xE9pini\xE8re et servent
+      de pivot aux c\xF4tes."
+    en: They support the body, protect the spinal cord and act as a pivot for the
+      ribs.
+  funFact:
+    fr: "Ta colonne compte environ 33 vert\xE8bres, mais seules les 12 thoraciques
+      portent des c\xF4tes."
+    en: Your spine has about 33 vertebrae, but only the 12 thoracic ones carry ribs.
+  breathingRole:
+    fr: "Elles restent fixes : les c\xF4tes pivotent sur elles."
+    en: 'They stay still: the ribs pivot on them.'
+  keywords: 

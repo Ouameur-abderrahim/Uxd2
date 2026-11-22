@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 623792762ef7449b3b415d0cff21d1e2, type: 3}
+  m_Name: System_Nervous
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomySystemData
+  id: 5
+  displayName:
+    fr: "Syst\xE8me nerveux"
+    en: Nervous system
+  description:
+    fr: "Le cerveau, la moelle \xE9pini\xE8re et les nerfs forment un r\xE9seau qui
+      re\xE7oit les informations, les analyse et commande le corps."
+    en: The brain, the spinal cord and the nerves form a network that receives information,
+      analyses it and controls the body.
+  accentColor: {r: 0.54901963, g: 0.4392157, b: 0.8784314, a: 1}
+  icon: brain
+  available: 1
+  hasDetailedModule: 0
+  defaultLayer: 6
+  organs:
+  - {fileID: 11400000, guid: d3d59dea523dd49438d10c5cd24a5402, type: 2}
+  - {fileID: 11400000, guid: acb297988259446b0b03c7ad6743cca3, type: 2}
+  - {fileID: 11400000, guid: af29d314edd4d427a8d39e17d90d7449, type: 2}
+  - {fileID: 11400000, guid: d0fc86b993f034d488725c43c988b860, type: 2}
+  - {fileID: 11400000, guid: 53d48f63e90ac47a3b70c1a36a47550f, type: 2}
+  - {fileID: 11400000, guid: 27dd69edfb76b42ab8b752faa38e1eea, type: 2}
+  - {fileID: 11400000, guid: a151508674ede4f949bd556ba81a2fd7, type: 2}
+  - {fileID: 11400000, guid: aecab4b695bcf42dba449c44a1b93e51, type: 2}
+  - {fileID: 11400000, guid: ee191258cb63540afac2c630d3a103ef, type: 2}
+  - {fileID: 11400000, guid: 8feb73be600fd4bfbaf8be24459c03f2, type: 2}
+  - {fileID: 11400000, guid: 994bd140c72ec4c96be5c30e6aef1bae, type: 2}
+  - {fileID: 11400000, guid: af3c3ef18a2d04e83a96069514980077, type: 2}
+  - {fileID: 11400000, guid: 7c86eb7d11d26447290a5fa6c6f530bf, type: 2}
+  - {fileID: 11400000, guid: 4cf147b1c253c4603a2bb728970898e5, type: 2}
+  learningCards:
+  - title:
+      fr: Le centre de commande
+      en: The control centre
+    body:
+      fr: "Les messages nerveux voyagent jusqu'\xE0 plus de 100 m par seconde !"
+      en: Nerve messages can travel at more than 100 m per second!
+    organ: {fileID: 0}
+  - title:
+      fr: 1. Le cerveau
+      en: 1. The cerebrum
+    body:
+      fr: "Pens\xE9e, m\xE9moire, langage : tout se passe dans les h\xE9misph\xE8res."
+      en: 'Thinking, memory, language: it all happens in the hemispheres.'
+    organ: {fileID: 11400000, guid: d3d59dea523dd49438d10c5cd24a5402, type: 2}
+  - title:
+      fr: 2. Le cervelet
+      en: 2. The cerebellum
+    body:
+      fr: "Le chef d'orchestre de l'\xE9quilibre et des gestes pr\xE9cis."
+      en: The conductor of balance and precise movements.
+    organ: {fileID: 11400000, guid: acb297988259446b0b03c7ad6743cca3, type: 2}
+  - title:
+      fr: "3. Le tronc c\xE9r\xE9bral"
+      en: 3. The brainstem
+    body:
+      fr: "Il fait respirer et battre le c\u0153ur, m\xEAme pendant le sommeil."
+      en: It keeps you breathing and your heart beating, even asleep.
+    organ: {fileID: 11400000, guid: d0fc86b993f034d488725c43c988b860, type: 2}
+  - title:
+      fr: "4. La moelle \xE9pini\xE8re"
+      en: 4. The spinal cord
+    body:
+      fr: L'autoroute des messages entre le cerveau et le corps.
+      en: The highway for messages between brain and body.
+    organ: {fileID: 11400000, guid: 53d48f63e90ac47a3b70c1a36a47550f, type: 2}
+  - title:
+      fr: 5. Les nerfs
+      en: 5. The nerves
+    body:
+      fr: "Des c\xE2bles qui atteignent chaque muscle et chaque centim\xE8tre de
+        peau."
+      en: Cables reaching every muscle and every centimetre of skin.
+    organ: {fileID: 11400000, guid: aecab4b695bcf42dba449c44a1b93e51, type: 2}
+  quiz: {fileID: 11400000, guid: 0ea4e7c621f514aec92df4b1c841efdf, type: 2}

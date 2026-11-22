@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 623792762ef7449b3b415d0cff21d1e2, type: 3}
+  m_Name: System_Reproductive
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomySystemData
+  id: 7
+  displayName:
+    fr: "Syst\xE8me reproducteur"
+    en: Reproductive system
+  description:
+    fr: "Les organes reproducteurs fabriquent les cellules sexuelles et des hormones,
+      et se mettent en route \xE0 la pubert\xE9. Pour un public de 10 \xE0 15 ans,
+      cette version montre uniquement des organes internes ; les organes g\xE9nitaux
+      externes ne sont pas affich\xE9s. L'appareil f\xE9minin n'est pas encore mod\xE9lis\xE9."
+    en: "The reproductive organs make sex cells and hormones, and start working at
+      puberty. For a 10\u201315 audience, this version only shows internal organs;
+      external genitalia are not displayed. The female organs are not modelled yet."
+  accentColor: {r: 0.78039217, g: 0.49019608, b: 0.70980394, a: 1}
+  icon: dna
+  available: 1
+  hasDetailedModule: 0
+  defaultLayer: 7
+  organs:
+  - {fileID: 11400000, guid: 5435ddbbf77914c4294fff32c86bfff7, type: 2}
+  - {fileID: 11400000, guid: d80a5d08092fc4d778376ab002fbbc7d, type: 2}
+  learningCards:
+  - title:
+      fr: La reproduction
+      en: Reproduction
+    body:
+      fr: "Ce syst\xE8me permet de transmettre la vie. Il se met en route \xE0 la
+        pubert\xE9 gr\xE2ce aux hormones fabriqu\xE9es par les glandes sexuelles."
+      en: This system makes it possible to pass on life. It starts working at puberty
+        thanks to hormones made by the sex glands.
+    organ: {fileID: 0}
+  - title:
+      fr: 1. La prostate
+      en: 1. The prostate
+    body:
+      fr: "Une petite glande interne situ\xE9e sous la vessie."
+      en: A small internal gland below the bladder.
+    organ: {fileID: 11400000, guid: d80a5d08092fc4d778376ab002fbbc7d, type: 2}
+  - title:
+      fr: 2. Les voies internes
+      en: 2. The internal ducts
+    body:
+      fr: "Des conduits et des glandes cach\xE9s dans le bassin."
+      en: Ducts and glands hidden in the pelvis.
+    organ: {fileID: 11400000, guid: 5435ddbbf77914c4294fff32c86bfff7, type: 2}
+  - title:
+      fr: Ce que l'appli ne montre pas
+      en: What the app does not show
+    body:
+      fr: "Les organes g\xE9nitaux externes ne sont pas affich\xE9s dans cette version
+        destin\xE9e aux 10-15 ans, et l'appareil f\xE9minin (ovaires, ut\xE9rus)
+        n'est pas encore mod\xE9lis\xE9."
+      en: "External genitalia are not shown in this version for 10\u201315 year olds,
+        and the female organs (ovaries, uterus) are not modelled yet."
+    organ: {fileID: 0}
+  quiz: {fileID: 11400000, guid: f29990cdf969d4eb18646a381831ad78, type: 2}

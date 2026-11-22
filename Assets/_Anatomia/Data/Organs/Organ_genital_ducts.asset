@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_genital_ducts
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: genital_ducts
+  displayName:
+    fr: Voies spermatiques
+    en: Seminal ducts
+  latinName: Ductus deferens et glandulae vesiculosae
+  system: 7
+  layer: 7
+  color: {r: 0.78431374, g: 0.5647059, b: 0.72156864, a: 1}
+  description:
+    fr: "Fins conduits et petites glandes internes (canaux d\xE9f\xE9rents, v\xE9sicules
+      s\xE9minales) situ\xE9s dans le bassin, derri\xE8re la vessie."
+    en: Thin ducts and small internal glands (vasa deferentia, seminal glands) in
+      the pelvis, behind the bladder.
+  function:
+    fr: Ils transportent les cellules reproductrices et ajoutent le liquide qui les
+      nourrit.
+    en: They carry reproductive cells and add the fluid that feeds them.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: canal deferent vesicule seminale

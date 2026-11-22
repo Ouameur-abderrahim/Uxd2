@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_nerves_trunk
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: nerves_trunk
+  displayName:
+    fr: Autres nerfs du tronc
+    en: Other nerves of the trunk
+  latinName: Nervi trunci
+  system: 5
+  layer: 6
+  color: {r: 0.9607843, g: 0.8117647, b: 0.43137255, a: 1}
+  description:
+    fr: Nerfs intercostaux, lombaires et du bassin.
+    en: Intercostal, lumbar and pelvic nerves.
+  function:
+    fr: "Ils relient la moelle aux muscles et \xE0 la peau du tronc."
+    en: They link the spinal cord to the trunk's muscles and skin.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: nerfs intercostaux lombaires

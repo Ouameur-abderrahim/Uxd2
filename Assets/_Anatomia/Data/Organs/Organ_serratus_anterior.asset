@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_serratus_anterior
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: serratus_anterior
+  displayName:
+    fr: "Dentel\xE9 ant\xE9rieur"
+    en: Serratus anterior
+  latinName: Musculus serratus anterior
+  system: 1
+  layer: 1
+  color: {r: 0.7882353, g: 0.35686275, b: 0.3254902, a: 1}
+  description:
+    fr: "Muscle en dents de scie sur le c\xF4t\xE9 de la cage thoracique."
+    en: A saw-toothed muscle on the side of the rib cage.
+  function:
+    fr: "Il plaque l'omoplate contre les c\xF4tes et aide \xE0 lancer un coup de
+      poing."
+    en: It holds the shoulder blade against the ribs and helps throw a punch.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: cotes boxeur

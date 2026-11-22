@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2b5ccd6e57b49c1a54ba4e983b42b5, type: 3}
+  m_Name: Quiz_Endocrine
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Education.QuizData
+  id: endocrine
+  title:
+    fr: 'Quiz : les hormones'
+    en: 'Quiz: hormones'
+  questions:
+  - type: 0
+    prompt:
+      fr: Comment les hormones voyagent-elles ?
+      en: How do hormones travel?
+    options:
+    - fr: Dans le sang
+      en: In the blood
+    - fr: Dans l'air
+      en: Through the air
+    - fr: Dans les os
+      en: Inside bones
+    - fr: Par les nerfs uniquement
+      en: Only through nerves
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Elles sont lib\xE9r\xE9es dans le sang par les glandes."
+      en: Glands release them into the blood.
+  - type: 0
+    prompt:
+      fr: "Quelle hormone aide \xE0 s'endormir ?"
+      en: Which hormone helps you fall asleep?
+    options:
+    - fr: "La m\xE9latonine"
+      en: Melatonin
+    - fr: "L'adr\xE9naline"
+      en: Adrenaline
+    - fr: L'insuline
+      en: Insulin
+    - fr: "La testost\xE9rone"
+      en: Testosterone
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "La m\xE9latonine est produite par l'\xE9piphyse la nuit."
+      en: Melatonin is made by the pineal gland at night.
+  - type: 0
+    prompt:
+      fr: "O\xF9 se trouvent les glandes surr\xE9nales ?"
+      en: Where are the adrenal glands?
+    options:
+    - fr: Sur les reins
+      en: On top of the kidneys
+    - fr: Dans le cou
+      en: In the neck
+    - fr: Dans le cerveau
+      en: In the brain
+    - fr: Dans les poumons
+      en: In the lungs
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "\xAB Surr\xE9nale \xBB veut dire \xAB au-dessus du rein \xBB."
+      en: '"Adrenal" means "next to the kidney".'
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Thyro\xEFde \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Thyroid gland" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: d2301bdbfe9254557b2deaa655407741, type: 2}
+    explanation:
+      fr: "La thyro\xEFde est \xE0 l'avant du cou."
+      en: The thyroid is at the front of the neck.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Glandes surr\xE9nales \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Adrenal glands" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 3a0c077e63dad4392ae175dd231e305a, type: 2}
+    explanation:
+      fr: "Les surr\xE9nales coiffent les reins."
+      en: The adrenal glands sit on the kidneys.

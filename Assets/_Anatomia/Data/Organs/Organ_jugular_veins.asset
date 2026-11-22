@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_jugular_veins
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: jugular_veins
+  displayName:
+    fr: Veines jugulaires
+    en: Jugular veins
+  latinName: Venae jugulares
+  system: 3
+  layer: 5
+  color: {r: 0.23921569, g: 0.3882353, b: 0.7882353, a: 1}
+  description:
+    fr: Grosses veines du cou.
+    en: Large veins of the neck.
+  function:
+    fr: "Elles ram\xE8nent vers le c\u0153ur le sang de la t\xEAte et du cerveau."
+    en: They return blood from the head and brain towards the heart.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: jugulaire cou

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_hyoid
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: hyoid
+  displayName:
+    fr: "Os hyo\xEFde"
+    en: Hyoid bone
+  latinName: Os hyoideum
+  system: 0
+  layer: 0
+  color: {r: 0.9019608, g: 0.84705883, b: 0.72156864, a: 1}
+  description:
+    fr: "Petit os en forme de U situ\xE9 dans le cou, sous la mandibule."
+    en: A small U-shaped bone in the neck, below the mandible.
+  function:
+    fr: "Il sert d'attache aux muscles de la langue et aide \xE0 avaler."
+    en: It anchors the muscles of the tongue and helps us swallow.
+  funFact:
+    fr: C'est le seul os du corps qui ne touche aucun autre os.
+    en: It is the only bone in the body that does not touch any other bone.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: cou langue

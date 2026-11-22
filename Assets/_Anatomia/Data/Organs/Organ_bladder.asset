@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_bladder
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: bladder
+  displayName:
+    fr: Vessie
+    en: Urinary bladder
+  latinName: Vesica urinaria
+  system: 6
+  layer: 7
+  color: {r: 0.8862745, g: 0.75686276, b: 0.36862746, a: 1}
+  description:
+    fr: "R\xE9servoir musculaire au bas du ventre, derri\xE8re le pubis."
+    en: A muscular reservoir low in the belly, behind the pubic bone.
+  function:
+    fr: Elle stocke l'urine puis se contracte pour la vider.
+    en: It stores urine, then contracts to empty it.
+  funFact:
+    fr: Une vessie adulte peut contenir environ un demi-litre.
+    en: An adult bladder can hold about half a litre.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: vessie urine

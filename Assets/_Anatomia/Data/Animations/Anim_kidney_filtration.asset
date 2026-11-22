@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1168803207dac4de495d83de4f8abb42, type: 3}
+  m_Name: Anim_kidney_filtration
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Simulation.AnimationModuleData
+  id: kidney_filtration
+  title:
+    fr: "Filtration r\xE9nale"
+    en: Kidney filtration
+  description:
+    fr: "Le sang arrive aux reins par l'aorte ; l'urine fabriqu\xE9e descend vers
+      la vessie."
+    en: Blood reaches the kidneys from the aorta; the urine they make flows down
+      to the bladder.
+  icon: kidney
+  cycleSeconds: 6
+  systems: 06000000
+  showOrgans:
+  - aorta
+  - venae_cavae
+  focusOrgan: kidneys
+  tracks:
+  - effect: 1
+    targets:
+    - aorta:C
+    - kidneys:L
+    phase: 0
+    duty: 0.3
+    amount: 0.01
+    count: 4
+    color: {r: 0.9098039, g: 0.1254902, b: 0.18431373, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 1
+    targets:
+    - aorta:C
+    - kidneys:R
+    phase: 0
+    duty: 0.3
+    amount: 0.01
+    count: 4
+    color: {r: 0.9098039, g: 0.1254902, b: 0.18431373, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 2
+    targets:
+    - kidneys
+    phase: 0.3
+    duty: 0.2
+    amount: 0.04
+    count: 1
+    color: {r: 1, g: 0.827451, b: 0.3019608, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 1
+    targets:
+    - kidneys:L
+    - ureters:L
+    - bladder:C
+    phase: 0.5
+    duty: 0.5
+    amount: 0.008
+    count: 4
+    color: {r: 1, g: 0.827451, b: 0.3019608, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 1
+    targets:
+    - kidneys:R
+    - ureters:R
+    - bladder:C
+    phase: 0.5
+    duty: 0.5
+    amount: 0.008
+    count: 4
+    color: {r: 1, g: 0.827451, b: 0.3019608, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  steps:
+  - time: 0
+    title:
+      fr: "1. Arriv\xE9e du sang"
+      en: 1. Blood arrives
+    text:
+      fr: "Les art\xE8res r\xE9nales am\xE8nent le sang de l'aorte jusqu'aux reins."
+      en: The renal arteries bring blood from the aorta to the kidneys.
+  - time: 0.3
+    title:
+      fr: 2. Filtration
+      en: 2. Filtration
+    text:
+      fr: "Des millions de n\xE9phrons filtrent le sang et gardent ce qui est utile."
+      en: Millions of nephrons filter the blood and keep what is useful.
+  - time: 0.5
+    title:
+      fr: 3. L'urine
+      en: 3. Urine
+    text:
+      fr: "Les d\xE9chets et l'eau en trop forment l'urine, qui descend par les uret\xE8res
+        jusqu'\xE0 la vessie."
+      en: Waste and excess water form urine, which flows down the ureters to the
+        bladder.
+  narration: {fileID: 0}

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 623792762ef7449b3b415d0cff21d1e2, type: 3}
+  m_Name: System_Integumentary
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomySystemData
+  id: 10
+  displayName:
+    fr: "Syst\xE8me t\xE9gumentaire (peau)"
+    en: Integumentary system (skin)
+  description:
+    fr: "La peau, les cheveux, les poils et les ongles recouvrent et prot\xE8gent
+      le corps. Dans l'atlas, la peau est d\xE9coup\xE9e en r\xE9gions."
+    en: The skin, hair and nails cover and protect the body. In the atlas the skin
+      is divided into regions.
+  accentColor: {r: 0.8901961, g: 0.6627451, b: 0.50980395, a: 1}
+  icon: hand
+  available: 1
+  hasDetailedModule: 0
+  defaultLayer: 4
+  organs:
+  - {fileID: 11400000, guid: 905edd45bb7204bd080009e2efd2dc66, type: 2}
+  - {fileID: 11400000, guid: 3e7785a2ef57f4268a219ffaf90e728e, type: 2}
+  - {fileID: 11400000, guid: 8b90b467828ad4389ad06a7421f14579, type: 2}
+  - {fileID: 11400000, guid: 3b3e510a6723d4b078a6cd9e3872c12d, type: 2}
+  - {fileID: 11400000, guid: 2c65f17be3f034a959cfcbbccdec1d8b, type: 2}
+  - {fileID: 11400000, guid: 3722e7f0f9ae7494ea24d2db3b0ebeee, type: 2}
+  - {fileID: 11400000, guid: d93b22d410d8847e688941a6e21a0773, type: 2}
+  learningCards:
+  - title:
+      fr: Ton enveloppe
+      en: Your covering
+    body:
+      fr: 'La peau se renouvelle sans cesse : tu perds des milliers de cellules mortes
+        chaque minute.'
+      en: 'Skin constantly renews itself: you shed thousands of dead cells every
+        minute.'
+    organ: {fileID: 0}
+  - title:
+      fr: 1. La peau
+      en: 1. The skin
+    body:
+      fr: "Barri\xE8re, thermostat et capteur du toucher."
+      en: Barrier, thermostat and touch sensor.
+    organ: {fileID: 11400000, guid: 8b90b467828ad4389ad06a7421f14579, type: 2}
+  - title:
+      fr: 2. Les cheveux
+      en: 2. Hair
+    body:
+      fr: "De la k\xE9ratine qui pousse depuis un follicule."
+      en: Keratin growing out of a follicle.
+    organ: {fileID: 11400000, guid: 3722e7f0f9ae7494ea24d2db3b0ebeee, type: 2}
+  - title:
+      fr: 3. Les ongles
+      en: 3. Nails
+    body:
+      fr: Des boucliers au bout des doigts.
+      en: Shields at the fingertips.
+    organ: {fileID: 11400000, guid: d93b22d410d8847e688941a6e21a0773, type: 2}
+  quiz: {fileID: 11400000, guid: 573ebdfcef2bc41d1bbff3c45aa128c3, type: 2}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_latissimus_dorsi
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: latissimus_dorsi
+  displayName:
+    fr: Grand dorsal
+    en: Latissimus dorsi
+  latinName: Musculus latissimus dorsi
+  system: 1
+  layer: 1
+  color: {r: 0.7254902, g: 0.3137255, b: 0.29411766, a: 1}
+  description:
+    fr: Le muscle le plus large du dos, qui va du bas du dos jusqu'au bras.
+    en: The widest muscle of the back, running from the lower back up to the arm.
+  function:
+    fr: "Il tire le bras vers le bas et vers l'arri\xE8re, comme pour grimper ou
+      nager."
+    en: It pulls the arm down and back, as when climbing or swimming.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: dos back

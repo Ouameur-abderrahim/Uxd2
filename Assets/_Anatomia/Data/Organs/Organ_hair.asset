@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_hair
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: hair
+  displayName:
+    fr: Cheveux et poils
+    en: Hair
+  latinName: Pili
+  system: 10
+  layer: 4
+  color: {r: 0.2901961, g: 0.20784314, b: 0.15294118, a: 1}
+  description:
+    fr: "Les cheveux et les sourcils sont faits de k\xE9ratine, comme les ongles."
+    en: Head hair and eyebrows are made of keratin, like nails.
+  function:
+    fr: "Ils prot\xE8gent du soleil et du froid ; les sourcils emp\xEAchent la sueur
+      de couler dans les yeux."
+    en: They protect from sun and cold; eyebrows stop sweat running into the eyes.
+  funFact:
+    fr: Un cheveu pousse d'environ 1 cm par mois.
+    en: A hair grows about 1 cm a month.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: cheveux sourcils poils

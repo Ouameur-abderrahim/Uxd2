@@ -1,0 +1,37 @@
+{
+ "system": "lymphatic", "order": 10, "icon": "shield", "color": "#7BB04C", "defaultLayer": "Viscera",
+ "name": {"fr": "Système lymphatique et immunitaire", "en": "Lymphatic and immune system"},
+ "description": {"fr": "Ganglions, rate, thymus et amygdales forment le réseau de défense du corps contre les microbes et drainent la lymphe.", "en": "Lymph nodes, spleen, thymus and tonsils form the body's defence network against germs and drain the lymph."},
+ "organs": [
+  {"id": "lymph_nodes", "name": {"fr": "Nœuds lymphatiques (ganglions)", "en": "Lymph nodes"}, "latin": "Nodi lymphoidei", "color": "#8FC25E", "kw": "ganglion lymphe",
+   "desc": {"fr": "Des centaines de petits renflements le long des vaisseaux lymphatiques, nombreux dans le cou, les aisselles et l'aine.", "en": "Hundreds of small swellings along the lymph vessels, many in the neck, armpits and groin."},
+   "func": {"fr": "Ils filtrent la lymphe et abritent des globules blancs qui attaquent les microbes.", "en": "They filter lymph and house white blood cells that attack germs."},
+   "fact": {"fr": "Quand tu es malade, tes ganglions du cou peuvent gonfler : ils travaillent dur !", "en": "When you are ill, the nodes in your neck can swell: they are working hard!"}},
+  {"id": "spleen", "name": {"fr": "Rate", "en": "Spleen"}, "latin": "Splen", "color": "#7A3D5C", "kw": "rate",
+   "desc": {"fr": "Organe mou de la taille d'un poing, en haut à gauche du ventre, derrière l'estomac.", "en": "A soft fist-sized organ in the upper left of the abdomen, behind the stomach."},
+   "func": {"fr": "Elle filtre le sang, détruit les vieux globules rouges et participe aux défenses.", "en": "It filters blood, destroys old red blood cells and takes part in immune defence."}},
+  {"id": "thymus", "name": {"fr": "Thymus", "en": "Thymus"}, "latin": "Thymus", "color": "#9CC86A", "kw": "thymus lymphocytes T",
+   "desc": {"fr": "Organe situé derrière le sternum, très développé chez l'enfant.", "en": "An organ behind the sternum, large in children."},
+   "func": {"fr": "Il « entraîne » les lymphocytes T, des globules blancs qui reconnaissent les intrus.", "en": "It \"trains\" T lymphocytes, white blood cells that recognise intruders."},
+   "fact": {"fr": "Le thymus rapetisse après la puberté.", "en": "The thymus shrinks after puberty."}},
+  {"id": "tonsils", "name": {"fr": "Amygdales palatines", "en": "Palatine tonsils"}, "latin": "Tonsillae palatinae", "color": "#9CC86A", "kw": "amygdale gorge angine",
+   "desc": {"fr": "Deux amas de tissu lymphoïde au fond de la gorge.", "en": "Two clusters of lymphoid tissue at the back of the throat."},
+   "func": {"fr": "Elles surveillent les microbes qui entrent par la bouche.", "en": "They watch for germs entering through the mouth."}}
+ ],
+ "tour": [
+  {"title": {"fr": "L'armée du corps", "en": "The body's army"}, "body": {"fr": "Ton système immunitaire reconnaît et combat les microbes chaque jour.", "en": "Your immune system recognises and fights germs every day."}},
+  {"organ": "lymph_nodes", "title": {"fr": "1. Les ganglions", "en": "1. Lymph nodes"}, "body": {"fr": "Des postes de contrôle le long du réseau lymphatique.", "en": "Checkpoints along the lymph network."}},
+  {"organ": "spleen", "title": {"fr": "2. La rate", "en": "2. The spleen"}, "body": {"fr": "Un filtre géant pour le sang.", "en": "A giant filter for the blood."}},
+  {"organ": "thymus", "title": {"fr": "3. Le thymus", "en": "3. The thymus"}, "body": {"fr": "L'école des lymphocytes T.", "en": "The school of T lymphocytes."}}
+ ],
+ "quiz": {
+  "title": {"fr": "Quiz : l'immunité", "en": "Quiz: immunity"},
+  "questions": [
+   {"type": "mcq", "prompt": {"fr": "Quel est le rôle principal des ganglions lymphatiques ?", "en": "What is the main role of lymph nodes?"}, "options": [{"fr": "Filtrer la lymphe et combattre les microbes", "en": "Filter lymph and fight germs"}, {"fr": "Digérer", "en": "Digest food"}, {"fr": "Produire de la bile", "en": "Make bile"}, {"fr": "Faire bouger les os", "en": "Move bones"}], "correct": 0, "explanation": {"fr": "Ils contiennent des globules blancs.", "en": "They contain white blood cells."}},
+   {"type": "mcq", "prompt": {"fr": "Où se trouve la rate ?", "en": "Where is the spleen?"}, "options": [{"fr": "En haut à gauche du ventre", "en": "Upper left of the abdomen"}, {"fr": "Dans le cou", "en": "In the neck"}, {"fr": "Dans la jambe", "en": "In the leg"}, {"fr": "Dans le crâne", "en": "In the skull"}], "correct": 0, "explanation": {"fr": "Derrière l'estomac, sous les côtes gauches.", "en": "Behind the stomach, under the left ribs."}},
+   {"type": "mcq", "prompt": {"fr": "Quel organe est très développé chez l'enfant et rapetisse ensuite ?", "en": "Which organ is large in children and then shrinks?"}, "options": [{"fr": "Le thymus", "en": "The thymus"}, {"fr": "Le foie", "en": "The liver"}, {"fr": "Le fémur", "en": "The femur"}, {"fr": "La vessie", "en": "The bladder"}], "correct": 0, "explanation": {"fr": "Le thymus diminue après la puberté.", "en": "The thymus shrinks after puberty."}},
+   {"type": "identify", "organ": "spleen", "explanation": {"fr": "La rate est à gauche, près de l'estomac.", "en": "The spleen is on the left, near the stomach."}},
+   {"type": "identify", "organ": "thymus", "explanation": {"fr": "Le thymus est derrière le sternum.", "en": "The thymus is behind the sternum."}}
+  ]
+ }
+}

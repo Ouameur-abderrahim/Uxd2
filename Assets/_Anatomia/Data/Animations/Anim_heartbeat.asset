@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1168803207dac4de495d83de4f8abb42, type: 3}
+  m_Name: Anim_heartbeat
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Simulation.AnimationModuleData
+  id: heartbeat
+  title:
+    fr: "Battement du c\u0153ur"
+    en: Heartbeat
+  description:
+    fr: Un cycle cardiaque dure environ 0,8 seconde au repos (75 battements par minute).
+    en: One cardiac cycle lasts about 0.8 seconds at rest (75 beats per minute).
+  icon: heart
+  cycleSeconds: 0.8
+  systems: 03000000
+  showOrgans: []
+  focusOrgan: heart
+  tracks:
+  - effect: 2
+    targets:
+    - heart:RA
+    - heart:LA
+    phase: 0
+    duty: 0.14
+    amount: 0.07
+    count: 1
+    color: {r: 1, g: 0.41960785, b: 0.41960785, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 2
+    targets:
+    - heart:RV
+    - heart:LV
+    phase: 0.15
+    duty: 0.35
+    amount: 0.09
+    count: 1
+    color: {r: 1, g: 0.23137255, b: 0.30588236, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  - effect: 0
+    targets:
+    - heart_valves
+    phase: 0.5
+    duty: 0.08
+    amount: 0.8
+    count: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    pivot: 
+    pivotEnd: bottom
+    axis: {x: 1, y: 0, z: 0}
+  steps:
+  - time: 0
+    title:
+      fr: 1. Systole auriculaire
+      en: 1. Atrial systole
+    text:
+      fr: Les atriums se contractent et poussent le sang dans les ventricules.
+      en: The atria contract and push blood into the ventricles.
+  - time: 0.15
+    title:
+      fr: 2. Systole ventriculaire
+      en: 2. Ventricular systole
+    text:
+      fr: "Les ventricules se contractent : le sang part dans l'aorte et l'art\xE8re
+        pulmonaire. Les valves se ferment derri\xE8re lui."
+      en: 'The ventricles contract: blood leaves through the aorta and pulmonary
+        artery. The valves close behind it.'
+  - time: 0.5
+    title:
+      fr: 3. Diastole
+      en: 3. Diastole
+    text:
+      fr: "Le c\u0153ur se rel\xE2che et se remplit \xE0 nouveau de sang."
+      en: The heart relaxes and fills with blood again.
+  narration: {fileID: 0}

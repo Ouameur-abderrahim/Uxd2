@@ -1,0 +1,203 @@
+{
+ "system": "reproductive",
+ "order": 8,
+ "icon": "dna",
+ "color": "#C77DB5",
+ "defaultLayer": "Viscera",
+ "name": {
+  "fr": "Système reproducteur",
+  "en": "Reproductive system"
+ },
+ "description": {
+  "fr": "Les organes reproducteurs fabriquent les cellules sexuelles et des hormones, et se mettent en route à la puberté. Pour un public de 10 à 15 ans, cette version montre uniquement des organes internes ; les organes génitaux externes ne sont pas affichés. L'appareil féminin n'est pas encore modélisé.",
+  "en": "The reproductive organs make sex cells and hormones, and start working at puberty. For a 10–15 audience, this version only shows internal organs; external genitalia are not displayed. The female organs are not modelled yet."
+ },
+ "organs": [
+  {
+   "id": "genital_ducts",
+   "name": {
+    "fr": "Voies spermatiques",
+    "en": "Seminal ducts"
+   },
+   "latin": "Ductus deferens et glandulae vesiculosae",
+   "color": "#C890B8",
+   "kw": "canal deferent vesicule seminale",
+   "desc": {
+    "fr": "Fins conduits et petites glandes internes (canaux déférents, vésicules séminales) situés dans le bassin, derrière la vessie.",
+    "en": "Thin ducts and small internal glands (vasa deferentia, seminal glands) in the pelvis, behind the bladder."
+   },
+   "func": {
+    "fr": "Ils transportent les cellules reproductrices et ajoutent le liquide qui les nourrit.",
+    "en": "They carry reproductive cells and add the fluid that feeds them."
+   }
+  },
+  {
+   "id": "prostate",
+   "name": {
+    "fr": "Prostate",
+    "en": "Prostate"
+   },
+   "latin": "Prostata",
+   "color": "#B97AA8",
+   "kw": "prostate",
+   "desc": {
+    "fr": "Glande de la taille d'une châtaigne, sous la vessie, autour de l'urètre.",
+    "en": "A chestnut-sized gland below the bladder, around the urethra."
+   },
+   "func": {
+    "fr": "Elle produit une partie du liquide séminal.",
+    "en": "It produces part of the seminal fluid."
+   }
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "fr": "La reproduction",
+    "en": "Reproduction"
+   },
+   "body": {
+    "fr": "Ce système permet de transmettre la vie. Il se met en route à la puberté grâce aux hormones fabriquées par les glandes sexuelles.",
+    "en": "This system makes it possible to pass on life. It starts working at puberty thanks to hormones made by the sex glands."
+   }
+  },
+  {
+   "organ": "prostate",
+   "title": {
+    "fr": "1. La prostate",
+    "en": "1. The prostate"
+   },
+   "body": {
+    "fr": "Une petite glande interne située sous la vessie.",
+    "en": "A small internal gland below the bladder."
+   }
+  },
+  {
+   "organ": "genital_ducts",
+   "title": {
+    "fr": "2. Les voies internes",
+    "en": "2. The internal ducts"
+   },
+   "body": {
+    "fr": "Des conduits et des glandes cachés dans le bassin.",
+    "en": "Ducts and glands hidden in the pelvis."
+   }
+  },
+  {
+   "title": {
+    "fr": "Ce que l'appli ne montre pas",
+    "en": "What the app does not show"
+   },
+   "body": {
+    "fr": "Les organes génitaux externes ne sont pas affichés dans cette version destinée aux 10-15 ans, et l'appareil féminin (ovaires, utérus) n'est pas encore modélisé.",
+    "en": "External genitalia are not shown in this version for 10–15 year olds, and the female organs (ovaries, uterus) are not modelled yet."
+   }
+  }
+ ],
+ "quiz": {
+  "title": {
+   "fr": "Quiz : la reproduction",
+   "en": "Quiz: reproduction"
+  },
+  "questions": [
+   {
+    "type": "mcq",
+    "prompt": {
+     "fr": "Quelle période de la vie déclenche le fonctionnement du système reproducteur ?",
+     "en": "Which period of life switches on the reproductive system?"
+    },
+    "options": [
+     {
+      "fr": "La puberté",
+      "en": "Puberty"
+     },
+     {
+      "fr": "La naissance",
+      "en": "Birth"
+     },
+     {
+      "fr": "La petite enfance",
+      "en": "Early childhood"
+     },
+     {
+      "fr": "La vieillesse",
+      "en": "Old age"
+     }
+    ],
+    "correct": 0,
+    "explanation": {
+     "fr": "À la puberté, des hormones mettent ce système en route.",
+     "en": "At puberty, hormones switch this system on."
+    }
+   },
+   {
+    "type": "mcq",
+    "prompt": {
+     "fr": "Chez la femme, quels organes produisent les ovules ?",
+     "en": "In females, which organs produce egg cells?"
+    },
+    "options": [
+     {
+      "fr": "Les ovaires",
+      "en": "The ovaries"
+     },
+     {
+      "fr": "Les reins",
+      "en": "The kidneys"
+     },
+     {
+      "fr": "La rate",
+      "en": "The spleen"
+     },
+     {
+      "fr": "Le thymus",
+      "en": "The thymus"
+     }
+    ],
+    "correct": 0,
+    "explanation": {
+     "fr": "Les ovaires (non modélisés dans cette version).",
+     "en": "The ovaries (not modelled in this version)."
+    }
+   },
+   {
+    "type": "mcq",
+    "prompt": {
+     "fr": "Comment s'appellent les messagers chimiques qui déclenchent la puberté ?",
+     "en": "What are the chemical messengers that trigger puberty called?"
+    },
+    "options": [
+     {
+      "fr": "Les hormones",
+      "en": "Hormones"
+     },
+     {
+      "fr": "Les vitamines",
+      "en": "Vitamins"
+     },
+     {
+      "fr": "Les globules rouges",
+      "en": "Red blood cells"
+     },
+     {
+      "fr": "Les enzymes digestives",
+      "en": "Digestive enzymes"
+     }
+    ],
+    "correct": 0,
+    "explanation": {
+     "fr": "Les hormones voyagent dans le sang et agissent sur tout le corps.",
+     "en": "Hormones travel in the blood and act on the whole body."
+    }
+   },
+   {
+    "type": "identify",
+    "organ": "prostate",
+    "explanation": {
+     "fr": "La prostate est sous la vessie.",
+     "en": "The prostate is below the bladder."
+    }
+   }
+  ]
+ }
+}

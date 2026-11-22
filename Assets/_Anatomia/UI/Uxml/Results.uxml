@@ -1,0 +1,39 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="results" class="screen screen--dark results">
+        <ui:VisualElement class="orb orb--a" picking-mode="Ignore" />
+        <ui:VisualElement class="orb orb--b" picking-mode="Ignore" />
+        <ui:VisualElement class="topbar topbar--dark">
+            <ui:Button name="btn-home" class="icon-button btn--glass"><Anatomia.UI.IconElement icon="home" /></ui:Button>
+        </ui:VisualElement>
+        <ui:ScrollView class="fill" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+            <ui:VisualElement class="results__content">
+                <ui:VisualElement class="results__hero">
+                    <ui:VisualElement class="trophy-ring"><Anatomia.UI.IconElement icon="trophy" /></ui:VisualElement>
+                    <ui:Label name="results-title" class="title-l" />
+                    <ui:VisualElement name="results-stars" class="results-stars" />
+                    <ui:VisualElement name="results-score-block">
+                        <ui:Label name="results-score" class="results-score" />
+                        <ui:Label name="results-percent" class="results-percent" />
+                        <ui:Label name="results-message" class="results-message" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="results-badge" class="badge">
+                    <Anatomia.UI.IconElement icon="sparkle" />
+                    <ui:Label text="#results.complete" />
+                </ui:VisualElement>
+                <ui:VisualElement class="stats">
+                    <ui:VisualElement class="stat"><ui:Label name="stat-organs" class="stat__value" /><ui:Label text="#results.stat_organs" class="stat__label" /></ui:VisualElement>
+                    <ui:VisualElement class="stat"><ui:Label name="stat-best" class="stat__value" /><ui:Label text="#results.stat_best" class="stat__label" /></ui:VisualElement>
+                    <ui:VisualElement class="stat"><ui:Label name="stat-attempts" class="stat__value" /><ui:Label text="#results.stat_attempts" class="stat__label" /></ui:VisualElement>
+                    <ui:VisualElement class="stat"><ui:Label name="stat-tour" class="stat__value" /><ui:Label text="#results.stat_tour" class="stat__label" /></ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label name="results-completion" class="completion-label" />
+                <ui:VisualElement class="progress">
+                    <ui:VisualElement name="results-completion-fill" class="progress__fill" />
+                </ui:VisualElement>
+                <ui:Button name="btn-retry" class="btn btn--accent btn--block"><Anatomia.UI.IconElement icon="quiz" /><ui:Label text="#results.retry" /></ui:Button>
+                <ui:Button name="btn-explore" class="btn btn--glass btn--block"><Anatomia.UI.IconElement icon="cube" /><ui:Label text="#results.explore" /></ui:Button>
+            </ui:VisualElement>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

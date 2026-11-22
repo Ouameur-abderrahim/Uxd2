@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 623792762ef7449b3b415d0cff21d1e2, type: 3}
+  m_Name: System_Urinary
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomySystemData
+  id: 6
+  displayName:
+    fr: "Syst\xE8me urinaire"
+    en: Urinary system
+  description:
+    fr: "Les reins filtrent le sang et fabriquent l'urine, qui descend par les uret\xE8res
+      jusqu'\xE0 la vessie avant d'\xEAtre \xE9vacu\xE9e."
+    en: The kidneys filter the blood and make urine, which flows down the ureters
+      to the bladder before leaving the body.
+  accentColor: {r: 0.7764706, g: 0.63529414, b: 0.22745098, a: 1}
+  icon: kidney
+  available: 1
+  hasDetailedModule: 0
+  defaultLayer: 7
+  organs:
+  - {fileID: 11400000, guid: 86c9351e42a324fd48fc6b1fe442c802, type: 2}
+  - {fileID: 11400000, guid: 5110dbec12b0d4aa792d43060df6c552, type: 2}
+  - {fileID: 11400000, guid: e122389db11794f54905a9cf3f29a437, type: 2}
+  learningCards:
+  - title:
+      fr: "La station d'\xE9puration"
+      en: The water treatment plant
+    body:
+      fr: Tout ton sang passe dans les reins plusieurs dizaines de fois par jour.
+      en: All your blood passes through the kidneys dozens of times a day.
+    organ: {fileID: 0}
+  - title:
+      fr: 1. Les reins
+      en: 1. The kidneys
+    body:
+      fr: "Des millions de petits filtres, les n\xE9phrons, nettoient le sang."
+      en: Millions of tiny filters, the nephrons, clean the blood.
+    organ: {fileID: 11400000, guid: 86c9351e42a324fd48fc6b1fe442c802, type: 2}
+  - title:
+      fr: "2. Les uret\xE8res"
+      en: 2. The ureters
+    body:
+      fr: "L'urine descend goutte \xE0 goutte."
+      en: Urine flows down drop by drop.
+    organ: {fileID: 11400000, guid: 5110dbec12b0d4aa792d43060df6c552, type: 2}
+  - title:
+      fr: 3. La vessie
+      en: 3. The bladder
+    body:
+      fr: "Un r\xE9servoir \xE9lastique."
+      en: A stretchy reservoir.
+    organ: {fileID: 11400000, guid: e122389db11794f54905a9cf3f29a437, type: 2}
+  quiz: {fileID: 11400000, guid: 889a31ed251e94cb88e0045514dd51ef, type: 2}

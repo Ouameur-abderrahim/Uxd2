@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_mandible
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: mandible
+  displayName:
+    fr: Mandibule
+    en: Mandible
+  latinName: Mandibula
+  system: 0
+  layer: 0
+  color: {r: 0.9019608, g: 0.84705883, b: 0.72156864, a: 1}
+  description:
+    fr: "La mandibule est la m\xE2choire inf\xE9rieure, le seul os du cr\xE2ne qui
+      peut bouger."
+    en: The mandible is the lower jaw, the only bone of the skull that can move.
+  function:
+    fr: "Elle porte les dents du bas et permet de m\xE2cher et de parler."
+    en: It holds the lower teeth and lets us chew and speak.
+  funFact:
+    fr: C'est l'os le plus solide du visage.
+    en: It is the strongest bone of the face.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: machoire inferieure jaw

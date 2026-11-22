@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_skin_trunk
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: skin_trunk
+  displayName:
+    fr: Peau du tronc
+    en: Skin of the trunk
+  latinName: Cutis trunci
+  system: 10
+  layer: 4
+  color: {r: 0.9098039, g: 0.70980394, b: 0.5764706, a: 1}
+  description:
+    fr: Peau du thorax, du ventre, du dos et du bassin.
+    en: Skin of the chest, belly, back and pelvis.
+  function:
+    fr: "C'est une barri\xE8re contre les microbes ; elle r\xE8gle la temp\xE9rature
+      par la transpiration."
+    en: It is a barrier against germs; it controls temperature by sweating.
+  funFact:
+    fr: "La peau est le plus grand organe du corps : environ 2 m\xB2 chez l'adulte."
+    en: "Skin is the largest organ of the body: about 2 m\xB2 in an adult."
+  breathingRole:
+    fr: 
+    en: 
+  keywords: peau thorax ventre dos

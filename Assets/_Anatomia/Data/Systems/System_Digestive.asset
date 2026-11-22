@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 623792762ef7449b3b415d0cff21d1e2, type: 3}
+  m_Name: System_Digestive
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomySystemData
+  id: 4
+  displayName:
+    fr: "Syst\xE8me digestif"
+    en: Digestive system
+  description:
+    fr: "De la bouche \xE0 l'intestin, le tube digestif et ses glandes d\xE9coupent
+      les aliments en nutriments que le sang distribue au corps."
+    en: From the mouth to the intestine, the digestive tract and its glands break
+      food down into nutrients that the blood carries round the body.
+  accentColor: {r: 0.9019608, g: 0.6039216, b: 0.2509804, a: 1}
+  icon: stomach
+  available: 1
+  hasDetailedModule: 0
+  defaultLayer: 7
+  organs:
+  - {fileID: 11400000, guid: 4e02f4751e81a44a0abb0705ca7d7754, type: 2}
+  - {fileID: 11400000, guid: ff33b59dca8c64acfb12c51826096087, type: 2}
+  - {fileID: 11400000, guid: ab426ea05bf514d54b7130f748ddcfbe, type: 2}
+  - {fileID: 11400000, guid: 7a400a540d1654f5a8f6a1f3fbf052f3, type: 2}
+  - {fileID: 11400000, guid: d849911bbeb0e430da171a09494f02a8, type: 2}
+  - {fileID: 11400000, guid: 0ccbb32bc6b674af0a19c41751f9a8fb, type: 2}
+  - {fileID: 11400000, guid: 5ccea4ea096864c318c6bf9793439247, type: 2}
+  - {fileID: 11400000, guid: 1ffb4fdce54f041848949d14f8567a86, type: 2}
+  - {fileID: 11400000, guid: 519717949a77b4c8f88910fea45c7f37, type: 2}
+  - {fileID: 11400000, guid: 1de643ff40e964b1684d6e23623c7e7d, type: 2}
+  - {fileID: 11400000, guid: ececcaefecb4c43a7aacb76bd76f354e, type: 2}
+  learningCards:
+  - title:
+      fr: "Le voyage d'une bouch\xE9e"
+      en: The journey of a mouthful
+    body:
+      fr: "Un repas met de 24 \xE0 72 heures pour traverser tout le tube digestif."
+      en: A meal takes 24 to 72 hours to travel the whole digestive tract.
+    organ: {fileID: 0}
+  - title:
+      fr: 1. La bouche
+      en: 1. The mouth
+    body:
+      fr: Dents et salive commencent le travail.
+      en: Teeth and saliva start the work.
+    organ: {fileID: 11400000, guid: 4e02f4751e81a44a0abb0705ca7d7754, type: 2}
+  - title:
+      fr: "2. L'\u0153sophage"
+      en: 2. The oesophagus
+    body:
+      fr: "Des vagues musculaires poussent la bouch\xE9e vers le bas."
+      en: Muscle waves push the mouthful down.
+    organ: {fileID: 11400000, guid: d849911bbeb0e430da171a09494f02a8, type: 2}
+  - title:
+      fr: 3. L'estomac
+      en: 3. The stomach
+    body:
+      fr: Un mixeur acide qui transforme les aliments en bouillie.
+      en: An acidic blender turning food into a paste.
+    organ: {fileID: 11400000, guid: 0ccbb32bc6b674af0a19c41751f9a8fb, type: 2}
+  - title:
+      fr: "4. Le foie et le pancr\xE9as"
+      en: 4. Liver and pancreas
+    body:
+      fr: Ils ajoutent bile et sucs digestifs.
+      en: They add bile and digestive juices.
+    organ: {fileID: 11400000, guid: 5ccea4ea096864c318c6bf9793439247, type: 2}
+  - title:
+      fr: "5. L'intestin gr\xEAle"
+      en: 5. The small intestine
+    body:
+      fr: Les nutriments passent dans le sang.
+      en: Nutrients pass into the blood.
+    organ: {fileID: 11400000, guid: 1de643ff40e964b1684d6e23623c7e7d, type: 2}
+  - title:
+      fr: 6. Le gros intestin
+      en: 6. The large intestine
+    body:
+      fr: "L'eau est r\xE9cup\xE9r\xE9e, les d\xE9chets sont \xE9vacu\xE9s."
+      en: Water is recovered, waste is removed.
+    organ: {fileID: 11400000, guid: ececcaefecb4c43a7aacb76bd76f354e, type: 2}
+  quiz: {fileID: 11400000, guid: e95f3fc0f158048b39555f42633b4e63, type: 2}

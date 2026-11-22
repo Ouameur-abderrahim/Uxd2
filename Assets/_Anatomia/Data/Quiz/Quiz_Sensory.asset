@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2b5ccd6e57b49c1a54ba4e983b42b5, type: 3}
+  m_Name: Quiz_Sensory
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Education.QuizData
+  id: sensory
+  title:
+    fr: 'Quiz : les sens'
+    en: 'Quiz: the senses'
+  questions:
+  - type: 0
+    prompt:
+      fr: "Quelle partie de l'\u0153il transforme la lumi\xE8re en messages nerveux
+        ?"
+      en: Which part of the eye turns light into nerve signals?
+    options:
+    - fr: "La r\xE9tine"
+      en: The retina
+    - fr: L'iris
+      en: The iris
+    - fr: Les cils
+      en: The eyelashes
+    - fr: "La scl\xE8re"
+      en: The sclera
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "La r\xE9tine contient les cellules sensibles \xE0 la lumi\xE8re."
+      en: The retina contains the light-sensitive cells.
+  - type: 0
+    prompt:
+      fr: Quel est le plus petit os du corps ?
+      en: Which is the smallest bone of the body?
+    options:
+    - fr: "L'\xE9trier"
+      en: The stapes
+    - fr: La rotule
+      en: The kneecap
+    - fr: Une phalange
+      en: A phalanx
+    - fr: "L'os hyo\xEFde"
+      en: The hyoid
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "L'\xE9trier, dans l'oreille moyenne, mesure environ 3 mm."
+      en: The stapes, in the middle ear, is about 3 mm long.
+  - type: 0
+    prompt:
+      fr: "Quel organe aide aussi \xE0 garder l'\xE9quilibre ?"
+      en: Which organ also helps with balance?
+    options:
+    - fr: L'oreille interne
+      en: The inner ear
+    - fr: Le nez
+      en: The nose
+    - fr: La langue
+      en: The tongue
+    - fr: Les ongles
+      en: The nails
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Le vestibule d\xE9tecte les mouvements de la t\xEAte."
+      en: The vestibule senses head movements.
+  - type: 0
+    prompt:
+      fr: "\xC0 quoi servent les larmes ?"
+      en: What are tears for?
+    options:
+    - fr: "\xC0 prot\xE9ger et nettoyer l'\u0153il"
+      en: To protect and clean the eye
+    - fr: "\xC0 mieux entendre"
+      en: To hear better
+    - fr: "\xC0 dig\xE9rer"
+      en: To digest
+    - fr: "\xC0 rien"
+      en: Nothing
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Elles humidifient et nettoient la corn\xE9e en permanence."
+      en: They constantly moisten and clean the cornea.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Yeux \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Eyes" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 7c18a71513f88415ea6da650b43ece5c, type: 2}
+    explanation:
+      fr: "Les yeux sont dans les orbites du cr\xE2ne."
+      en: The eyes sit in the skull's orbits.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Oreille externe (pavillon) \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "External ear (auricle)" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 721265bc9d80f4af6a4440b49999dce5, type: 2}
+    explanation:
+      fr: "Le pavillon est sur le c\xF4t\xE9 de la t\xEAte."
+      en: The auricle is on the side of the head.

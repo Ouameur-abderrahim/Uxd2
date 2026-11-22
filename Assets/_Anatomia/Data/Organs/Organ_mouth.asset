@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_mouth
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: mouth
+  displayName:
+    fr: Bouche (langue, palais, gencives)
+    en: Mouth (tongue, palate, gums)
+  latinName: Cavitas oris
+  system: 4
+  layer: 7
+  color: {r: 0.8980392, g: 0.5411765, b: 0.5411765, a: 1}
+  description:
+    fr: "La cavit\xE9 buccale contient la langue, le palais et les gencives."
+    en: The mouth contains the tongue, the palate and the gums.
+  function:
+    fr: "La digestion commence ici : on m\xE2che, on m\xE9lange avec la salive et
+      la langue pousse la bouch\xE9e vers la gorge."
+    en: 'Digestion starts here: we chew, mix with saliva, and the tongue pushes the
+      mouthful towards the throat.'
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: langue palais gencive luette

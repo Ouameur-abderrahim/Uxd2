@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_gluteus_maximus
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: gluteus_maximus
+  displayName:
+    fr: Grand fessier
+    en: Gluteus maximus
+  latinName: Musculus gluteus maximus
+  system: 1
+  layer: 1
+  color: {r: 0.7882353, g: 0.35686275, b: 0.3254902, a: 1}
+  description:
+    fr: Le muscle le plus volumineux du corps, qui forme la fesse.
+    en: The bulkiest muscle in the body, forming the buttock.
+  function:
+    fr: Il tend la hanche pour se relever, monter les escaliers ou courir.
+    en: It extends the hip to stand up, climb stairs or run.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: fesse buttock

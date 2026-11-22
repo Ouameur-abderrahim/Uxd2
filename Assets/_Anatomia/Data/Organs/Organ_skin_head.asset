@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_skin_head
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: skin_head
+  displayName:
+    fr: "Peau de la t\xEAte"
+    en: Skin of the head
+  latinName: Cutis capitis
+  system: 10
+  layer: 4
+  color: {r: 0.9098039, g: 0.70980394, b: 0.5764706, a: 1}
+  description:
+    fr: Peau du visage et du cuir chevelu.
+    en: Skin of the face and scalp.
+  function:
+    fr: "Elle prot\xE8ge, ressent le toucher et exprime les \xE9motions avec les
+      muscles du visage."
+    en: It protects, senses touch and shows emotions with the facial muscles.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: peau visage cuir chevelu

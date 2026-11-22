@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="mode-select" class="screen screen--dark">
+        <ui:VisualElement class="orb orb--a" picking-mode="Ignore" />
+        <ui:VisualElement class="orb orb--b" picking-mode="Ignore" />
+        <ui:VisualElement class="topbar topbar--dark">
+            <ui:Button name="btn-back" class="icon-button btn--glass"><Anatomia.UI.IconElement icon="back" /></ui:Button>
+            <ui:Label text="#modes.title" class="topbar__title" />
+        </ui:VisualElement>
+        <ui:ScrollView class="fill" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+            <ui:Label text="#modes.intro" class="text-dim modes__intro" />
+            <ui:VisualElement name="modes-grid" class="modes-grid" />
+            <ui:Label name="modes-note" text="#modes.note" class="modes__note" />
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

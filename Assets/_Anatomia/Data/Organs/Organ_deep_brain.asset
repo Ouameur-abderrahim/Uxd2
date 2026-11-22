@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_deep_brain
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: deep_brain
+  displayName:
+    fr: Structures profondes du cerveau
+    en: Deep brain structures
+  latinName: Nuclei basales et diencephalon
+  system: 5
+  layer: 6
+  color: {r: 0.8509804, g: 0.60784316, b: 0.6901961, a: 1}
+  description:
+    fr: "Thalamus, hypothalamus, hippocampe, noyaux gris et corps calleux, cach\xE9s
+      au c\u0153ur du cerveau."
+    en: Thalamus, hypothalamus, hippocampus, basal nuclei and corpus callosum, hidden
+      deep inside the brain.
+  function:
+    fr: "Ils trient les informations des sens, g\xE8rent la m\xE9moire, les \xE9motions,
+      la faim, la temp\xE9rature et relient les deux h\xE9misph\xE8res."
+    en: They sort sensory information, handle memory, emotions, hunger and temperature,
+      and link the two hemispheres.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: thalamus hypothalamus hippocampe amygdale corps calleux

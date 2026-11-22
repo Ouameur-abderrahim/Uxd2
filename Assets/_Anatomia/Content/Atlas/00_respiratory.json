@@ -1,0 +1,14 @@
+{
+ "system": "respiratory", "order": 0, "merge": true, "defaultLayer": "Lungs",
+ "organs": [
+  {"ref": "trachea"}, {"ref": "bronchi"}, {"ref": "lung_right"}, {"ref": "lung_left"}, {"ref": "diaphragm"},
+  {"id": "larynx", "name": {"fr": "Larynx", "en": "Larynx"}, "latin": "Larynx", "layer": "Airways", "color": "#8FC4E8", "kw": "pomme d'adam cordes vocales voix epiglotte",
+   "desc": {"fr": "Le larynx est une boîte de cartilages en haut de la trachée ; il contient les cordes vocales. Le cartilage thyroïde forme la « pomme d'Adam ».", "en": "The larynx is a box of cartilages at the top of the trachea; it holds the vocal cords. The thyroid cartilage forms the \"Adam's apple\"."},
+   "func": {"fr": "Il laisse passer l'air, produit la voix et, grâce à l'épiglotte, empêche les aliments d'entrer dans la trachée.", "en": "It lets air through, produces the voice and, thanks to the epiglottis, stops food from entering the trachea."},
+   "fact": {"fr": "Avaler de travers, c'est quand l'épiglotte n'a pas fermé la trachée à temps.", "en": "Food \"going down the wrong way\" happens when the epiglottis did not close the trachea in time."}},
+  {"id": "nasal_cavity", "name": {"fr": "Fosses nasales", "en": "Nasal cavity"}, "latin": "Cavitas nasi", "layer": "Airways", "color": "#A9D2EE", "kw": "nez narines nose cartilage",
+   "desc": {"fr": "Les fosses nasales sont les cavités derrière le nez, tapissées d'une muqueuse humide ; elles s'ouvrent sur le pharynx.", "en": "The nasal cavity is the space behind the nose, lined with a moist mucous membrane; it opens into the pharynx."},
+   "func": {"fr": "Elles réchauffent, humidifient et filtrent l'air, et abritent l'odorat.", "en": "It warms, moistens and filters air, and houses the sense of smell."},
+   "fact": {"fr": "Ton nez fabrique environ un litre de mucus par jour !", "en": "Your nose makes about a litre of mucus every day!"}}
+ ]
+}

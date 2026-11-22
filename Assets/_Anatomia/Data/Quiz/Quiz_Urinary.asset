@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2b5ccd6e57b49c1a54ba4e983b42b5, type: 3}
+  m_Name: Quiz_Urinary
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Education.QuizData
+  id: urinary
+  title:
+    fr: "Quiz : le syst\xE8me urinaire"
+    en: 'Quiz: the urinary system'
+  questions:
+  - type: 0
+    prompt:
+      fr: "Quel est le r\xF4le des reins ?"
+      en: What do the kidneys do?
+    options:
+    - fr: Filtrer le sang
+      en: Filter the blood
+    - fr: "Dig\xE9rer les graisses"
+      en: Digest fats
+    - fr: Pomper le sang
+      en: Pump blood
+    - fr: Respirer
+      en: Breathe
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Ils retirent d\xE9chets et exc\xE8s d'eau du sang."
+      en: They remove waste and excess water from the blood.
+  - type: 0
+    prompt:
+      fr: "Quel conduit relie un rein \xE0 la vessie ?"
+      en: Which tube links a kidney to the bladder?
+    options:
+    - fr: "L'ur\xE8tre"
+      en: The urethra
+    - fr: "L'uret\xE8re"
+      en: The ureter
+    - fr: "L'\u0153sophage"
+      en: The oesophagus
+    - fr: L'aorte
+      en: The aorta
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "L'uret\xE8re ; l'ur\xE8tre, lui, part de la vessie vers l'ext\xE9rieur."
+      en: The ureter; the urethra leads from the bladder to the outside.
+  - type: 0
+    prompt:
+      fr: Combien de reins avons-nous ?
+      en: How many kidneys do we have?
+    options:
+    - fr: 1
+      en: 1
+    - fr: 2
+      en: 2
+    - fr: 3
+      en: 3
+    - fr: 4
+      en: 4
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: Deux, mais on peut vivre normalement avec un seul.
+      en: Two, but you can live normally with just one.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Reins \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Kidneys" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 86c9351e42a324fd48fc6b1fe442c802, type: 2}
+    explanation:
+      fr: "Les reins sont en haut et \xE0 l'arri\xE8re du ventre."
+      en: The kidneys are high at the back of the abdomen.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Vessie \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Urinary bladder" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: e122389db11794f54905a9cf3f29a437, type: 2}
+    explanation:
+      fr: La vessie est tout en bas du ventre.
+      en: The bladder is at the very bottom of the abdomen.

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_lacrimal_apparatus
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: lacrimal_apparatus
+  displayName:
+    fr: Appareil lacrymal
+    en: Lacrimal apparatus
+  latinName: Apparatus lacrimalis
+  system: 11
+  layer: 6
+  color: {r: 0.61960787, g: 0.84313726, b: 0.9019608, a: 1}
+  description:
+    fr: "La glande lacrymale et les petits conduits qui \xE9vacuent les larmes vers
+      le nez."
+    en: The tear gland and the small ducts that drain tears into the nose.
+  function:
+    fr: "Les larmes nettoient, nourrissent et prot\xE8gent la corn\xE9e."
+    en: Tears clean, feed and protect the cornea.
+  funFact:
+    fr: "Quand tu pleures, ton nez coule parce que les larmes s'y \xE9coulent."
+    en: When you cry, your nose runs because tears drain into it.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: larmes glande lacrymale

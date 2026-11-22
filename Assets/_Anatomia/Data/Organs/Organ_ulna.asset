@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_ulna
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: ulna
+  displayName:
+    fr: Ulna (cubitus)
+    en: Ulna
+  latinName: Ulna
+  system: 0
+  layer: 0
+  color: {r: 0.8901961, g: 0.827451, b: 0.6901961, a: 1}
+  description:
+    fr: "Os de l'avant-bras situ\xE9 du c\xF4t\xE9 du petit doigt. Sa pointe forme
+      le coude."
+    en: The forearm bone on the little-finger side. Its tip forms the point of the
+      elbow.
+  function:
+    fr: "Il forme avec l'hum\xE9rus l'articulation du coude, qui plie le bras."
+    en: With the humerus it forms the elbow joint, which bends the arm.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: cubitus avant-bras forearm coude

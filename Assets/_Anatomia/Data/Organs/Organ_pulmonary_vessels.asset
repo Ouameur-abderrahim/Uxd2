@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_pulmonary_vessels
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: pulmonary_vessels
+  displayName:
+    fr: Vaisseaux pulmonaires
+    en: Pulmonary vessels
+  latinName: Vasa pulmonalia
+  system: 3
+  layer: 5
+  color: {r: 0.47843137, g: 0.35686275, b: 0.7882353, a: 1}
+  description:
+    fr: "Le tronc et les art\xE8res pulmonaires partent du ventricule droit ; les
+      veines pulmonaires reviennent vers l'atrium gauche."
+    en: The pulmonary trunk and arteries leave the right ventricle; the pulmonary
+      veins return to the left atrium.
+  function:
+    fr: "C'est la petite circulation : le sang va se recharger en oxyg\xE8ne dans
+      les poumons."
+    en: 'This is the pulmonary circulation: blood goes to the lungs to reload with
+      oxygen.'
+  funFact:
+    fr: "Exception : les art\xE8res pulmonaires transportent du sang pauvre en oxyg\xE8ne
+      !"
+    en: 'An exception: the pulmonary arteries carry oxygen-poor blood!'
+  breathingRole:
+    fr: 
+    en: 
+  keywords: artere pulmonaire veines pulmonaires petite circulation

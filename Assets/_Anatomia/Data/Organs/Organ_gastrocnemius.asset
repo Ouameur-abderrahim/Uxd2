@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_gastrocnemius
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: gastrocnemius
+  displayName:
+    fr: "Gastrocn\xE9mien (jumeaux)"
+    en: Gastrocnemius
+  latinName: Musculus gastrocnemius
+  system: 1
+  layer: 1
+  color: {r: 0.7882353, g: 0.35686275, b: 0.3254902, a: 1}
+  description:
+    fr: "Muscle \xE0 deux chefs qui forme le relief du mollet."
+    en: A two-headed muscle forming the bulge of the calf.
+  function:
+    fr: Il pousse la pointe du pied vers le bas, pour marcher et sauter.
+    en: It points the foot down, for walking and jumping.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: mollet jumeaux calf

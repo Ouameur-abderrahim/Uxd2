@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_prostate
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: prostate
+  displayName:
+    fr: Prostate
+    en: Prostate
+  latinName: Prostata
+  system: 7
+  layer: 7
+  color: {r: 0.7254902, g: 0.47843137, b: 0.65882355, a: 1}
+  description:
+    fr: "Glande de la taille d'une ch\xE2taigne, sous la vessie, autour de l'ur\xE8tre."
+    en: A chestnut-sized gland below the bladder, around the urethra.
+  function:
+    fr: "Elle produit une partie du liquide s\xE9minal."
+    en: It produces part of the seminal fluid.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: prostate

@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2b5ccd6e57b49c1a54ba4e983b42b5, type: 3}
+  m_Name: Quiz_Reproductive
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Education.QuizData
+  id: reproductive
+  title:
+    fr: 'Quiz : la reproduction'
+    en: 'Quiz: reproduction'
+  questions:
+  - type: 0
+    prompt:
+      fr: "Quelle p\xE9riode de la vie d\xE9clenche le fonctionnement du syst\xE8me
+        reproducteur ?"
+      en: Which period of life switches on the reproductive system?
+    options:
+    - fr: "La pubert\xE9"
+      en: Puberty
+    - fr: La naissance
+      en: Birth
+    - fr: La petite enfance
+      en: Early childhood
+    - fr: La vieillesse
+      en: Old age
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "\xC0 la pubert\xE9, des hormones mettent ce syst\xE8me en route."
+      en: At puberty, hormones switch this system on.
+  - type: 0
+    prompt:
+      fr: Chez la femme, quels organes produisent les ovules ?
+      en: In females, which organs produce egg cells?
+    options:
+    - fr: Les ovaires
+      en: The ovaries
+    - fr: Les reins
+      en: The kidneys
+    - fr: La rate
+      en: The spleen
+    - fr: Le thymus
+      en: The thymus
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Les ovaires (non mod\xE9lis\xE9s dans cette version)."
+      en: The ovaries (not modelled in this version).
+  - type: 0
+    prompt:
+      fr: "Comment s'appellent les messagers chimiques qui d\xE9clenchent la pubert\xE9
+        ?"
+      en: What are the chemical messengers that trigger puberty called?
+    options:
+    - fr: Les hormones
+      en: Hormones
+    - fr: Les vitamines
+      en: Vitamins
+    - fr: Les globules rouges
+      en: Red blood cells
+    - fr: Les enzymes digestives
+      en: Digestive enzymes
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: Les hormones voyagent dans le sang et agissent sur tout le corps.
+      en: Hormones travel in the blood and act on the whole body.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Prostate \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Prostate" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: d80a5d08092fc4d778376ab002fbbc7d, type: 2}
+    explanation:
+      fr: La prostate est sous la vessie.
+      en: The prostate is below the bladder.

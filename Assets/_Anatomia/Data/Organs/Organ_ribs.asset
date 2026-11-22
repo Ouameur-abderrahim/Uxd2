@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_ribs
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: ribs
+  displayName:
+    fr: "C\xF4tes"
+    en: Ribs
+  latinName: Costae
+  system: 0
+  layer: 0
+  color: {r: 0.93, g: 0.9, b: 0.82, a: 1}
+  description:
+    fr: "Tu as 12 paires de c\xF4tes. Les 7 premi\xE8res sont les \xAB vraies c\xF4tes
+      \xBB, reli\xE9es directement au sternum ; les 8e, 9e et 10e sont les \xAB fausses
+      c\xF4tes \xBB ; les 11e et 12e sont \xAB flottantes \xBB."
+    en: You have 12 pairs of ribs. The first 7 are "true ribs", joined directly to
+      the sternum; the 8th, 9th and 10th are "false ribs"; the 11th and 12th are
+      "floating ribs".
+  function:
+    fr: "Elles forment la cage thoracique qui prot\xE8ge le c\u0153ur et les poumons.
+      Gr\xE2ce aux muscles intercostaux, elles se soul\xE8vent quand tu inspires."
+    en: They form the rib cage that protects the heart and lungs. Thanks to the intercostal
+      muscles, they lift up when you breathe in.
+  funFact:
+    fr: "Tes c\xF4tes bougent plus de 20 000 fois par jour, \xE0 chaque respiration
+      !"
+    en: Your ribs move more than 20,000 times a day, with every breath!
+  breathingRole:
+    fr: "Elles pivotent sur la colonne et se soul\xE8vent, comme l'anse d'un seau."
+    en: They pivot on the spine and lift up, like the handle of a bucket.
+  keywords: 

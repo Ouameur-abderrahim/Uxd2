@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_trachea
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: trachea
+  displayName:
+    fr: "Trach\xE9e"
+    en: Trachea
+  latinName: Trachea
+  system: 2
+  layer: 2
+  color: {r: 0.56, g: 0.8, b: 0.95, a: 1}
+  description:
+    fr: "La trach\xE9e est un tube d'environ 12 cm de long et 2 cm de large, plac\xE9
+      devant l'\u0153sophage. Elle est renforc\xE9e par 16 \xE0 20 anneaux de cartilage
+      en forme de C."
+    en: The trachea (windpipe) is a tube about 12 cm long and 2 cm wide, in front
+      of the oesophagus. It is reinforced by 16 to 20 C-shaped rings of cartilage.
+  function:
+    fr: "Elle conduit l'air du larynx jusqu'aux bronches. Ses anneaux l'emp\xEAchent
+      de s'aplatir, et ses cils recouverts de mucus pi\xE8gent les poussi\xE8res
+      et les microbes."
+    en: It carries air from the larynx down to the bronchi. Its rings stop it from
+      collapsing, and its mucus-covered cilia trap dust and germs.
+  funFact:
+    fr: "Quand tu tousses, l'air peut sortir de ta trach\xE9e \xE0 pr\xE8s de 100
+      km/h !"
+    en: When you cough, air can rush out of your trachea at nearly 100 km/h!
+  breathingRole:
+    fr: "L'air y passe dans les deux sens \xE0 chaque respiration."
+    en: Air flows through it both ways with every breath.

@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab2b5ccd6e57b49c1a54ba4e983b42b5, type: 3}
+  m_Name: Quiz_Cardiovascular
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Education.QuizData
+  id: cardiovascular
+  title:
+    fr: "Quiz : le c\u0153ur et les vaisseaux"
+    en: 'Quiz: heart and vessels'
+  questions:
+  - type: 0
+    prompt:
+      fr: "Combien de cavit\xE9s poss\xE8de le c\u0153ur ?"
+      en: How many chambers does the heart have?
+    options:
+    - fr: 2
+      en: 2
+    - fr: 3
+      en: 3
+    - fr: 4
+      en: 4
+    - fr: 6
+      en: 6
+    correctIndex: 2
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: Deux atriums et deux ventricules.
+      en: Two atria and two ventricles.
+  - type: 0
+    prompt:
+      fr: "Quel vaisseau transporte le sang du c\u0153ur vers le corps ?"
+      en: Which vessel carries blood from the heart to the body?
+    options:
+    - fr: La veine cave
+      en: The vena cava
+    - fr: L'aorte
+      en: The aorta
+    - fr: La veine jugulaire
+      en: The jugular vein
+    - fr: "La trach\xE9e"
+      en: The trachea
+    correctIndex: 1
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: L'aorte part du ventricule gauche.
+      en: The aorta leaves the left ventricle.
+  - type: 0
+    prompt:
+      fr: "\xC0 quoi servent les valves du c\u0153ur ?"
+      en: What are the heart valves for?
+    options:
+    - fr: "\xC0 emp\xEAcher le sang de reculer"
+      en: To stop blood flowing backwards
+    - fr: "\xC0 fabriquer le sang"
+      en: To make blood
+    - fr: "\xC0 respirer"
+      en: To breathe
+    - fr: "\xC0 nettoyer le sang"
+      en: To clean blood
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Ce sont des portes \xE0 sens unique."
+      en: They are one-way doors.
+  - type: 0
+    prompt:
+      fr: "O\xF9 le sang se recharge-t-il en oxyg\xE8ne ?"
+      en: Where does blood reload with oxygen?
+    options:
+    - fr: Dans le foie
+      en: In the liver
+    - fr: Dans les reins
+      en: In the kidneys
+    - fr: Dans les poumons
+      en: In the lungs
+    - fr: "Dans le c\u0153ur"
+      en: In the heart
+    correctIndex: 2
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Dans les alv\xE9oles des poumons."
+      en: In the alveoli of the lungs.
+  - type: 0
+    prompt:
+      fr: "O\xF9 peut-on facilement sentir son pouls ?"
+      en: Where can you easily feel your pulse?
+    options:
+    - fr: "Sur le c\xF4t\xE9 du cou"
+      en: On the side of the neck
+    - fr: Sur le genou
+      en: On the knee
+    - fr: Sur le front
+      en: On the forehead
+    - fr: Sur l'ongle
+      en: On a nail
+    correctIndex: 0
+    targetOrgan: {fileID: 0}
+    explanation:
+      fr: "Sur l'art\xE8re carotide (ou au poignet)."
+      en: On the carotid artery (or at the wrist).
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB C\u0153ur \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Heart" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: d6f2bdf8b32d048ed8e848fceb8322f9, type: 2}
+    explanation:
+      fr: "Le c\u0153ur est au centre du thorax, l\xE9g\xE8rement \xE0 gauche."
+      en: The heart is in the middle of the chest, slightly to the left.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Aorte \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Aorta" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 73ba53f2231354974981875950041b52, type: 2}
+    explanation:
+      fr: "L'aorte sort du c\u0153ur et forme une crosse."
+      en: The aorta leaves the heart and forms an arch.
+  - type: 1
+    prompt:
+      fr: "D\xE9fi : touche \xAB Art\xE8res carotides \xBB sur le mod\xE8le."
+      en: 'Challenge: tap "Carotid arteries" on the model.'
+    options: []
+    correctIndex: 0
+    targetOrgan: {fileID: 11400000, guid: 934048f7f80c5421c8e38f478a496f39, type: 2}
+    explanation:
+      fr: Les carotides montent dans le cou.
+      en: The carotids rise in the neck.

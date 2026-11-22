@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 623792762ef7449b3b415d0cff21d1e2, type: 3}
+  m_Name: System_Lymphatic
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomySystemData
+  id: 9
+  displayName:
+    fr: "Syst\xE8me lymphatique et immunitaire"
+    en: Lymphatic and immune system
+  description:
+    fr: "Ganglions, rate, thymus et amygdales forment le r\xE9seau de d\xE9fense
+      du corps contre les microbes et drainent la lymphe."
+    en: Lymph nodes, spleen, thymus and tonsils form the body's defence network against
+      germs and drain the lymph.
+  accentColor: {r: 0.48235294, g: 0.6901961, b: 0.29803923, a: 1}
+  icon: shield
+  available: 1
+  hasDetailedModule: 0
+  defaultLayer: 7
+  organs:
+  - {fileID: 11400000, guid: 84f11fc68eeb0411ca9b4bab36817bc4, type: 2}
+  - {fileID: 11400000, guid: 8829573df12594ff3a8804b7ac2242b5, type: 2}
+  - {fileID: 11400000, guid: 34face3b7d0c24fbdaa034b90ebb0cc8, type: 2}
+  - {fileID: 11400000, guid: c044a0bf5127743658551c8631752c9a, type: 2}
+  learningCards:
+  - title:
+      fr: "L'arm\xE9e du corps"
+      en: The body's army
+    body:
+      fr: "Ton syst\xE8me immunitaire reconna\xEEt et combat les microbes chaque
+        jour."
+      en: Your immune system recognises and fights germs every day.
+    organ: {fileID: 0}
+  - title:
+      fr: 1. Les ganglions
+      en: 1. Lymph nodes
+    body:
+      fr: "Des postes de contr\xF4le le long du r\xE9seau lymphatique."
+      en: Checkpoints along the lymph network.
+    organ: {fileID: 11400000, guid: 84f11fc68eeb0411ca9b4bab36817bc4, type: 2}
+  - title:
+      fr: 2. La rate
+      en: 2. The spleen
+    body:
+      fr: "Un filtre g\xE9ant pour le sang."
+      en: A giant filter for the blood.
+    organ: {fileID: 11400000, guid: 8829573df12594ff3a8804b7ac2242b5, type: 2}
+  - title:
+      fr: 3. Le thymus
+      en: 3. The thymus
+    body:
+      fr: "L'\xE9cole des lymphocytes T."
+      en: The school of T lymphocytes.
+    organ: {fileID: 11400000, guid: 34face3b7d0c24fbdaa034b90ebb0cc8, type: 2}
+  quiz: {fileID: 11400000, guid: b7662f328922140f3bc887abe88a1686, type: 2}

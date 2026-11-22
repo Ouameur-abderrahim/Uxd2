@@ -1,0 +1,92 @@
+{
+ "note": "Simplified educational visualisations. Timing and motion are anatomically plausible but NOT medically validated.",
+ "modules": [
+  {"id": "breathing", "icon": "lungs", "cycleSeconds": 4.3, "systems": ["respiratory", "skeletal"], "focus": "lung_right",
+   "title": {"fr": "Respiration", "en": "Breathing"},
+   "description": {"fr": "Le diaphragme descend et les côtes se soulèvent : les poumons se remplissent d'air.", "en": "The diaphragm moves down and the ribs lift: the lungs fill with air."},
+   "tracks": [{"effect": "Breathing", "amount": 0.6}],
+   "steps": [
+    {"time": 0.0, "title": {"fr": "Inspiration", "en": "Breathing in"}, "text": {"fr": "Le diaphragme se contracte et descend ; les muscles intercostaux soulèvent les côtes. Le thorax s'agrandit et l'air entre.", "en": "The diaphragm contracts and moves down; the intercostal muscles lift the ribs. The chest grows and air flows in."}},
+    {"time": 0.4, "title": {"fr": "Expiration", "en": "Breathing out"}, "text": {"fr": "Les muscles se relâchent, le thorax reprend sa taille et l'air ressort.", "en": "The muscles relax, the chest returns to its size and air flows out."}}]},
+  {"id": "heartbeat", "icon": "heart", "cycleSeconds": 0.8, "systems": ["cardiovascular"], "focus": "heart",
+   "title": {"fr": "Battement du cœur", "en": "Heartbeat"},
+   "description": {"fr": "Un cycle cardiaque dure environ 0,8 seconde au repos (75 battements par minute).", "en": "One cardiac cycle lasts about 0.8 seconds at rest (75 beats per minute)."},
+   "tracks": [
+    {"effect": "Pulse", "targets": ["heart:RA", "heart:LA"], "phase": 0.0, "duty": 0.14, "amount": 0.07, "color": "#FF6B6B"},
+    {"effect": "Pulse", "targets": ["heart:RV", "heart:LV"], "phase": 0.15, "duty": 0.35, "amount": 0.09, "color": "#FF3B4E"},
+    {"effect": "HighlightWave", "targets": ["heart_valves"], "phase": 0.5, "duty": 0.08, "amount": 0.8, "color": "#FFFFFF"}],
+   "steps": [
+    {"time": 0.0, "title": {"fr": "1. Systole auriculaire", "en": "1. Atrial systole"}, "text": {"fr": "Les atriums se contractent et poussent le sang dans les ventricules.", "en": "The atria contract and push blood into the ventricles."}},
+    {"time": 0.15, "title": {"fr": "2. Systole ventriculaire", "en": "2. Ventricular systole"}, "text": {"fr": "Les ventricules se contractent : le sang part dans l'aorte et l'artère pulmonaire. Les valves se ferment derrière lui.", "en": "The ventricles contract: blood leaves through the aorta and pulmonary artery. The valves close behind it."}},
+    {"time": 0.5, "title": {"fr": "3. Diastole", "en": "3. Diastole"}, "text": {"fr": "Le cœur se relâche et se remplit à nouveau de sang.", "en": "The heart relaxes and fills with blood again."}}]},
+  {"id": "circulation", "icon": "pulse", "cycleSeconds": 6.0, "systems": ["cardiovascular"],
+   "title": {"fr": "Circulation sanguine", "en": "Blood circulation"},
+   "description": {"fr": "Deux circuits : la grande circulation vers le corps, la petite circulation vers les poumons. Le trajet des particules est schématique.", "en": "Two circuits: the systemic circulation to the body and the pulmonary circulation to the lungs. The particle path is schematic."},
+   "tracks": [
+    {"effect": "FlowAlongPath", "targets": ["heart:LV", "aorta:C", "femoral_vessels:L"], "phase": 0.0, "duty": 0.4, "count": 6, "amount": 0.012, "color": "#E8202F"},
+    {"effect": "FlowAlongPath", "targets": ["femoral_vessels:L", "venae_cavae:C", "heart:RA"], "phase": 0.4, "duty": 0.35, "count": 6, "amount": 0.012, "color": "#2F5BE8"},
+    {"effect": "FlowAlongPath", "targets": ["heart:RV", "pulmonary_vessels:C", "heart:LA"], "phase": 0.75, "duty": 0.25, "count": 5, "amount": 0.01, "color": "#9A5BE8"},
+    {"effect": "HighlightWave", "targets": ["aorta", "carotid_arteries", "arteries", "femoral_vessels"], "phase": 0.0, "duty": 0.4, "amount": 0.7, "color": "#FF4050"},
+    {"effect": "HighlightWave", "targets": ["veins", "jugular_veins", "venae_cavae"], "phase": 0.4, "duty": 0.35, "amount": 0.7, "color": "#4070FF"},
+    {"effect": "HighlightWave", "targets": ["pulmonary_vessels"], "phase": 0.75, "duty": 0.25, "amount": 0.8, "color": "#B070FF"}],
+   "steps": [
+    {"time": 0.0, "title": {"fr": "1. Grande circulation : aller", "en": "1. Systemic circulation: out"}, "text": {"fr": "Le ventricule gauche envoie le sang riche en oxygène dans l'aorte puis dans les artères.", "en": "The left ventricle sends oxygen-rich blood into the aorta and then the arteries."}},
+    {"time": 0.4, "title": {"fr": "2. Retour veineux", "en": "2. Venous return"}, "text": {"fr": "Le sang, appauvri en oxygène, revient par les veines et les veines caves vers l'atrium droit.", "en": "Oxygen-poor blood returns through the veins and venae cavae to the right atrium."}},
+    {"time": 0.75, "title": {"fr": "3. Petite circulation", "en": "3. Pulmonary circulation"}, "text": {"fr": "Le ventricule droit envoie le sang aux poumons, où il se recharge en oxygène, puis il revient à l'atrium gauche.", "en": "The right ventricle sends blood to the lungs, where it reloads with oxygen, then it returns to the left atrium."}}]},
+  {"id": "digestion", "icon": "stomach", "cycleSeconds": 12.0, "systems": ["digestive"],
+   "title": {"fr": "Digestion", "en": "Digestion"},
+   "description": {"fr": "Le trajet d'une bouchée, très accéléré : en réalité il dure de 24 à 72 heures.", "en": "The journey of a mouthful, greatly sped up: in reality it takes 24 to 72 hours."},
+   "tracks": [
+    {"effect": "FlowAlongPath", "targets": ["mouth:C", "pharynx:C", "oesophagus:C", "stomach:C", "small_intestine:C", "large_intestine:C"], "phase": 0.0, "duty": 1.0, "count": 1, "amount": 0.022, "color": "#8A5A2B"},
+    {"effect": "HighlightWave", "targets": ["mouth", "pharynx", "oesophagus", "stomach", "small_intestine", "large_intestine"], "phase": 0.0, "duty": 1.0, "amount": 0.8, "color": "#FFB347"},
+    {"effect": "Pulse", "targets": ["stomach"], "phase": 0.35, "duty": 0.2, "amount": 0.05, "color": "#FFB347"}],
+   "steps": [
+    {"time": 0.0, "title": {"fr": "1. Bouche", "en": "1. Mouth"}, "text": {"fr": "Les dents broient, la salive humidifie et commence la digestion.", "en": "Teeth grind, saliva moistens and starts digestion."}},
+    {"time": 0.15, "title": {"fr": "2. Œsophage", "en": "2. Oesophagus"}, "text": {"fr": "Le péristaltisme pousse la bouchée vers l'estomac.", "en": "Peristalsis pushes the mouthful down to the stomach."}},
+    {"time": 0.35, "title": {"fr": "3. Estomac", "en": "3. Stomach"}, "text": {"fr": "Brassage avec le suc gastrique acide.", "en": "Churning with acidic gastric juice."}},
+    {"time": 0.55, "title": {"fr": "4. Intestin grêle", "en": "4. Small intestine"}, "text": {"fr": "Bile et sucs du pancréas terminent la digestion ; les nutriments passent dans le sang.", "en": "Bile and pancreatic juices finish digestion; nutrients pass into the blood."}},
+    {"time": 0.8, "title": {"fr": "5. Gros intestin", "en": "5. Large intestine"}, "text": {"fr": "L'eau est récupérée, les déchets forment les selles.", "en": "Water is recovered and waste forms stools."}}]},
+  {"id": "joint_movement", "icon": "bone", "cycleSeconds": 4.0, "systems": ["skeletal"],
+   "title": {"fr": "Mouvements articulaires", "en": "Joint movements"},
+   "description": {"fr": "Flexion du coude gauche et du genou droit : les os tournent autour de l'articulation.", "en": "Bending of the left elbow and right knee: the bones turn around the joint."},
+   "tracks": [
+    {"effect": "JointRotation", "targets": ["radius:L", "ulna:L", "hand_bones:L"], "pivot": "humerus:L", "pivotEnd": "bottom", "axis": [1, 0, 0], "amount": -110, "phase": 0.0, "duty": 1.0, "color": "#FFD27A"},
+    {"effect": "JointRotation", "targets": ["tibia:R", "fibula:R", "foot_bones:R"], "pivot": "femur:R", "pivotEnd": "bottom", "axis": [1, 0, 0], "amount": 95, "phase": 0.0, "duty": 1.0, "color": "#FFD27A"}],
+   "steps": [
+    {"time": 0.0, "title": {"fr": "Flexion", "en": "Flexion"}, "text": {"fr": "Le coude et le genou sont des articulations « en charnière » : elles bougent surtout dans un seul plan.", "en": "The elbow and knee are hinge joints: they mostly move in a single plane."}},
+    {"time": 0.5, "title": {"fr": "Extension", "en": "Extension"}, "text": {"fr": "Les os reviennent en ligne droite. Les ligaments empêchent l'articulation d'aller trop loin.", "en": "The bones straighten again. Ligaments stop the joint from going too far."}}]},
+  {"id": "muscle_contraction", "icon": "muscle", "cycleSeconds": 4.0, "systems": ["skeletal"], "showOrgans": ["biceps_brachii", "triceps_brachii"], "focus": "biceps_brachii",
+   "title": {"fr": "Contraction musculaire", "en": "Muscle contraction"},
+   "description": {"fr": "Le biceps et le triceps travaillent en équipe : quand l'un se contracte, l'autre se relâche.", "en": "The biceps and triceps work as a team: when one contracts, the other relaxes."},
+   "tracks": [
+    {"effect": "JointRotation", "targets": ["radius:L", "ulna:L", "hand_bones:L"], "pivot": "humerus:L", "pivotEnd": "bottom", "axis": [1, 0, 0], "amount": -110, "phase": 0.0, "duty": 1.0, "color": "#FFD27A"},
+    {"effect": "Contract", "targets": ["biceps_brachii:L"], "phase": 0.0, "duty": 1.0, "amount": 0.18, "color": "#FF5A4E"},
+    {"effect": "HighlightWave", "targets": ["triceps_brachii"], "phase": 0.5, "duty": 0.5, "amount": 0.8, "color": "#FF5A4E"}],
+   "steps": [
+    {"time": 0.0, "title": {"fr": "Le biceps se contracte", "en": "The biceps contracts"}, "text": {"fr": "Il raccourcit et gonfle, tire sur l'avant-bras et plie le coude.", "en": "It shortens and bulges, pulls on the forearm and bends the elbow."}},
+    {"time": 0.5, "title": {"fr": "Le triceps se contracte", "en": "The triceps contracts"}, "text": {"fr": "Le biceps se relâche, le triceps tire et tend le coude.", "en": "The biceps relaxes, the triceps pulls and straightens the elbow."}}]},
+  {"id": "nerve_signal", "icon": "nerve", "cycleSeconds": 3.0, "systems": ["nervous"],
+   "title": {"fr": "Influx nerveux", "en": "Nerve signal"},
+   "description": {"fr": "Un ordre de mouvement part du cerveau droit et commande la jambe gauche (les voies se croisent). Vitesse très ralentie.", "en": "A movement command leaves the right side of the brain and controls the left leg (pathways cross over). Greatly slowed down."},
+   "tracks": [
+    {"effect": "FlowAlongPath", "targets": ["cerebrum:R", "brainstem:R", "spinal_cord:C", "sciatic_nerve:L", "nerves_lower_limb:L"], "phase": 0.0, "duty": 0.8, "count": 3, "amount": 0.012, "color": "#FFE14D"},
+    {"effect": "HighlightWave", "targets": ["cerebrum", "brainstem", "spinal_cord", "sciatic_nerve", "nerves_lower_limb"], "phase": 0.0, "duty": 0.8, "amount": 0.9, "color": "#FFE14D"}],
+   "steps": [
+    {"time": 0.0, "title": {"fr": "1. Le cortex moteur", "en": "1. The motor cortex"}, "text": {"fr": "Des neurones du cerveau décident du mouvement.", "en": "Neurons in the cerebrum decide on the movement."}},
+    {"time": 0.25, "title": {"fr": "2. La moelle épinière", "en": "2. The spinal cord"}, "text": {"fr": "Le message descend dans la moelle, après avoir changé de côté dans le tronc cérébral.", "en": "The message travels down the spinal cord, after crossing sides in the brainstem."}},
+    {"time": 0.55, "title": {"fr": "3. Le nerf", "en": "3. The nerve"}, "text": {"fr": "Le nerf sciatique transmet l'ordre jusqu'aux muscles de la jambe.", "en": "The sciatic nerve carries the command to the leg muscles."}}]},
+  {"id": "kidney_filtration", "icon": "kidney", "cycleSeconds": 6.0, "systems": ["urinary"], "showOrgans": ["aorta", "venae_cavae"], "focus": "kidneys",
+   "title": {"fr": "Filtration rénale", "en": "Kidney filtration"},
+   "description": {"fr": "Le sang arrive aux reins par l'aorte ; l'urine fabriquée descend vers la vessie.", "en": "Blood reaches the kidneys from the aorta; the urine they make flows down to the bladder."},
+   "tracks": [
+    {"effect": "FlowAlongPath", "targets": ["aorta:C", "kidneys:L"], "phase": 0.0, "duty": 0.3, "count": 4, "amount": 0.01, "color": "#E8202F"},
+    {"effect": "FlowAlongPath", "targets": ["aorta:C", "kidneys:R"], "phase": 0.0, "duty": 0.3, "count": 4, "amount": 0.01, "color": "#E8202F"},
+    {"effect": "Pulse", "targets": ["kidneys"], "phase": 0.3, "duty": 0.2, "amount": 0.04, "color": "#FFD34D"},
+    {"effect": "FlowAlongPath", "targets": ["kidneys:L", "ureters:L", "bladder:C"], "phase": 0.5, "duty": 0.5, "count": 4, "amount": 0.008, "color": "#FFD34D"},
+    {"effect": "FlowAlongPath", "targets": ["kidneys:R", "ureters:R", "bladder:C"], "phase": 0.5, "duty": 0.5, "count": 4, "amount": 0.008, "color": "#FFD34D"}],
+   "steps": [
+    {"time": 0.0, "title": {"fr": "1. Arrivée du sang", "en": "1. Blood arrives"}, "text": {"fr": "Les artères rénales amènent le sang de l'aorte jusqu'aux reins.", "en": "The renal arteries bring blood from the aorta to the kidneys."}},
+    {"time": 0.3, "title": {"fr": "2. Filtration", "en": "2. Filtration"}, "text": {"fr": "Des millions de néphrons filtrent le sang et gardent ce qui est utile.", "en": "Millions of nephrons filter the blood and keep what is useful."}},
+    {"time": 0.5, "title": {"fr": "3. L'urine", "en": "3. Urine"}, "text": {"fr": "Les déchets et l'eau en trop forment l'urine, qui descend par les uretères jusqu'à la vessie.", "en": "Waste and excess water form urine, which flows down the ureters to the bladder."}}]}
+ ]
+}

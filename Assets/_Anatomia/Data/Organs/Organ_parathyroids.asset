@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_parathyroids
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: parathyroids
+  displayName:
+    fr: "Parathyro\xEFdes"
+    en: Parathyroid glands
+  latinName: Glandulae parathyroideae
+  system: 8
+  layer: 7
+  color: {r: 0.24313726, g: 0.61960787, b: 0.41568628, a: 1}
+  description:
+    fr: "Quatre minuscules glandes \xE0 l'arri\xE8re de la thyro\xEFde."
+    en: Four tiny glands behind the thyroid.
+  function:
+    fr: "Elles r\xE8glent le calcium dans le sang, important pour les os et les muscles."
+    en: They control blood calcium, which matters for bones and muscles.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: parathyroide calcium

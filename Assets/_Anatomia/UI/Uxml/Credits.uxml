@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="credits" class="screen screen--dark">
+        <ui:VisualElement class="topbar topbar--dark">
+            <ui:Button name="btn-back" class="icon-button btn--glass"><Anatomia.UI.IconElement icon="back" /></ui:Button>
+            <ui:Label text="#credits.title" class="topbar__title" />
+        </ui:VisualElement>
+        <ui:ScrollView class="fill" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+            <ui:VisualElement class="credits">
+                <ui:VisualElement class="credits__body">
+                    <ui:Label text="#credits.body" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

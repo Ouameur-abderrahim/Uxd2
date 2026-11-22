@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_pelvis
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: pelvis
+  displayName:
+    fr: Bassin
+    en: Pelvis
+  latinName: Pelvis
+  system: 0
+  layer: 0
+  color: {r: 0.8901961, g: 0.827451, b: 0.6901961, a: 1}
+  description:
+    fr: "Le bassin est form\xE9 des deux os coxaux, du sacrum et du coccyx."
+    en: The pelvis is made of the two hip bones, the sacrum and the coccyx.
+  function:
+    fr: "Il porte le poids du haut du corps, relie la colonne aux jambes et prot\xE8ge
+      les organes du bas-ventre."
+    en: It carries the weight of the upper body, links the spine to the legs and
+      protects the lower abdominal organs.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: os coxal hanche sacrum coccyx hip

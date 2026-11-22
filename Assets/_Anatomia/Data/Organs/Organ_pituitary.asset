@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_pituitary
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: pituitary
+  displayName:
+    fr: Hypophyse
+    en: Pituitary gland
+  latinName: Hypophysis
+  system: 8
+  layer: 7
+  color: {r: 0.36078432, g: 0.7529412, b: 0.5411765, a: 1}
+  description:
+    fr: Glande de la taille d'un petit pois, sous le cerveau.
+    en: A pea-sized gland under the brain.
+  function:
+    fr: "C'est la \xAB chef d'orchestre \xBB des glandes : elle produit l'hormone
+      de croissance et commande d'autres glandes."
+    en: 'It is the "conductor" of the glands: it makes growth hormone and controls
+      other glands.'
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: hypophyse hormone croissance

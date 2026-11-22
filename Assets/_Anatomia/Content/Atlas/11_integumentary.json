@@ -1,0 +1,44 @@
+{
+ "system": "integumentary", "order": 11, "icon": "hand", "color": "#E3A982", "defaultLayer": "Skin",
+ "name": {"fr": "Système tégumentaire (peau)", "en": "Integumentary system (skin)"},
+ "description": {"fr": "La peau, les cheveux, les poils et les ongles recouvrent et protègent le corps. Dans l'atlas, la peau est découpée en régions.", "en": "The skin, hair and nails cover and protect the body. In the atlas the skin is divided into regions."},
+ "organs": [
+  {"id": "skin_head", "name": {"fr": "Peau de la tête", "en": "Skin of the head"}, "latin": "Cutis capitis", "color": "#E8B593", "kw": "peau visage cuir chevelu",
+   "desc": {"fr": "Peau du visage et du cuir chevelu.", "en": "Skin of the face and scalp."}, "func": {"fr": "Elle protège, ressent le toucher et exprime les émotions avec les muscles du visage.", "en": "It protects, senses touch and shows emotions with the facial muscles."}},
+  {"id": "skin_neck", "name": {"fr": "Peau du cou", "en": "Skin of the neck"}, "latin": "Cutis colli", "color": "#E8B593", "kw": "peau cou",
+   "desc": {"fr": "Peau fine et mobile du cou.", "en": "Thin, mobile skin of the neck."}, "func": {"fr": "Elle permet à la tête de bouger librement.", "en": "It lets the head move freely."}},
+  {"id": "skin_trunk", "name": {"fr": "Peau du tronc", "en": "Skin of the trunk"}, "latin": "Cutis trunci", "color": "#E8B593", "kw": "peau thorax ventre dos",
+   "desc": {"fr": "Peau du thorax, du ventre, du dos et du bassin.", "en": "Skin of the chest, belly, back and pelvis."},
+   "func": {"fr": "C'est une barrière contre les microbes ; elle règle la température par la transpiration.", "en": "It is a barrier against germs; it controls temperature by sweating."},
+   "fact": {"fr": "La peau est le plus grand organe du corps : environ 2 m² chez l'adulte.", "en": "Skin is the largest organ of the body: about 2 m² in an adult."}},
+  {"id": "skin_upper_limb", "name": {"fr": "Peau du membre supérieur", "en": "Skin of the upper limb"}, "latin": "Cutis membri superioris", "color": "#E8B593", "kw": "peau bras main empreintes",
+   "desc": {"fr": "Peau du bras, de l'avant-bras et de la main.", "en": "Skin of the arm, forearm and hand."},
+   "func": {"fr": "Le bout des doigts est très riche en capteurs du toucher.", "en": "The fingertips are packed with touch sensors."},
+   "fact": {"fr": "Tes empreintes digitales sont uniques, même entre vrais jumeaux.", "en": "Your fingerprints are unique, even between identical twins."}},
+  {"id": "skin_lower_limb", "name": {"fr": "Peau du membre inférieur", "en": "Skin of the lower limb"}, "latin": "Cutis membri inferioris", "color": "#E8B593", "kw": "peau jambe pied",
+   "desc": {"fr": "Peau de la cuisse, de la jambe et du pied.", "en": "Skin of the thigh, leg and foot."}, "func": {"fr": "Sous le pied, elle est épaisse pour résister à la marche.", "en": "Under the foot it is thick to withstand walking."}},
+  {"id": "hair", "name": {"fr": "Cheveux et poils", "en": "Hair"}, "latin": "Pili", "color": "#4A3527", "kw": "cheveux sourcils poils",
+   "desc": {"fr": "Les cheveux et les sourcils sont faits de kératine, comme les ongles.", "en": "Head hair and eyebrows are made of keratin, like nails."},
+   "func": {"fr": "Ils protègent du soleil et du froid ; les sourcils empêchent la sueur de couler dans les yeux.", "en": "They protect from sun and cold; eyebrows stop sweat running into the eyes."},
+   "fact": {"fr": "Un cheveu pousse d'environ 1 cm par mois.", "en": "A hair grows about 1 cm a month."}},
+  {"id": "nails", "name": {"fr": "Ongles", "en": "Nails"}, "latin": "Ungues", "color": "#F3D9CF", "kw": "ongle",
+   "desc": {"fr": "Plaques de kératine au bout des doigts et des orteils.", "en": "Keratin plates at the tips of fingers and toes."},
+   "func": {"fr": "Ils protègent le bout des doigts et aident à saisir les petits objets.", "en": "They protect fingertips and help pick up small objects."}}
+ ],
+ "tour": [
+  {"title": {"fr": "Ton enveloppe", "en": "Your covering"}, "body": {"fr": "La peau se renouvelle sans cesse : tu perds des milliers de cellules mortes chaque minute.", "en": "Skin constantly renews itself: you shed thousands of dead cells every minute."}},
+  {"organ": "skin_trunk", "title": {"fr": "1. La peau", "en": "1. The skin"}, "body": {"fr": "Barrière, thermostat et capteur du toucher.", "en": "Barrier, thermostat and touch sensor."}},
+  {"organ": "hair", "title": {"fr": "2. Les cheveux", "en": "2. Hair"}, "body": {"fr": "De la kératine qui pousse depuis un follicule.", "en": "Keratin growing out of a follicle."}},
+  {"organ": "nails", "title": {"fr": "3. Les ongles", "en": "3. Nails"}, "body": {"fr": "Des boucliers au bout des doigts.", "en": "Shields at the fingertips."}}
+ ],
+ "quiz": {
+  "title": {"fr": "Quiz : la peau", "en": "Quiz: the skin"},
+  "questions": [
+   {"type": "mcq", "prompt": {"fr": "Quel est le plus grand organe du corps ?", "en": "Which is the largest organ of the body?"}, "options": [{"fr": "La peau", "en": "The skin"}, {"fr": "Le foie", "en": "The liver"}, {"fr": "Les poumons", "en": "The lungs"}, {"fr": "Le cerveau", "en": "The brain"}], "correct": 0, "explanation": {"fr": "La peau couvre environ 2 m².", "en": "Skin covers about 2 m²."}},
+   {"type": "mcq", "prompt": {"fr": "De quoi sont faits les ongles et les cheveux ?", "en": "What are nails and hair made of?"}, "options": [{"fr": "De kératine", "en": "Keratin"}, {"fr": "D'os", "en": "Bone"}, {"fr": "De muscle", "en": "Muscle"}, {"fr": "De cartilage", "en": "Cartilage"}], "correct": 0, "explanation": {"fr": "La kératine est une protéine solide.", "en": "Keratin is a tough protein."}},
+   {"type": "mcq", "prompt": {"fr": "Comment la peau aide-t-elle à refroidir le corps ?", "en": "How does skin help cool the body?"}, "options": [{"fr": "Par la transpiration", "en": "By sweating"}, {"fr": "En changeant de couleur", "en": "By changing colour"}, {"fr": "En s'épaississant", "en": "By thickening"}, {"fr": "Elle ne le fait pas", "en": "It doesn't"}], "correct": 0, "explanation": {"fr": "La sueur qui s'évapore emporte de la chaleur.", "en": "Evaporating sweat carries heat away."}},
+   {"type": "identify", "organ": "hair", "explanation": {"fr": "Les cheveux couvrent le haut de la tête.", "en": "Hair covers the top of the head."}},
+   {"type": "identify", "organ": "nails", "explanation": {"fr": "Les ongles sont au bout des doigts et des orteils.", "en": "Nails are at the tips of the fingers and toes."}}
+  ]
+ }
+}

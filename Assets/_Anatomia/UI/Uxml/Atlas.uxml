@@ -1,0 +1,176 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="atlas" class="screen" picking-mode="Ignore">
+        <ui:VisualElement class="topbar" picking-mode="Ignore">
+            <ui:Button name="btn-back" class="icon-button"><Anatomia.UI.IconElement icon="back" /></ui:Button>
+            <ui:Label name="atlas-title" class="topbar__title" />
+            <ui:Label name="atlas-mode" class="chip" />
+            <ui:VisualElement class="spacer" picking-mode="Ignore" />
+            <ui:Button name="btn-search-open" class="icon-button icon-button--light"><Anatomia.UI.IconElement icon="search" /></ui:Button>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="banner-wrap" picking-mode="Ignore">
+            <ui:VisualElement name="tracking-banner" class="banner">
+                <Anatomia.UI.IconElement icon="info" />
+                <ui:Label name="tracking-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="explorer-panel" class="panel explorer-panel">
+            <ui:VisualElement class="explorer-panel__header">
+                <ui:Label name="explorer-title" text="#atlas.explorer" class="title-m fill" />
+                <ui:Button name="btn-explorer-close" class="icon-button icon-button--light icon-button--small"><Anatomia.UI.IconElement icon="close" /></ui:Button>
+            </ui:VisualElement>
+            <ui:Label text="#atlas.explorer_help" class="explorer-help" />
+            <ui:VisualElement name="search-box" class="search-box explorer-search">
+                <Anatomia.UI.IconElement icon="search" />
+                <ui:TextField name="search-field" class="search-field" />
+                <ui:Label name="search-placeholder" text="#atlas.search" class="search-placeholder" picking-mode="Ignore" />
+                <ui:Button name="btn-search-clear" class="search-clear"><Anatomia.UI.IconElement icon="close" /></ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement class="explorer-shortcuts">
+                <ui:Button name="btn-explorer-showall" text="#organ.show_all" class="explorer-shortcut" />
+                <ui:Button name="btn-explorer-collapse" text="#atlas.collapse" class="explorer-shortcut" />
+            </ui:VisualElement>
+            <ui:Label name="explorer-summary" class="explorer-summary" />
+            <ui:Label name="explorer-path" class="text-2 explorer-path" />
+            <ui:ScrollView name="explorer-tree" class="explorer-tree" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="organ-panel" class="panel organ-panel atlas-organ-panel">
+            <ui:VisualElement class="organ-panel__header">
+                <ui:VisualElement name="organ-dot" class="organ-dot" />
+                <ui:VisualElement class="fill">
+                    <ui:Label name="organ-name" class="organ-name" />
+                    <ui:Label name="organ-latin" class="organ-latin" />
+                    <ui:VisualElement class="organ-meta">
+                        <ui:Label name="organ-system" class="chip chip--light" />
+                        <ui:Label name="organ-part" class="chip chip--light" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Button name="btn-organ-close" class="icon-button icon-button--light icon-button--small"><Anatomia.UI.IconElement icon="close" /></ui:Button>
+            </ui:VisualElement>
+            <ui:ScrollView class="organ-body" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+                <ui:Label name="organ-desc" class="organ-desc" />
+                <ui:Label text="#organ.function" class="section-title" />
+                <ui:Label name="organ-function" class="organ-function" />
+                <ui:VisualElement name="organ-fact-box" class="fact">
+                    <Anatomia.UI.IconElement icon="sparkle" />
+                    <ui:Label name="organ-fact" />
+                </ui:VisualElement>
+            </ui:ScrollView>
+            <ui:VisualElement class="organ-actions">
+                <ui:Button name="btn-isolate" class="action"><Anatomia.UI.IconElement icon="isolate" /><ui:Label text="#organ.isolate" /></ui:Button>
+                <ui:Button name="btn-ghost" class="action"><Anatomia.UI.IconElement icon="ghost" /><ui:Label text="#organ.ghost" /></ui:Button>
+                <ui:Button name="btn-hide" class="action"><Anatomia.UI.IconElement icon="eye-off" /><ui:Label text="#organ.hide" /></ui:Button>
+                <ui:Button name="btn-focus" class="action"><Anatomia.UI.IconElement icon="focus" /><ui:Label text="#organ.focus" /></ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="views-panel" class="panel popover views-panel">
+            <ui:Label text="#atlas.views" class="section-title" />
+            <ui:VisualElement class="views-grid">
+                <ui:Button name="view-front" text="#view.front" class="view-btn" />
+                <ui:Button name="view-back" text="#view.back" class="view-btn" />
+                <ui:Button name="view-left" text="#view.left" class="view-btn" />
+                <ui:Button name="view-right" text="#view.right" class="view-btn" />
+                <ui:Button name="view-top" text="#view.top" class="view-btn" />
+                <ui:Button name="view-bottom" text="#view.bottom" class="view-btn" />
+            </ui:VisualElement>
+            <ui:Label text="#atlas.explode" class="section-title popover__gap" />
+            <ui:Slider name="explode-slider" low-value="0" high-value="1" value="0" class="slider" />
+            <ui:Label text="#atlas.layers" class="section-title popover__gap" />
+            <ui:VisualElement name="layers-list" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="anim-panel" class="panel popover anim-panel">
+            <ui:Label text="#anim.title" class="section-title" />
+            <ui:ScrollView name="anim-list" class="anim-list" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden" />
+            <ui:Label text="#anim.disclaimer" class="text-2 anim-disclaimer" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="anim-bar" class="panel anim-bar">
+            <ui:VisualElement class="anim-bar__header">
+                <ui:VisualElement class="fill">
+                    <ui:Label name="anim-title" class="overline" />
+                    <ui:Label name="anim-step-title" class="tour-title" />
+                </ui:VisualElement>
+                <ui:Button name="btn-anim-close" class="icon-button icon-button--light icon-button--small"><Anatomia.UI.IconElement icon="close" /></ui:Button>
+            </ui:VisualElement>
+            <ui:Label name="anim-step-text" class="tour-body" />
+            <ui:Slider name="anim-timeline" low-value="0" high-value="1" value="0" class="slider anim-timeline" />
+            <ui:VisualElement name="anim-steps" class="anim-steps" picking-mode="Ignore" />
+            <ui:VisualElement class="controls">
+                <ui:Button name="btn-anim-play" class="btn"><Anatomia.UI.IconElement name="anim-play-icon" icon="pause" /></ui:Button>
+                <ui:Button name="btn-anim-restart" class="btn btn--secondary"><Anatomia.UI.IconElement icon="reset" /></ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement class="speed-row">
+                <ui:Label name="anim-speed-label" />
+                <ui:Slider name="anim-speed" low-value="0.25" high-value="2" value="1" class="slider" />
+            </ui:VisualElement>
+            <ui:Label text="#anim.simplified" class="text-2 anim-disclaimer" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="webcam-panel" class="panel popover webcam-panel">
+            <ui:VisualElement class="row">
+                <ui:Label text="#webcam.title" class="section-title fill" />
+                <ui:Button name="btn-webcam-close" class="icon-button icon-button--light icon-button--small"><Anatomia.UI.IconElement icon="close" /></ui:Button>
+            </ui:VisualElement>
+            <ui:Label name="webcam-status" class="webcam-status" />
+            <ui:Label name="webcam-device" class="text-2" />
+            <ui:VisualElement class="webcam-row">
+                <ui:Button name="btn-cam-toggle" class="btn btn--small"><ui:Label name="cam-toggle-label" text="#webcam.stop" /></ui:Button>
+                <ui:Button name="btn-cam-next" class="btn btn--secondary btn--small"><Anatomia.UI.IconElement icon="camera" /><ui:Label text="#webcam.switch" /></ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement class="webcam-row">
+                <ui:Button name="btn-cam-mirror" class="btn btn--secondary btn--small"><ui:Label text="#webcam.mirror" /></ui:Button>
+                <ui:Button name="btn-place-reset" class="btn btn--secondary btn--small"><Anatomia.UI.IconElement icon="reset" /><ui:Label text="#webcam.reset_place" /></ui:Button>
+            </ui:VisualElement>
+            <ui:Label text="#body.title" class="section-title popover__gap" />
+            <ui:Button name="btn-body" class="btn btn--small body-button"><Anatomia.UI.IconElement icon="body" /><ui:Label name="body-toggle-label" text="#body.enable" /></ui:Button>
+            <ui:Label name="body-status" class="text-2" />
+            <ui:Label text="#hands.title" class="section-title popover__gap" />
+            <ui:Button name="btn-hands" class="btn btn--accent btn--small"><Anatomia.UI.IconElement icon="hand" /><ui:Label name="hands-toggle-label" text="#hands.enable" /></ui:Button>
+            <ui:Label name="hands-status" class="text-2" />
+            <ui:Label text="#webcam.help" class="text-2 webcam-help" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="tour-card" class="panel tour-card atlas-tour-card">
+            <ui:VisualElement class="tour-card__header">
+                <ui:Label name="tour-step" class="overline fill" />
+                <ui:Button name="btn-tour-close" class="icon-button icon-button--light icon-button--small"><Anatomia.UI.IconElement icon="close" /></ui:Button>
+            </ui:VisualElement>
+            <ui:Label name="tour-title" class="tour-title" />
+            <ui:Label name="tour-body" class="tour-body" />
+            <ui:VisualElement class="tour-nav">
+                <ui:Button name="btn-tour-prev" class="btn btn--secondary"><Anatomia.UI.IconElement icon="back" /><ui:Label text="#tour.prev" /></ui:Button>
+                <ui:Button name="btn-tour-next" class="btn"><ui:Label text="#tour.next" /></ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="hint-wrap atlas-hint-wrap" picking-mode="Ignore">
+            <ui:Label name="atlas-hint" class="hint" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="toast-wrap" picking-mode="Ignore">
+            <ui:Label name="toast" class="toast" picking-mode="Ignore" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="atlas-toolbar-wrap" picking-mode="Ignore">
+            <ui:ScrollView name="atlas-toolbar-scroll" mode="Horizontal" class="atlas-toolbar-scroll" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+                <ui:VisualElement name="atlas-toolbar" class="atlas-toolbar">
+                    <ui:Button name="btn-explorer" class="tool"><Anatomia.UI.IconElement icon="tree" /><ui:Label text="#tool.explorer" /></ui:Button>
+                    <ui:Button name="btn-views" class="tool"><Anatomia.UI.IconElement icon="views" /><ui:Label text="#tool.views" /></ui:Button>
+                    <ui:Button name="btn-explode" class="tool"><Anatomia.UI.IconElement icon="explode" /><ui:Label text="#tool.explode" /></ui:Button>
+                    <ui:Button name="btn-labels" class="tool"><Anatomia.UI.IconElement icon="label" /><ui:Label text="#tool.labels" /></ui:Button>
+                    <ui:Button name="btn-anim" class="tool tool--accent"><Anatomia.UI.IconElement icon="play" /><ui:Label text="#tool.animations" /></ui:Button>
+                    <ui:Button name="btn-tour" class="tool"><Anatomia.UI.IconElement icon="tour" /><ui:Label text="#tool.tour" /></ui:Button>
+                    <ui:Button name="btn-quiz" class="tool"><Anatomia.UI.IconElement icon="quiz" /><ui:Label text="#tool.quiz" /></ui:Button>
+                    <ui:Button name="btn-webcam" class="tool"><Anatomia.UI.IconElement icon="camera" /><ui:Label text="#tool.webcam" /></ui:Button>
+                    <ui:Button name="btn-reposition" class="tool"><Anatomia.UI.IconElement icon="move" /><ui:Label text="#tool.reposition" /></ui:Button>
+                    <ui:Button name="btn-reset" class="tool"><Anatomia.UI.IconElement icon="reset" /><ui:Label text="#tool.reset" /></ui:Button>
+                    <ui:Button name="btn-fullscreen" class="tool"><Anatomia.UI.IconElement icon="focus" /><ui:Label text="#tool.fullscreen" /></ui:Button>
+                </ui:VisualElement>
+            </ui:ScrollView>
+        </ui:VisualElement>
+        <ui:Button name="btn-exit-fullscreen" class="icon-button exit-fullscreen"><Anatomia.UI.IconElement icon="close" /></ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

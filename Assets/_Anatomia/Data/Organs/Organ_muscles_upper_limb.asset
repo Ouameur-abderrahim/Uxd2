@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_muscles_upper_limb
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: muscles_upper_limb
+  displayName:
+    fr: "Autres muscles du membre sup\xE9rieur"
+    en: Other muscles of the upper limb
+  latinName: Musculi membri superioris
+  system: 1
+  layer: 1
+  color: {r: 0.7607843, g: 0.3764706, b: 0.3529412, a: 1}
+  description:
+    fr: "Muscles de l'\xE9paule, de l'avant-bras et de la main non d\xE9taill\xE9s
+      s\xE9par\xE9ment."
+    en: Shoulder, forearm and hand muscles not shown separately.
+  function:
+    fr: "Ils bougent le poignet et les doigts avec pr\xE9cision."
+    en: They move the wrist and fingers precisely.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: avant-bras main epaule

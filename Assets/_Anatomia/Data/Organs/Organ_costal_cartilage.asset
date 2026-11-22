@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_costal_cartilage
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: costal_cartilage
+  displayName:
+    fr: Cartilages costaux
+    en: Costal cartilages
+  latinName: Cartilagines costales
+  system: 0
+  layer: 0
+  color: {r: 0.63, g: 0.79, b: 0.88, a: 1}
+  description:
+    fr: "Ce sont des bandes de cartilage qui prolongent l'avant des c\xF4tes et les
+      relient au sternum."
+    en: These are bands of cartilage that extend the front of the ribs and connect
+      them to the sternum.
+  function:
+    fr: "Souples, ils permettent \xE0 la cage thoracique de s'agrandir quand tu respires,
+      tout en restant solide."
+    en: Being flexible, they let the rib cage expand when you breathe while keeping
+      it strong.
+  funFact:
+    fr: "Avec l'\xE2ge, les cartilages costaux durcissent peu \xE0 peu : la cage
+      thoracique devient moins souple."
+    en: With age, costal cartilages slowly harden, so the rib cage becomes less flexible.
+  breathingRole:
+    fr: "Ils se plient l\xE9g\xE8rement pour suivre les c\xF4tes."
+    en: They bend slightly to follow the ribs.
+  keywords: 

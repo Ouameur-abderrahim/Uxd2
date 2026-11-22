@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_adrenal_glands
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: adrenal_glands
+  displayName:
+    fr: "Glandes surr\xE9nales"
+    en: Adrenal glands
+  latinName: Glandulae suprarenales
+  system: 8
+  layer: 7
+  color: {r: 0.36078432, g: 0.7529412, b: 0.5411765, a: 1}
+  description:
+    fr: "Deux petites glandes pos\xE9es sur les reins."
+    en: Two small glands sitting on top of the kidneys.
+  function:
+    fr: "Elles produisent l'adr\xE9naline (r\xE9action rapide au danger) et le cortisol."
+    en: They produce adrenaline (fast reaction to danger) and cortisol.
+  funFact:
+    fr: "L'adr\xE9naline fait battre ton c\u0153ur plus vite en une fraction de seconde."
+    en: Adrenaline makes your heart beat faster in a split second.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: surrenale adrenaline stress cortisol

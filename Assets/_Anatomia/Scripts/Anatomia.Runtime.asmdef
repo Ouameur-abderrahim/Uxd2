@@ -1,0 +1,18 @@
+{
+  "name": "Anatomia.Runtime",
+  "rootNamespace": "Anatomia",
+  "references": [
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARSubsystems",
+    "Unity.XR.CoreUtils",
+    "Unity.InputSystem",
+    "Unity.XR.Management",
+    "Unity.InferenceEngine",
+    "Unity.XR.OpenXR"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

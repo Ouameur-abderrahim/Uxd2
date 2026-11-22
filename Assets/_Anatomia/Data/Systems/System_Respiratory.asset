@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 623792762ef7449b3b415d0cff21d1e2, type: 3}
+  m_Name: System_Respiratory
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.AnatomySystemData
+  id: 2
+  displayName:
+    fr: "Syst\xE8me respiratoire"
+    en: Respiratory system
+  description:
+    fr: "Poumons, trach\xE9e, bronches, diaphragme et cage thoracique : d\xE9couvre
+      comment l'air entre dans ton corps et comment l'oxyg\xE8ne passe dans ton sang."
+    en: 'Lungs, trachea, bronchi, diaphragm and rib cage: discover how air gets into
+      your body and how oxygen reaches your blood.'
+  accentColor: {r: 0.94, g: 0.48, b: 0.51, a: 1}
+  icon: lungs
+  available: 1
+  hasDetailedModule: 1
+  defaultLayer: 3
+  organs:
+  - {fileID: 11400000, guid: 15804d9412fdd42568792b854328ae4f, type: 2}
+  - {fileID: 11400000, guid: a9db2f48166394078af847fd42f15a38, type: 2}
+  - {fileID: 11400000, guid: 751d925097dcc404d93b4cf43f28de14, type: 2}
+  - {fileID: 11400000, guid: 95faf5a7722f044378028ae1acff207a, type: 2}
+  - {fileID: 11400000, guid: 54d56c2f7db9f48a780e8069ff9eb165, type: 2}
+  - {fileID: 11400000, guid: e409be6d156e44f6b9ac4e6a8fda45e8, type: 2}
+  - {fileID: 11400000, guid: e957790ea81ae421e9a2635843664f76, type: 2}
+  - {fileID: 11400000, guid: 07cd9224abed6435798a417325c6d1e4, type: 2}
+  - {fileID: 11400000, guid: 960c378dfa28a40b2b09dc44d5a8a9b1, type: 2}
+  - {fileID: 11400000, guid: 4f727cb17824441c1bc3a213a55f0b3d, type: 2}
+  - {fileID: 11400000, guid: 405eaf7a2ec30407783181fea00956fd, type: 2}
+  learningCards:
+  - title:
+      fr: Le voyage de l'air
+      en: The journey of air
+    body:
+      fr: Chaque jour, tu respires plus de 20 000 fois ! Suis le trajet de l'air,
+        de ta gorge jusqu'au fond de tes poumons.
+      en: Every day, you breathe more than 20,000 times! Follow the path of air from
+        your throat to deep inside your lungs.
+    organ: {fileID: 0}
+  - title:
+      fr: "1. La trach\xE9e"
+      en: 1. The trachea
+    body:
+      fr: "L'air entre par le nez ou la bouche, traverse le larynx puis descend dans
+        la trach\xE9e, un tube solide renforc\xE9 par des anneaux de cartilage."
+      en: Air comes in through your nose or mouth, goes through the larynx, then
+        down the trachea, a sturdy tube reinforced by rings of cartilage.
+    organ: {fileID: 11400000, guid: 15804d9412fdd42568792b854328ae4f, type: 2}
+  - title:
+      fr: 2. Les bronches
+      en: 2. The bronchi
+    body:
+      fr: "La trach\xE9e se divise en deux bronches, une pour chaque poumon. Elles
+        se ramifient en branches de plus en plus fines, comme un arbre \xE0 l'envers."
+      en: The trachea splits into two bronchi, one for each lung. They branch into
+        thinner and thinner tubes, like an upside-down tree.
+    organ: {fileID: 11400000, guid: a9db2f48166394078af847fd42f15a38, type: 2}
+  - title:
+      fr: 3. Le poumon droit
+      en: 3. The right lung
+    body:
+      fr: "Au bout des plus petites bronches, des millions d'alv\xE9oles laissent
+        passer l'oxyg\xE8ne dans le sang. Le poumon droit a 3 lobes."
+      en: At the end of the smallest airways, millions of alveoli let oxygen pass
+        into the blood. The right lung has 3 lobes.
+    organ: {fileID: 11400000, guid: 751d925097dcc404d93b4cf43f28de14, type: 2}
+  - title:
+      fr: 4. Le poumon gauche
+      en: 4. The left lung
+    body:
+      fr: "Le poumon gauche n'a que 2 lobes : il laisse de la place au c\u0153ur,
+        log\xE9 entre les deux poumons."
+      en: 'The left lung has only 2 lobes: it makes room for the heart, which sits
+        between the two lungs.'
+    organ: {fileID: 11400000, guid: 95faf5a7722f044378028ae1acff207a, type: 2}
+  - title:
+      fr: 5. Le diaphragme
+      en: 5. The diaphragm
+    body:
+      fr: "Ce muscle en d\xF4me est le moteur de la respiration. Quand il se contracte,
+        il descend et aspire l'air dans les poumons."
+      en: This dome-shaped muscle is the engine of breathing. When it contracts,
+        it moves down and pulls air into the lungs.
+    organ: {fileID: 11400000, guid: 54d56c2f7db9f48a780e8069ff9eb165, type: 2}
+  - title:
+      fr: 6. La cage thoracique
+      en: 6. The rib cage
+    body:
+      fr: "C\xF4tes, cartilages, sternum et vert\xE8bres forment une cage qui prot\xE8ge
+        tes organes. \xC0 chaque inspiration, les c\xF4tes se soul\xE8vent pour l'agrandir."
+      en: Ribs, cartilages, sternum and vertebrae form a cage that protects your
+        organs. With each breath in, the ribs lift to make it bigger.
+    organ: {fileID: 11400000, guid: e409be6d156e44f6b9ac4e6a8fda45e8, type: 2}
+  - title:
+      fr: "\xC0 toi de jouer !"
+      en: Your turn!
+    body:
+      fr: "Lance la simulation \xAB Respirer \xBB pour voir tous ces organes bouger
+        ensemble, puis teste tes connaissances avec le quiz."
+      en: Start the "Breathe" simulation to see all these organs move together, then
+        test yourself with the quiz.
+    organ: {fileID: 0}
+  quiz: {fileID: 11400000, guid: 043cfbc8e5c194752970498ccb02e663, type: 2}

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_small_intestine
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: small_intestine
+  displayName:
+    fr: "Intestin gr\xEAle"
+    en: Small intestine
+  latinName: Intestinum tenue
+  system: 4
+  layer: 7
+  color: {r: 0.90588236, g: 0.627451, b: 0.5411765, a: 1}
+  description:
+    fr: "Long tube repli\xE9 (duod\xE9num, j\xE9junum, il\xE9on). Le mod\xE8le montre
+      le duod\xE9num et le j\xE9junum ; l'il\xE9on n'est pas mod\xE9lis\xE9 dans
+      l'atlas source."
+    en: A long folded tube (duodenum, jejunum, ileum). The model shows the duodenum
+      and jejunum; the ileum is not modelled in the source atlas.
+  function:
+    fr: "C'est l\xE0 que les nutriments passent dans le sang."
+    en: This is where nutrients pass into the blood.
+  funFact:
+    fr: "D\xE9roul\xE9, il mesure environ 6 m\xE8tres !"
+    en: Unrolled, it is about 6 metres long!
+  breathingRole:
+    fr: 
+    en: 
+  keywords: duodenum jejunum ileon

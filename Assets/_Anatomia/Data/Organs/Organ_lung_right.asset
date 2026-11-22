@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_lung_right
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: lung_right
+  displayName:
+    fr: Poumon droit
+    en: Right lung
+  latinName: Pulmo dexter
+  system: 2
+  layer: 3
+  color: {r: 0.94, g: 0.53, b: 0.57, a: 1}
+  description:
+    fr: "Le poumon droit a trois lobes : sup\xE9rieur, moyen et inf\xE9rieur. Il
+      est un peu plus gros mais plus court que le gauche, car le foie se trouve juste
+      en dessous."
+    en: 'The right lung has three lobes: superior, middle and inferior. It is a bit
+      bigger but shorter than the left lung, because the liver sits just below it.'
+  function:
+    fr: "Dans ses alv\xE9oles, l'oxyg\xE8ne de l'air passe dans le sang et le dioxyde
+      de carbone en sort : c'est l'\xE9change gazeux."
+    en: 'In its alveoli, oxygen from the air passes into the blood and carbon dioxide
+      leaves it: this is gas exchange.'
+  funFact:
+    fr: "Tes poumons contiennent des centaines de millions d'alv\xE9oles. \xC9tal\xE9es,
+      elles couvriraient environ 70 m\xB2, la surface d'un grand appartement !"
+    en: "Your lungs hold hundreds of millions of alveoli. Spread out, they would
+      cover about 70 m\xB2, the floor of a large apartment!"
+  breathingRole:
+    fr: "Il suit les mouvements du diaphragme et des c\xF4tes : il se gonfle \xE0
+      l'inspiration."
+    en: 'It follows the diaphragm and ribs: it inflates when you breathe in.'

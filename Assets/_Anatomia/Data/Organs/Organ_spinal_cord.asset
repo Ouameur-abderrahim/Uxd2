@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_spinal_cord
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: spinal_cord
+  displayName:
+    fr: "Moelle \xE9pini\xE8re (et dure-m\xE8re)"
+    en: Spinal cord (and dura)
+  latinName: Medulla spinalis
+  system: 5
+  layer: 6
+  color: {r: 0.9411765, g: 0.8235294, b: 0.47843137, a: 1}
+  description:
+    fr: "Cordon nerveux qui descend dans la colonne vert\xE9brale. Le mod\xE8le montre
+      son enveloppe, la dure-m\xE8re, et les racines des nerfs."
+    en: A cord of nerve tissue running down inside the spine. The model shows its
+      covering, the dura, and the nerve roots.
+  function:
+    fr: "Elle transmet les messages entre le cerveau et le corps et commande les
+      r\xE9flexes."
+    en: It carries messages between the brain and the body and controls reflexes.
+  funFact:
+    fr: "Un r\xE9flexe, comme retirer la main d'un objet br\xFBlant, passe par la
+      moelle avant m\xEAme que le cerveau ne le sache."
+    en: A reflex, like pulling your hand away from something hot, goes through the
+      spinal cord before the brain even knows.
+  breathingRole:
+    fr: 
+    en: 
+  keywords: moelle meninges dure mere colonne

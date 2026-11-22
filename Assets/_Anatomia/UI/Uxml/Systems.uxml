@@ -1,0 +1,30 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="systems" class="screen screen--dark">
+        <ui:VisualElement class="orb orb--a" picking-mode="Ignore" />
+        <ui:VisualElement class="topbar topbar--dark">
+            <ui:Button name="btn-back" class="icon-button btn--glass"><Anatomia.UI.IconElement icon="back" /></ui:Button>
+            <ui:Label text="#systems.title" class="topbar__title" />
+        </ui:VisualElement>
+        <ui:Label text="#systems.intro" class="systems__intro" />
+        <ui:ScrollView name="systems-scroll" class="fill" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+            <ui:VisualElement name="systems-grid" class="systems-grid" />
+        </ui:ScrollView>
+        <ui:VisualElement class="toast-wrap" picking-mode="Ignore">
+            <ui:Label name="systems-toast" class="toast" />
+        </ui:VisualElement>
+        <ui:VisualElement name="system-sheet" class="sheet-scrim">
+            <ui:VisualElement class="sheet">
+                <ui:VisualElement class="sheet__header">
+                    <ui:Label name="sheet-title" class="title-m fill" />
+                    <ui:Button name="btn-sheet-close" class="icon-button icon-button--light icon-button--small"><Anatomia.UI.IconElement icon="close" /></ui:Button>
+                </ui:VisualElement>
+                <ui:Label name="sheet-desc" class="sheet__desc" />
+                <ui:Label name="sheet-stats" class="sheet__stats" />
+                <ui:Button name="btn-ar" class="btn btn--block"><Anatomia.UI.IconElement icon="ar" /><ui:Label text="#systems.ar" /></ui:Button>
+                <ui:Button name="btn-3d" class="btn btn--secondary btn--block"><Anatomia.UI.IconElement icon="cube" /><ui:Label text="#systems.3d" /></ui:Button>
+                <ui:Button name="btn-quiz" class="btn btn--accent btn--block"><Anatomia.UI.IconElement icon="quiz" /><ui:Label text="#systems.quiz" /></ui:Button>
+                <ui:Label name="sheet-ar-note" text="#systems.ar_note" class="sheet__note" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

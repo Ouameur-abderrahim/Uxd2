@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f841c6b2605af4fd4936a822dbef7f2c, type: 3}
+  m_Name: Organ_large_intestine
+  m_EditorClassIdentifier: Anatomia.Runtime::Anatomia.Anatomy.OrganData
+  id: large_intestine
+  displayName:
+    fr: "Gros intestin (c\xF4lon)"
+    en: Large intestine (colon)
+  latinName: Intestinum crassum
+  system: 4
+  layer: 7
+  color: {r: 0.8392157, g: 0.6039216, b: 0.47843137, a: 1}
+  description:
+    fr: "Le c\xF4lon ascendant, transverse, descendant et sigmo\xEFde, avec l'appendice.
+      Le c\xE6cum et le rectum ne sont pas mod\xE9lis\xE9s dans l'atlas source."
+    en: The ascending, transverse, descending and sigmoid colon, with the appendix.
+      The caecum and rectum are not modelled in the source atlas.
+  function:
+    fr: "Il r\xE9cup\xE8re l'eau et forme les selles ; ses bact\xE9ries produisent
+      certaines vitamines."
+    en: It reabsorbs water and forms stools; its bacteria make some vitamins.
+  funFact:
+    fr: 
+    en: 
+  breathingRole:
+    fr: 
+    en: 
+  keywords: colon appendice sigmoide

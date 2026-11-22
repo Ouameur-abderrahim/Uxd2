@@ -1,0 +1,38 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="breathing" class="screen" picking-mode="Ignore">
+        <ui:VisualElement class="topbar" picking-mode="Ignore">
+            <ui:Button name="btn-back" class="icon-button"><Anatomia.UI.IconElement icon="back" /></ui:Button>
+            <ui:Label text="#breathing.title" class="topbar__title" />
+        </ui:VisualElement>
+        <ui:VisualElement class="banner-wrap" picking-mode="Ignore">
+            <ui:VisualElement name="tracking-banner" class="banner">
+                <Anatomia.UI.IconElement icon="info" />
+                <ui:Label name="tracking-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="phase-wrap" picking-mode="Ignore">
+            <ui:VisualElement name="phase-panel" class="phase-panel" picking-mode="Ignore">
+                <ui:Label name="phase-label" class="phase-label" picking-mode="Ignore" />
+                <ui:VisualElement class="progress" picking-mode="Ignore">
+                    <ui:VisualElement name="phase-fill" class="progress__fill" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:Label name="bpm-label" class="bpm-label" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="panel breath-bottom">
+            <ui:Label name="breath-text" class="breath-text" />
+            <ui:VisualElement class="controls">
+                <ui:Button name="btn-play" class="btn"><Anatomia.UI.IconElement name="play-icon" icon="pause" /><ui:Label text="#breathing.pause" /></ui:Button>
+                <ui:Button name="btn-breath-reset" class="btn btn--secondary"><Anatomia.UI.IconElement icon="reset" /><ui:Label text="#breathing.reset" /></ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement class="speed-row">
+                <ui:Label name="speed-label" />
+                <ui:Slider name="speed-slider" class="slider" low-value="0.25" high-value="2" value="1" />
+            </ui:VisualElement>
+            <ui:VisualElement class="segments">
+                <ui:Button name="btn-depth-quiet" text="#breathing.quiet" class="segment segment--active" />
+                <ui:Button name="btn-depth-deep" text="#breathing.deep" class="segment" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
