@@ -89,3 +89,20 @@ Editor menu **Anatomia** ▸ *Setup / Build ▸ Everything / Validate Project* r
 - 3D models: **"Z-Anatomy – The libre 3D atlas of anatomy" – CC BY-SA 4.0** (G. Kervyn, M. Zielinski, L. Vinent), derived from **"BodyParts3D" – © The Database Center for Life Science – CC BY-SA 2.1 Japan** (K. Okubo). Modified by Anatomia AR (extraction, decimation, pivots). The modified model files are distributed under **CC BY-SA 4.0** (`Assets/_Anatomia/Art/Models/LICENSE-models.md`).
 - Hand-tracking models: **BlazeHand** (Unity Technologies, derived from Google MediaPipe Hand Landmarker), **Apache-2.0**, `Assets/_Anatomia/ML/HandTracking/LICENSE-models.md`.
 - Code, UI, icons, shaders and texts are original to this project. No assets, code or branding from Human Anatomy VR were used.
+
+## Emplacement dans le dépôt
+
+Le projet Unity est conservé dans `apiUnity/`. Depuis la racine du dépôt, ajoute ce dossier à Unity Hub, ou ouvre-le directement avec Unity 6000.3.25f1. La scène de démarrage est `apiUnity/Assets/_Anatomia/Scenes/Main.unity`.
+
+Les commandes de validation du guide ci-dessus supposent que le terminal se trouve dans `apiUnity/`. Par exemple :
+
+```sh
+cd apiUnity
+/Applications/Unity/Hub/Editor/6000.3.25f1/Unity.app/Contents/MacOS/Unity \
+  -batchmode -nographics -projectPath . \
+  -runTests -testPlatform EditMode \
+  -assemblyNames Anatomia.Tests.EditMode \
+  -testResults Logs/editmode-results.xml -logFile Logs/tests.log
+```
+
+Les dossiers `Library`, `Temp`, `Logs`, `UserSettings`, les sauvegardes de scène et les fichiers de solution générés par l’éditeur restent locaux et sont ignorés par Git.
