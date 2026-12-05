@@ -1,0 +1,12 @@
+{
+  "name": "anatomia-ar",
+  "private": true,
+  "workspaces": ["frontend/mobile", "frontend/ipad"],
+  "scripts": {
+    "dev": "npm run dev:mobile",
+    "dev:mobile": "npm run dev --workspace anatomia-mobile",
+    "dev:ipad": "npm run dev --workspace anatomia-ipad",
+    "build": "npm run build --workspace anatomia-mobile && npm run build --workspace anatomia-ipad",
+    "test": "npm run test --workspace anatomia-mobile"
+  }
+}

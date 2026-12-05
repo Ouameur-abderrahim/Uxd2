@@ -1,0 +1,1 @@
+Les illustrations vectorielles originales sont définies dans `components/anatomy/AnatomyArt.tsx` pour permettre la sélection de leurs organes au clavier. Les polices Nunito et Inter sont fournies localement par `@fontsource`. Aucun service d’images ni de polices distant n’est requis.

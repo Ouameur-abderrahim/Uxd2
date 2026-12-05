@@ -1,0 +1,5 @@
+﻿<Solution>
+  <Project Path="Anatomia.Runtime.csproj" />
+  <Project Path="Anatomia.Editor.csproj" />
+  <Project Path="Anatomia.Tests.EditMode.csproj" />
+</Solution>

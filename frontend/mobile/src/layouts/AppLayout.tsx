@@ -1,0 +1,5 @@
+import { useEffect, useState } from 'react';
+import { Link, Outlet, useLocation } from 'react-router-dom';
+import { SystemState } from '../components/common/UI';
+import { AppHeader, BottomNavigation, Sidebar } from '../components/navigation/Navigation';
+export function AppLayout(){const location=useLocation();const [online,setOnline]=useState(navigator.onLine);useEffect(()=>{const fn=()=>setOnline(navigator.onLine);window.addEventListener('online',fn);window.addEventListener('offline',fn);return()=>{window.removeEventListener('online',fn);window.removeEventListener('offline',fn)}},[]);useEffect(()=>{window.scrollTo(0,0);document.getElementById('main-content')?.focus()},[location.pathname]);return <div className="app-shell"><a href="#main-content" className="skip-link">Aller au contenu</a><Sidebar/><div className="app-main"><AppHeader/><main id="main-content" tabIndex={-1}>{!online&&<SystemState kind="offline"/>}<Outlet/></main><footer className="app-footer"><span>✦ Anatomia AR</span><span>Un corps extraordinaire. Mille choses à découvrir.</span><Link to="/help">Aide & sécurité</Link></footer></div><BottomNavigation/></div>}

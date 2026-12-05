@@ -1,0 +1,19 @@
+import { describe, expect, it, beforeEach, vi } from 'vitest';
+import { emptyProgress, defaultViewer } from '../data/progression';
+import { questions } from '../data/questions';
+import { organs } from '../data/organs';
+import { completion, earnedBadges, gradeQuiz, streak } from './progress';
+import { useAppStore } from '../store/useAppStore';
+const storage=new Map<string,string>();
+vi.stubGlobal('localStorage',{getItem:(k:string)=>storage.get(k)??null,setItem:(k:string,v:string)=>storage.set(k,v),removeItem:(k:string)=>storage.delete(k)});
+describe('Parcours pédagogique',()=>{
+ beforeEach(()=>{storage.clear();useAppStore.setState({profileId:'lina',progress:{},quiz:null,viewer:defaultViewer(),missionStep:0})});
+ it('commence à zéro et ne distribue pas de badges fictifs',()=>{expect(completion(emptyProgress())).toBe(0);expect(earnedBadges(emptyProgress())).toEqual([])});
+ it('note correctement les cinq formats et respecte l’ordre du trajet',()=>{const answers=questions.map(q=>[...q.correct]);expect(gradeQuiz(answers)).toBe(5);answers[4].reverse();expect(gradeQuiz(answers)).toBe(4);expect(gradeQuiz([])).toBe(0)});
+ it('isole la progression par profil et évite les découvertes en double',()=>{useAppStore.getState().discover('lungs');useAppStore.getState().discover('lungs');expect(useAppStore.getState().progress.lina.activity).toHaveLength(1);expect(useAppStore.getState().progress.lina.badges).toEqual(['first']);useAppStore.getState().selectProfile('noah');expect(useAppStore.getState().progress.noah).toBeUndefined();useAppStore.getState().discover('trachea');expect(useAppStore.getState().progress.noah.discoveries.lungs).toBeUndefined();expect(Object.keys(useAppStore.getState().progress.lina.discoveries)).toEqual(['lungs'])});
+ it('termine le parcours, conserve les réponses et débloque les badges mérités',()=>{organs.forEach(o=>useAppStore.getState().discover(o.id));useAppStore.getState().completeMission();useAppStore.setState({quiz:{started:true,index:4,validated:true,answers:questions.map(q=>q.correct)}});useAppStore.getState().finishQuiz();const p=useAppStore.getState().progress.lina;expect(completion(p)).toBe(100);expect(p.results[0]).toMatchObject({score:5,before:80,after:100,previousBest:0});expect(p.results[0].answers).toHaveLength(5);expect(p.badges).toContain('expert');expect(useAppStore.getState().quiz).toBeNull()});
+ it('ne dégrade pas le meilleur score après une nouvelle tentative',()=>{for(const correct of [true,false]){useAppStore.setState({quiz:{started:true,index:4,validated:true,answers:questions.map(q=>correct?q.correct:[])}});useAppStore.getState().finishQuiz()}const p=useAppStore.getState().progress.lina;expect(p.results[1].previousBest).toBe(5);expect(p.badges).toContain('perfect')});
+ it('conserve la caméra et les couches lors du retour à l’exploration',()=>{useAppStore.getState().setViewer({camera:[2,1,6],selected:'lungs',hidden:['diaphragm'],isolated:'lungs'});useAppStore.getState().notify('Test');expect(useAppStore.getState().viewer).toMatchObject({camera:[2,1,6],selected:'lungs',hidden:['diaphragm'],isolated:'lungs'})});
+ it('réinitialise uniquement le profil actif',()=>{useAppStore.getState().discover('lungs');useAppStore.getState().selectProfile('noah');useAppStore.getState().discover('trachea');useAppStore.getState().resetProgress();expect(Object.keys(useAppStore.getState().progress.noah.discoveries)).toHaveLength(0);expect(useAppStore.getState().progress.lina.discoveries.lungs).toBeTruthy()});
+ it('calcule les jours consécutifs et le badge hebdomadaire à partir de dates distinctes',()=>{const p=emptyProgress();p.activity=Array.from({length:7},(_,i)=>{const d=new Date();d.setDate(d.getDate()-i);return {label:'Exploration',date:d.toISOString()}});expect(streak(p)).toBe(7);expect(earnedBadges(p)).toContain('week')});
+});
