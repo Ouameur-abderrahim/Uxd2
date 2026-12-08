@@ -26,4 +26,4 @@ npm run build
 npm test
 ```
 
-La progression est conservée localement dans le navigateur. Les guides détaillés se trouvent dans [frontend](frontend/README.md) et [apiUnity](apiUnity/README.md).
+La progression est conservée localement dans le navigateur.
